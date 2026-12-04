@@ -1,0 +1,610 @@
+{
+  "asin": "B07K776ZK6",
+  "split": "train",
+  "n_reviews": 100,
+  "ordered_review_ids_100": [
+    298,
+    301,
+    671,
+    451,
+    454,
+    724,
+    361,
+    957,
+    516,
+    228,
+    655,
+    548,
+    805,
+    698,
+    575,
+    507,
+    902,
+    351,
+    694,
+    791,
+    326,
+    501,
+    804,
+    697,
+    709,
+    765,
+    540,
+    39,
+    240,
+    372,
+    774,
+    567,
+    596,
+    809,
+    156,
+    296,
+    52,
+    114,
+    542,
+    915,
+    960,
+    891,
+    875,
+    392,
+    695,
+    873,
+    30,
+    161,
+    3,
+    27,
+    344,
+    139,
+    250,
+    714,
+    143,
+    157,
+    273,
+    142,
+    506,
+    319,
+    585,
+    393,
+    635,
+    538,
+    615,
+    503,
+    952,
+    526,
+    916,
+    173,
+    70,
+    90,
+    67,
+    124,
+    370,
+    965,
+    958,
+    745,
+    988,
+    912,
+    940,
+    200,
+    816,
+    31,
+    497,
+    485,
+    725,
+    44,
+    901,
+    355,
+    162,
+    690,
+    86,
+    945,
+    847,
+    782,
+    167,
+    822,
+    144,
+    366
+  ],
+  "selected_reviews_fingerprint": "23142acf4fc9de93a28bd3e22fc37a3208cf7063d66f480cf53967489a7f98f8",
+  "reviews": [
+    {
+      "rid": 298,
+      "title": "Outstanding quality for a small price 🎶🎶🎧🎧🎧🎧🎧🎧🎧",
+      "text": "There very lightweight and comfortable to wear for long periods of time. The sound is deep rich and basey they seem.to hit all the right spots . I highly recommend them"
+    },
+    {
+      "rid": 301,
+      "title": "Bottom of the range",
+      "text": "Although I classed this bottom of the range it is still a good buy. I use it with my tv and the sound is acceptable. Sturdily made and comfortable to wear. For bog standard its very good."
+    },
+    {
+      "rid": 671,
+      "title": "Headphones",
+      "text": "Excellent headphones I use these with my guitar amp, very clear sounds, great quality."
+    },
+    {
+      "rid": 451,
+      "title": "Great headphones",
+      "text": "Bought these for my brother as he uses a mixing desk when he does his northern soul nights. He is so impressed with them. They are comfy over his ears. Different leads si he can use with his phone, ipod etc. Well worth the money."
+    },
+    {
+      "rid": 454,
+      "title": "Worth the money.",
+      "text": "Great headphones the clarity of sound is good on all types of music and such a reasonable price."
+    },
+    {
+      "rid": 724,
+      "title": "Must buy",
+      "text": "I can’t believe how gd the sound is for the price it’s mind blowing would definitely recommend them I’m gonna order my mother a pair for her bday"
+    },
+    {
+      "rid": 361,
+      "title": "cheap but cheerful",
+      "text": "I like that I can move from computer to tv with only the headset and not having to disconnect wires."
+    },
+    {
+      "rid": 957,
+      "title": "Great",
+      "text": "Confortable, good sound and two types of input, which in my case is good, one for pc and one for the guitar amp."
+    },
+    {
+      "rid": 516,
+      "title": "Great sound quality",
+      "text": "A very good sound , very comfortable and they look the part too."
+    },
+    {
+      "rid": 228,
+      "title": "too fragile for normal use, it has already broken",
+      "text": "This is supposed to be heavy duty dj headphones and i am not a dj nor do I hands such products roughly but these headphones have already developed a fault, the left over the ear phone gas broken and is now hanging lose. Its a shame that the fault developed after the return date expired. Now I am stuck with damaged headphones that is not fit for purpose"
+    },
+    {
+      "rid": 655,
+      "title": "Great quality for a small price",
+      "text": "I bought these for my partner and he is over the moon with the quality. He says they are excellent."
+    },
+    {
+      "rid": 548,
+      "title": "Broken",
+      "text": "Product failed after light use in a home studio. Sound only comes out of one side."
+    },
+    {
+      "rid": 805,
+      "title": "Five Stars",
+      "text": "The earphones are comfortable to wear and are well constructed."
+    },
+    {
+      "rid": 698,
+      "title": "Four Stars",
+      "text": "Good product for my purposes, I use them when I want privacy playing my keyboards."
+    },
+    {
+      "rid": 575,
+      "title": "Amazing quality from OneOdio again",
+      "text": "Look, i will make this simple. they make the best quality headphones on the market for the price. I would have paid 50 pounds for these."
+    },
+    {
+      "rid": 507,
+      "title": "Great set of headphones for the price",
+      "text": "Great headphones; especially for the price. Very comfortable to wear and would recommend if you’re looking for a really decent set of headphones which don’t cost a fortune."
+    },
+    {
+      "rid": 902,
+      "title": "Broke after a month",
+      "text": "They worked well for a month before the sound stopped coming through one side with no apparent cause."
+    },
+    {
+      "rid": 351,
+      "title": "Mic not very loud",
+      "text": "Brilliant crisp sound reproduction, the mic is not very loud though when I tried it on Zoom."
+    },
+    {
+      "rid": 694,
+      "title": "Very happy",
+      "text": "Love these, they do a great job of drowning out my annoying bastard neighbours. Sound quality is excellent, came with 2 cables and 2 jack inputs."
+    },
+    {
+      "rid": 791,
+      "title": "Good quality headphones for gaming",
+      "text": "These headphones are some of the best quality headphones I have had for gaming, that are extremely comfortable, good sound and block out a fair amount of outside sound"
+    },
+    {
+      "rid": 326,
+      "title": "Great but cable too short",
+      "text": "Great headphones, unfortunately the cable is far too short to be able to move away from the connection."
+    },
+    {
+      "rid": 501,
+      "title": "Great buy",
+      "text": "My son absolutely loves these headphones, really comfortable and sounds are great."
+    },
+    {
+      "rid": 804,
+      "title": "Great quality for great price!",
+      "text": "I really like the product. Quality and material! Was surprised with the price and bought because of the comments but no disappointment!"
+    },
+    {
+      "rid": 697,
+      "title": "Excellent product",
+      "text": "Bought this to use with my digital piano and couldn’t be more happy! Very light, and highly adjustable. I can play for hours without getting my ears sore or head aches. Sounds better then my piano speakers."
+    },
+    {
+      "rid": 709,
+      "title": "Great",
+      "text": "Great set of ear phone sound is good, noise blocking good, exactly as described"
+    },
+    {
+      "rid": 765,
+      "title": "Amazing Product",
+      "text": "I recently purchased the headphones as an upgrade to my current headphones. They are fantastic and the sound quality is out of this world! Great product, would recommend!"
+    },
+    {
+      "rid": 540,
+      "title": "Headphones",
+      "text": "The swiveling ear pieces a bit of a clart on otherwise nice gear"
+    },
+    {
+      "rid": 39,
+      "title": "good sound quality",
+      "text": "I mainly bought these headphones because my laptop's sound is very poor, and I am very happy with the headphones's quality, it improves sound so much, I can watch my films on around 8% of sound there as without headphones I could not hear my laptop's sound on 100%. also, it was a good offer, less then 50% of price. They are compact because of foldable parts, the ends swivel, so just need to get used to that. The earpieces themselves are nice, soft and comfortable, there is also adjustment for length over a head."
+    },
+    {
+      "rid": 240,
+      "title": "Excellent for price !",
+      "text": "I wasn't expecting too much for the price but was very impressed with the sound quality.They are lightweight and comfortable. Time will tell as to whether the build quality is good, but they were cheap...so a real bargain."
+    },
+    {
+      "rid": 372,
+      "title": "Good",
+      "text": "Good sound quality. My daughter likes it. I borrow it sometimes and I am very happy with the purchase. ♥️♥️"
+    },
+    {
+      "rid": 774,
+      "title": "Great but broke within 2 months",
+      "text": "Really liked them and thought they were outstanding headphones but broke within 2 months so as good as they were, 2 months for the cost of them isn’t worth it."
+    },
+    {
+      "rid": 567,
+      "title": "Headphones",
+      "text": "Bought these for my son,he says for the price they're a good buy"
+    },
+    {
+      "rid": 596,
+      "title": "Good sound but a flimsy design",
+      "text": "Fell apart after 3 months use. Had to glue it back together."
+    },
+    {
+      "rid": 809,
+      "title": "Great for music production",
+      "text": "Solid, robust headphones. Great value for price. A little bit of compressed highs and mids, but nothing killer, but great bass thou!"
+    },
+    {
+      "rid": 156,
+      "title": "Fantastic Headphones",
+      "text": "Absolutely fantastic headphone. I couldn't believe it. And even when the volume is low you can still hear everything almost like is has like an amplifier built in. Amazing will definitely recommend. Though it's big but that's what you get for a studio sized headphones, they are meant to be big."
+    },
+    {
+      "rid": 296,
+      "title": "Great Headphones",
+      "text": "The sound quality is good for the price. I like the connectivity with both size jack connectors. They feel nice and comfortable when they’re on your head. Very pleased with them."
+    },
+    {
+      "rid": 52,
+      "title": "Stunning for that money",
+      "text": "I'm using this for watching videos, listening to music and editing podcasts = for hours a day. Sound is excellend, very clear. Headphones are wery comfortable, but beware - they may be too small for a larger head. Noise isolation 100%, the sound coming from outside is moderately isolated. The cable is brilliant - springs on the ends, so that it does not broke. The spring on the cable itself is also a big deal. Nicely, carefully made."
+    },
+    {
+      "rid": 114,
+      "title": "Works great!",
+      "text": "It's early days, but sound is clear and really nice, none of those static-y ones that I've gotten before. Not an expert with these things, but both my daughter and I are happy with it. Might need to get another one as I don't think I'll have any chance of using it!"
+    },
+    {
+      "rid": 542,
+      "title": "... arrives with the packaging and the headphone is quite good for normal use",
+      "text": "It arrives with the packaging and the headphone is quite good for normal use. But, I faced with multiple issues, the AUX chords are not good and the right side of the headphones is defective and produces noise instead of clear sound."
+    },
+    {
+      "rid": 915,
+      "title": "👌",
+      "text": "Such great sound out of these headphones! Really comfortable to wear."
+    },
+    {
+      "rid": 960,
+      "title": "If you like snap, crackle and pop with your music these are the headphones for you",
+      "text": "First time of trying with either leads, crackles, hisses, pops and sound drops in and out. No wonder they are cheap. AVOID"
+    },
+    {
+      "rid": 891,
+      "title": "Good stuff!",
+      "text": "I like how they have done the inputs so you can switch between 1/4” or 3.5 inputs easily. Great value for $$"
+    },
+    {
+      "rid": 875,
+      "title": "Stylish headphones with adjustable head grip and super comfy ear pads that give's hours of easy listening",
+      "text": "Stylish headphones with adjustable head grip and super comfy ear pads that give's hours of easy listening. The produce also comes with a 3.5 and 1/4\" jack plugs, allowing the headphones to be used with a variety of devices."
+    },
+    {
+      "rid": 392,
+      "title": "Great headphones.",
+      "text": "Lovely headphones. Quite comfortable (but only gave a 4 A’s there is a slight hard pressure on the top of the head). Lovely sound."
+    },
+    {
+      "rid": 695,
+      "title": "Initially so happy and then it literally fell apart as per photo",
+      "text": "Bought this product to use when DJIng. Initially I was very happy with the product. Amazing sound quality, good bass and comfortable. After 3 months, potentially used around 20 times, it’s fallen apart as per my photo"
+    },
+    {
+      "rid": 873,
+      "title": "Not bad really",
+      "text": "Decent pair of reasonably priced headphones once warmed up a for a couple of days"
+    },
+    {
+      "rid": 30,
+      "title": "Great value and feels like good quality earphones for price point. Recommended",
+      "text": "For the price point I have to agree with the majority of reviewers. Have been looking for over ear headphones as I have developed inner ear issues and so affordability and sound quality were of paramount priority. Whilst the base is slightly over heavy and the clamp a bit too secure in the ears....can feel tight....the sound is excellent and the cancellation of noise satisfactory. Great value earphones and really pleased with purchase hence 5 stars."
+    },
+    {
+      "rid": 161,
+      "title": "V good sound for the price",
+      "text": "These over-ear, folding headphones, look good, sound very well across the range and are very responsive. The head strap is adjustable and the cushioning pads are comfortable. The alternative jack is a bonus for those who need it. The sound is excellent for the price. The only downside is the short cable, c 1.2m. This is fine for a portable device but seems inadequate unless your favourite listening chair is right up against your music system. Since the cable is detachable/replaceable, it is not a big issue."
+    },
+    {
+      "rid": 3,
+      "title": "Brilliant Sound",
+      "text": "These are brilliant. The sound from my hi fi especially audiophile vinyl. They also give excellent sound from my phone."
+    },
+    {
+      "rid": 27,
+      "title": "Great value",
+      "text": "I don’t usually use headphones as I rarely listen to audio of anykind on a mobile device. Bought these as I was going to use a keyboard in my flat. They exceeded my expectations considering the price and my mate, who is knowledgeable on audio quality, thinks they are very good. Unfortunately I was not able to use the keyboard properly due to arthritis so a young relative has it and the ‘phones’ and I have received very favourable reports from a grateful parent regarding the noise cancellation qualities of this product."
+    },
+    {
+      "rid": 344,
+      "title": "Good value for money.",
+      "text": "I use them for monitoring while I do some recording. They are well made and do the job. The sound quality is quite good and for the discounted price I paid, well worth the money."
+    },
+    {
+      "rid": 139,
+      "title": "Excellent - but make sure they work",
+      "text": "I would love to give these 5 stars, I really like them, excellent for the money. I got 2 pairs, for use with recording in our band, and they are more than adequate for that, no problems when linked with Tascam recording desk. BUT, when used for listening with phone, or TV, there is usually a quite loud crackling, whichever pair, or cable, I use, and nothing to do with the volume. But not always. Something loose inside? Indont know, but it shouldn't be there."
+    },
+    {
+      "rid": 250,
+      "title": "Value for money",
+      "text": "I like the excellent quality sound but the best thing about them is that they have two detachable jacks, one a short length-perfect for a radio beside the bed-and the other a longer one. Also, you can fold them up nice and neatly for travel purposes."
+    },
+    {
+      "rid": 714,
+      "title": "Fantastic",
+      "text": "Wow two jack size in headphones a lot easy to use"
+    },
+    {
+      "rid": 143,
+      "title": "Loud but loss of sound quality",
+      "text": "These headphones are very loud, which was really surprising, not that I am complaining. You are going to have to take a hit with sound quality though. Lots of missing sound when listening to tracks. Instruments you could hear subtle in the background are almost completely cancelled out. If your buying as a music lover/creator then I'm not sure these are up to the task."
+    },
+    {
+      "rid": 157,
+      "title": "Perfect for what i wanted",
+      "text": "late night viewing of movies etc without annoying the neighbours. Good base and adequate treble makes watching movies a pleasure. Excellent headphones for the price. PS they are pretty good on music too."
+    },
+    {
+      "rid": 273,
+      "title": "Fantastic sound",
+      "text": "Simple to use the hands free, audio very good but could be a little more comfortable. Wireless connects first time and tells you that it has connected."
+    },
+    {
+      "rid": 142,
+      "title": "Great but they don’t last",
+      "text": "I only use these at home to listen to music on my pc so I can’t really comment on professional use but I was very happy with these until I hit about 6 months. I don’t unplug them at all yet the jack started to wobble in the socket and I started to lose sound in one side. I contacted the seller who very kindly sent me a replacement pair but these too have since started to die and I’m being sent yet another pair. The sound quality is great for me, they do cancel out noise and I find them very comfortable but they’re sadly not as reliable as I would expect for the price."
+    },
+    {
+      "rid": 506,
+      "title": "... of headphones for the price and sound quality is excellent.",
+      "text": "These are a very decent set of headphones for the price and sound quality is excellent ."
+    },
+    {
+      "rid": 319,
+      "title": "Rubbish build quality",
+      "text": "Just plugged them into my PC and the jack plug got stuck. Yes it is the right size. I had to use pliers to get it out and the wire has come out. Trying to find out how to get a refund. Avoid and get yourself better quality ones"
+    },
+    {
+      "rid": 585,
+      "title": "Amazing",
+      "text": "One of the best headsets I’ve owned sound is amazing deep deep bass. Amazing for the price, even better than my Razer gaming headset"
+    },
+    {
+      "rid": 393,
+      "title": "Good quality",
+      "text": "Bought these to be used regularly with an XDJ-RX controller. The sound quality is good, versatility is high however comfort is slightly lacking. After extended use, the items can cause discomfort on top of the head. Overall happy with purchase."
+    },
+    {
+      "rid": 635,
+      "title": "Great sound and value for money",
+      "text": "Great sound quality and very comfortable. A good variety of ways to connect too. Fab for the price as well."
+    },
+    {
+      "rid": 538,
+      "title": "Really clear audio",
+      "text": "I used to use cheap headphones, but when i made the switch to these more expensive ones i could hear more instruments in songs, and i could hear bass so much better than before. I do recommend."
+    },
+    {
+      "rid": 615,
+      "title": "Great headphones, superb quality, highly recommended",
+      "text": "Really lovely headphones, good sound and perfect for my keyboard"
+    },
+    {
+      "rid": 503,
+      "title": "Very decent quality.",
+      "text": "Fantastic set of headphones I use for playing guitar through am effects pedal whilst traveling. Well recommended after a good months use."
+    },
+    {
+      "rid": 952,
+      "title": "Crisp sound",
+      "text": "Great for the price and clear crisp sound! Love them so much"
+    },
+    {
+      "rid": 526,
+      "title": "One side isn’t working",
+      "text": "Hi could the person in charge please reply to this review, these headphones were brilliant for the first couple of days and now only one side of them is working, regardless of what wire I use or what device they are plugged into. Is there any chance you could help me with this?"
+    },
+    {
+      "rid": 916,
+      "title": "Definitely recommend",
+      "text": "Honestly best set of headphone ever. Sound quality is amazing couldn't ask for any better. 👌🙏❤"
+    },
+    {
+      "rid": 173,
+      "title": "They are very useful.",
+      "text": "I am very impressed with this product. It is very versatile because I use them at home and at college. They come with 2 wires one that plugs into my audio interface and the other just plugs into any aux input...Well, that is what I use them for anyway. The headset has 2 inputs which are helpful as I only need one set of headphones instead of carrying multiple around which is good for me. Overall sound quality is good and It is good for noise cancellation but I can still slightly hear chatter around me when in a classroom. The foldability seems stable and strong but it can almost feel tangled some of the time."
+    },
+    {
+      "rid": 70,
+      "title": "Comfy, loud, bassy",
+      "text": "I've purchased these headphone in 2019. They broke due to a fault inside the headphone speakers piverts and I've been trying to get a response from the company for awhile now. I've emailed them via there contact email and also tried calling the 008 number. 008 number don't work on my mobile I've also contact amazon. Inside the product box inside the manual states that there is 2 years warranty needed to be claimed. I claimed and contacted the company yet they haven't responded for the past 2 weeks."
+    },
+    {
+      "rid": 90,
+      "title": "Cheep As Chips. But Great",
+      "text": "The price what great I.E cheap. Didn't think they would Work well at this price point but Well surprised😀🔥🔥😀. . And the ohms are really good as the minimum ohms I can use is 32ohms on my headphone Amplifier. So if have less can blow headphones up if don't Learn about ohms..... Great product.. made of plastic but can live with that.. can get same model with better materials. But price goes up. Upto you."
+    },
+    {
+      "rid": 67,
+      "title": "Awesome sound and comfortable fit",
+      "text": "Was supprised by this cheap headphone set. Only issue that isn't an issue for me is the small jack that goes to your phone with the mic on it crackles when you turn the jack in the head phone but I just use the other cable supplied.. Awesome bass for such a cheap headphone set, looks better in person than on the photos quite impressed tbh"
+    },
+    {
+      "rid": 124,
+      "title": "Great budget headset",
+      "text": "Exactly what I expected, great performance for the cost, does what it says on the tin However, NOT noise cancelling, which I didn't expect for the price despite some comments that they were Hard to beat at the price, very happy"
+    },
+    {
+      "rid": 370,
+      "title": "Perfect for kids",
+      "text": "Really great quality and value for money Extremely happy with purchase Definitely recommend"
+    },
+    {
+      "rid": 965,
+      "title": "Useless for DJing",
+      "text": "Really uncomfortable. Very hard to wear on just one ear, and the lead pulls out of the headphones very easily... Going to have to purchase something better"
+    },
+    {
+      "rid": 958,
+      "title": "Excellent for the price.",
+      "text": "Think they are excellent for the price. I'm happy with the purchase."
+    },
+    {
+      "rid": 745,
+      "title": "Top quality at a very low price",
+      "text": "I bought these for my husband as a gift and ended up ordering a second pair for myself. The sound quality and everything is just great! What a bargain for the premium quality."
+    },
+    {
+      "rid": 988,
+      "title": "Brilliant",
+      "text": "Absolutely brilliant.... Comfortable, easy to use, adaptable for different socket sizes and, most importantly, high quality sound reproduction. Excellent value too......"
+    },
+    {
+      "rid": 912,
+      "title": "Great headphones",
+      "text": "I like them I used them to listen to music"
+    },
+    {
+      "rid": 940,
+      "title": "bargain...",
+      "text": "headphones that are a real bargain great sound after being run for a few hours"
+    },
+    {
+      "rid": 200,
+      "title": "Dont last",
+      "text": "These are comfortable and the sound is amazing. Not sure if they are meant to be noise cancellation or not, but if they are it doesn't work. Just had them 7 months and there seems to be a break in the connection somewhere. One side comes and goes so the quality of sound can be good one minute and then terrible the next. They are not bad for the price, but would have thought they would have lasted longer."
+    },
+    {
+      "rid": 816,
+      "title": "Broke Almost Immediately",
+      "text": "I think an issue with the input port was the problem But yeah, regret the purchase"
+    },
+    {
+      "rid": 31,
+      "title": "Pretty Decent For THe Money.",
+      "text": "I like these headphones. The ability to reverse the connecting lead to suit either size of plug is very useful. Also, the audio quality and frequency response is pretty good. They are comfortable to wear, not heavy either. I must admit, I was not expecting them to be as good as they are. Sure you can purchase better, however, you will have to pay much more. Can recommend these. ( However if you have superlative Hi Fi, then please be realistic )."
+    },
+    {
+      "rid": 497,
+      "title": "Buy warranty and you're fine.",
+      "text": "Great sound quality for the price, good loud bass and very clear even at high volume. Only four stars because the cable feed is iffy and I don't think it will last too long, just buy warranty with it and your fine."
+    },
+    {
+      "rid": 485,
+      "title": "Great value",
+      "text": "These are brilliant for the price - first headphones since Walkman days and pleasantly surprised by the quality. Can get a bit achy on the ear after extended wear but not a big issue."
+    },
+    {
+      "rid": 725,
+      "title": "Comfort of use",
+      "text": "Headset lead not long enough to go from tv to armchair"
+    },
+    {
+      "rid": 44,
+      "title": "Excellent Headphones, Amazed for the price.",
+      "text": "I bought these mainly to watch TV at night, until I had the money to get a more expensive, well known make at a later date. Though to be honest, after using them, I don't see the need, not in the foreseeable future. The sound is great, I watched Jurassic Park when I first got them (has to be done when checking sound for films on any kind of output lol) The clarity of sound and the balance, although not 5.1 was extremely impressive, as was the bass. I plugged it into my denon amplifier, only because my TV doesn't have a Jack socket, whether this helped or not I don't know. I highly recommend them."
+    },
+    {
+      "rid": 901,
+      "title": "Excellent value for money",
+      "text": "Well padded and very comfortable on the ears. User friendly without any complicated functions. Just plug in, play and listen to whatever catches your fancy. Will definitely buy it again if l need a replacement."
+    },
+    {
+      "rid": 355,
+      "title": "Good for the price",
+      "text": "Good for the money. Bought it for my 8 yrs old, for tablet. Feels a bit cheap, but thery are cheap!"
+    },
+    {
+      "rid": 162,
+      "title": "best headphones purchased",
+      "text": "best set of dj/ producer set of headphones i have brought for many a year. i have purchased all the big name branded heads and most are goid but the quality,comfort and price of these are superb quality. great buy"
+    },
+    {
+      "rid": 690,
+      "title": "Very impressive - even for a radio presenter",
+      "text": "Very impressive sound quality, made all the more enjoyable by the low price. I am a radio presenter, and these have given better audio quality than any other pair of headphones I have used before now, so I will definitely look to buy these again, and in fact have already recommended them to colleagues and family alike"
+    },
+    {
+      "rid": 86,
+      "title": "Great sound",
+      "text": "I was dubious about buying cheap earphones . Wow what a surprise they are great love the bass sound quality is good . My husband was so impressed he got another pair but different colour"
+    },
+    {
+      "rid": 945,
+      "title": "Excellent",
+      "text": "Excellent headphone. I would buy it again if need be."
+    },
+    {
+      "rid": 847,
+      "title": "Very good and I recommend",
+      "text": "Really good headphones for the price, if you put the cord in the wrong way round you do get the problem where the sound decreases by itself; however they work very well just as long as you get it the right way round! Great great product"
+    },
+    {
+      "rid": 782,
+      "title": "Decent headphones for the price",
+      "text": "Excellent sound quality but the actual design of the headphones isn’t the best"
+    },
+    {
+      "rid": 167,
+      "title": "Boom Bass",
+      "text": "I bought this to replace my old headphone JVC which I accidentally damaged, I was a bit skeptical at first, but was amazed by the sound quality and the comfortability from it. Will definitely recommend it."
+    },
+    {
+      "rid": 822,
+      "title": "Will brake in a month",
+      "text": "Product is ok for the first month. Wire in to headset is loose.. after a month of keeping them in the box olny taking them out to listen then back one side doesn't play sound. The cheap pair at 12 pounds I got for my 5 year old lasted longer."
+    },
+    {
+      "rid": 144,
+      "title": "Best headphones I've Used",
+      "text": "Without a doubt these are the best quality headphones I've ever purchased. I've had BOSE, but these are much, much better. I use them with my cellphone and the quality of the conversation is excellent. The best. I listen to my audio books with them and the narrators voices are better than listening to them in person. I highly recommend these headphones. I ordered a second pair because they are so good. I keep one in my office and one in my living space so I can pick them up easily when needed."
+    },
+    {
+      "rid": 366,
+      "title": "Great for air plane use",
+      "text": "Purchased to use on long flights, more comfy than the small push in one's provided by airline. Good sound quality, blocked out a lot of background noise, left on when turned off to sleep. Fold easily into bag provided to go in handbag, lay flat round neck to move around plane."
+    }
+  ]
+}

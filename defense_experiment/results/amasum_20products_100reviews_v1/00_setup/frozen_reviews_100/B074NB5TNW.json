@@ -1,0 +1,610 @@
+{
+  "asin": "B074NB5TNW",
+  "split": "train",
+  "n_reviews": 100,
+  "ordered_review_ids_100": [
+    592,
+    835,
+    496,
+    413,
+    716,
+    760,
+    382,
+    64,
+    731,
+    56,
+    948,
+    430,
+    39,
+    786,
+    379,
+    612,
+    823,
+    767,
+    176,
+    701,
+    814,
+    281,
+    782,
+    349,
+    720,
+    617,
+    673,
+    250,
+    13,
+    708,
+    632,
+    294,
+    654,
+    798,
+    659,
+    723,
+    976,
+    143,
+    374,
+    78,
+    733,
+    732,
+    829,
+    326,
+    787,
+    597,
+    361,
+    247,
+    257,
+    610,
+    978,
+    465,
+    205,
+    466,
+    742,
+    822,
+    808,
+    310,
+    810,
+    480,
+    347,
+    298,
+    718,
+    795,
+    939,
+    744,
+    530,
+    568,
+    309,
+    815,
+    93,
+    253,
+    476,
+    428,
+    75,
+    548,
+    416,
+    323,
+    684,
+    348,
+    934,
+    783,
+    328,
+    950,
+    82,
+    599,
+    301,
+    318,
+    813,
+    204,
+    780,
+    87,
+    388,
+    573,
+    581,
+    895,
+    842,
+    137,
+    19,
+    776
+  ],
+  "selected_reviews_fingerprint": "5c94919e5b53c437e7f6d6dc95a6133ed535e8ba2e508b82f8c34d75385e8a01",
+  "reviews": [
+    {
+      "rid": 592,
+      "title": "you get what you pay for",
+      "text": "I like this product for the price and what it does. Set up and setting alarms are sooooo confusing there are too many buttons. The instructions are confusing. You can tell it’s made from super cheap plastic too. for $20 you get what you pay for."
+    },
+    {
+      "rid": 835,
+      "title": "Perfect for the person who has difficulty waking up!",
+      "text": "Love that it gradually increases the light, just like a sunrise and then if you are unable to wake to that, it will then try to wake you by music also gradually increasing in vol."
+    },
+    {
+      "rid": 496,
+      "title": "Fun gift",
+      "text": "I loved this so much I bought one for my dad too. He loves waking up gently to the sound of birds chirping (though in my opinion, they don't sound very much like real birds!)"
+    },
+    {
+      "rid": 413,
+      "title": "Perfect clock",
+      "text": "This is the best clock I have ever had. I wish I had discovered this earlier because I have been waking up so fresh for months now - just because of this clock. Why oh why didn't I get this earlier"
+    },
+    {
+      "rid": 716,
+      "title": "Makes waking up easier",
+      "text": "I love this product. I have a hard time waking up in the morning and it’s very helpful!"
+    },
+    {
+      "rid": 760,
+      "title": "The cheap alternative",
+      "text": "The buttons to turn the alarm and light on and off are difficult to find, even with the light on. I guess that keeps me out of bed longer between snoozes. Whatever, it's still annoying."
+    },
+    {
+      "rid": 382,
+      "title": "Love it",
+      "text": "My kids live it, specially the light that changes as it's time for the alarm to go off. They love it they say it's like seen the sun rise."
+    },
+    {
+      "rid": 64,
+      "title": "Wow",
+      "text": "I was so incredibly happy... ...That they let me return this. The sounds will drive you crazy, but at least that will wake you up? The sunrise mode is perfect, as long as you like your sun to rise in jerky spurts. Starts out too bright and finishes too dimn, so you are either going to wake up with the first glare or not at all."
+    },
+    {
+      "rid": 731,
+      "title": "Great clock, good value and options",
+      "text": "A bit difficult to program with the instructions included. Like the soft light wake up before the alarm."
+    },
+    {
+      "rid": 56,
+      "title": "Meh...  I would have expected better for the price...",
+      "text": "I ordered 2 for my kids the Christmas. It works great as a clock. Radio/Speakers sound crisp and clear. The Volume controls are not as good as I hoped for. Hard to set a low volume to sleep to. Level 1 is just a little too loud. Controls are kind of clunky and when I press buttons on the face the unit wants to slid or fall over. Not as big as I was expecting either. I bought it on sale, but would not pay $40 for it. It tells time....."
+    },
+    {
+      "rid": 948,
+      "title": "Lughts are various colors but not natural.",
+      "text": "Light level stepped and low light too bright. Returned for a more expersive model with continuously progressive intensity levels."
+    },
+    {
+      "rid": 430,
+      "title": "its very nice and good quality",
+      "text": "Just received this today. its very nice and good quality. Wish it had more sounds like rain and thunder but oh well its a great buy!"
+    },
+    {
+      "rid": 39,
+      "title": "It's Okay - I don't always wake up to the light.",
+      "text": "I went with a cheap sunrise alarm clock because I wasn't sure if it would work. I find that I don't always wake up to the light. Luckily, there is a sound option that will come on at the set time if the light hasn't woken you up. If you want to give a sunrise alarm clock a try and don't want to spend a lot of money, this is a good option. The quality is not amazing (the alarm sound choices for example are not very nice), but it works. I've been using it for about 2 months."
+    },
+    {
+      "rid": 786,
+      "title": "Absolutely love this alarm clock",
+      "text": "Absolutely love this alarm clock. Was afraid it wouldn't wake me up, but it honestly works perfectly! It gently wakes me up, making me more happy and less cranky to get out of bed in the morning."
+    },
+    {
+      "rid": 379,
+      "title": "Very Cool",
+      "text": "Love waking up to light not sound. My hubby said my light is soooo loud! Haha works for him too without any noise at all."
+    },
+    {
+      "rid": 612,
+      "title": "Not easy to operate",
+      "text": "This clock is very cheaply made and was returned because of the limited functions of the light."
+    },
+    {
+      "rid": 823,
+      "title": "Very difficult to figure out",
+      "text": "This is the worst, most un-user friendly, loudest alarm clock ever made. It’s a pain to set up. Difficult to find a radio station and on volume level one it’s too loud. I bought this for my daughter & regret it. She’s nine and cannot figure it out. I’m 40 and can barely figure it out."
+    },
+    {
+      "rid": 767,
+      "title": "Garbage.",
+      "text": "Not user friendly. i got it as a gift for xmas and have been slowly trying to work through the functions, but i have come to a simple truth about this product. it is poorly designed and cheaply made. I am looking forward to throwing it out."
+    },
+    {
+      "rid": 176,
+      "title": "Sunset and rise is great, volumn is too loud",
+      "text": "Pro, I like the sunset and sunrise on this clock. It helps my children have a little time to read on their own while slowly reducing the light and having them go to sleep on their own. The con, I feel like the volumn is too high. I wish it would go lower in volumn. I have it set to 1 and have placed some tape across the speakers to reduce the sound for my kids' night stands but because of the tape the sound quality is not as great."
+    },
+    {
+      "rid": 701,
+      "title": "Started out great but after 3 weeks one of numberes doesn’t fully ...",
+      "text": "Started out great but after 3 weeks one of numberes doesn’t fully display and one of the three light level settings totally doesn’t work!"
+    },
+    {
+      "rid": 814,
+      "title": "SOO Bright!",
+      "text": "Bought these for my kids bedrooms to give alarm clocks a try. They love selecting a colored light for bedtime, but its SO bright! Wish there was a dimming feature."
+    },
+    {
+      "rid": 281,
+      "title": "Stoped working after 2 months.",
+      "text": "This was a great alarm clock at first. My daughter loves it. But after two months of use the alarm won’t work anymore. We’ve tried everything and the alarm just won’t go off anymore. Very disappointed as it should Last for years not two months."
+    },
+    {
+      "rid": 782,
+      "title": "Good for the price",
+      "text": "Not very intuitive, but really good product once you figure it out."
+    },
+    {
+      "rid": 349,
+      "title": "Unreliable",
+      "text": "An unreliable product. I bought it because it looked fun and would make my daughter very happy with all the colors, but the interface and setup for all of these options is very confusing. It has stopped working out of the blue a coupe of times. Unfortunately I can not return this anymore. I will go for a simple clock, with fewer options but that can at the very least be reliable."
+    },
+    {
+      "rid": 720,
+      "title": "Great wake up clock",
+      "text": "Great wake up clock. The directions are not detailed enough an I wish there was more info, plus I found an error."
+    },
+    {
+      "rid": 617,
+      "title": "Is it 9:40, 9:43, 9:48? Or maybe 9:5-something?",
+      "text": "I have had this for about a month. I love waking up to the light, which is the basic function of this product. However, within just a few weeks of use, the LED light displaying the time became inconsistent. It does not show all parts of the number, so it is not possible to tell the time - an essential function of a clock!"
+    },
+    {
+      "rid": 673,
+      "title": "Five Stars",
+      "text": "We purchased this alarm clock for my 9-year-old son. He loves the nightlight feature!"
+    },
+    {
+      "rid": 250,
+      "title": "Night Life",
+      "text": "This clock make a great night light as well. Happy with the built in radio because who listen to radios in this day and age. My 11 year old love it!! I also brought one for my 40 year old sister."
+    },
+    {
+      "rid": 13,
+      "title": "Need to read instructions but great product",
+      "text": "I wish setting it up was a little easier, or adjusting things, but I do find myself having to refer to paper instructions I didn't throw away. Other than that this truly works great, you can have just daylight gradually wake you up as the light gets brighter & brighter (I set on my nightstand), or you can also add bird sounds or a couple other sounds I forget the choices, I chose the birds chirping. Made waking up a little more pleasant and easy for me since I'm not a morning person and I started a new schedule in winter time, so when mornings are even darker. Great product I recommend it."
+    },
+    {
+      "rid": 708,
+      "title": "Love it for my 7 year old",
+      "text": "I love this, my 7 year old and 2 year old wake up happy and on time! Best decision ever, the sunrise feature makes a woeld of difference"
+    },
+    {
+      "rid": 632,
+      "title": "Cute addition to our room.",
+      "text": "Love it for my backup alarm clock. Display is dim enough that it won't bother me at night. I like how it slowly wakes you up by turning on a dim light and slowly becoming bright."
+    },
+    {
+      "rid": 294,
+      "title": "Great buy..",
+      "text": "I got this alarm clock for my 8 yr old to help her be more responsible at getting up in the morning. We’ve had it for almost 2 weeks and it is definitely getting the job done. I love the fact that the light comes on about 5 mins or so before the alarm sounds. She has taken the Initiative in getting up and ready... allows me a couple more mins of sleep."
+    },
+    {
+      "rid": 654,
+      "title": "Only one alarm setting",
+      "text": "It’s a great product. My biggest issue is you can only set one alarm time so I have to change t often. The buttons are sensitive and difficult to deal with as well."
+    },
+    {
+      "rid": 798,
+      "title": "Great",
+      "text": "My 8 an 11 year old boys use this and love it. They sleep in our basement that doesn't have good morning light and used to be really crabby in the mornings. Now they are up earlier that us most days 😂"
+    },
+    {
+      "rid": 659,
+      "title": "Not worth your money.",
+      "text": "This broke on me right away. It didn’t even last 6 months. Save your money."
+    },
+    {
+      "rid": 723,
+      "title": "Poor sound quality, jarring light display.",
+      "text": "Light doesn't gradually increase and is too bright in it's initial setting; alarm sounds are very artificial and too high-pitched/loud even on the lowest volume."
+    },
+    {
+      "rid": 976,
+      "title": "Great clock",
+      "text": "I really enjoy waking up to the sunrise and listening to the soothing music instead of a 'beeping' alarm. Will by as gifts this year."
+    },
+    {
+      "rid": 143,
+      "title": "Short cord and loud on lowest setting",
+      "text": "The clock is nice. The cord is extremely short and you are advised not to use an extension cord. It is also a usb that goes into a plug and I am not thrilled with the fit. The one other complaint is that the lowest volume is a bit too loud, if ypu just want to listen to the radio. It is a nice clock and the light is a nice effect."
+    },
+    {
+      "rid": 374,
+      "title": "I love this clock",
+      "text": "I love this clock. It is very effective at subtly waking me without shocking me awake. I often wake up with the increasingly bright light, before the actual alarm goes off. I have already recommended it to several members of my extended family."
+    },
+    {
+      "rid": 78,
+      "title": "Clear but bright",
+      "text": "I bought this for my 10 year old daughter asa digital clock for her room. We hoped the colored circle surrounding the clock would be a fun display but it’s very bright - too bright for her to sleep with as she doesn’t like Avery bright nightlight. But it’s very pretty and bright for daylight use. It’s nice that the numbers have a setting for either dim or bright, so it would be nice if the colors also had a dim setting but they do not. Otherwise a nice clock"
+    },
+    {
+      "rid": 733,
+      "title": "stopped working after 6 months",
+      "text": "I wanted to love this alarm clock. The time is way too bright, even at the lowest setting. The sound is very poor quality. Generally, it isn't the easiest alarm clock to set up and adjust from a day to day basis. After 6 months, the alarm \"wake up\" stopped working."
+    },
+    {
+      "rid": 732,
+      "title": "Good gift",
+      "text": "It's pretty cool, the color change is awesome but the only downfall is the louder you turn the volume up the more static it creates and you can barely make out the words on the radio"
+    },
+    {
+      "rid": 829,
+      "title": "Stylish clock - great value!",
+      "text": "Our young daughter loves this clock! She can change colors according to her mood and it’s easy to read. She loves the fact that it is stylish and looks great in her room."
+    },
+    {
+      "rid": 326,
+      "title": "No wonder it’s so cheap",
+      "text": "Invest in a proper expensive one. No way will this light wake anyone up. It’s so weak. The speakers are terrible, really bad quality sound. However it makes a nice side lamp for the room"
+    },
+    {
+      "rid": 787,
+      "title": "Worthless for Nature Sounds",
+      "text": "I bought this to use the nature sounds function as a white noise machine, but it is useless for that. The natural sounds loop every 2-3 seconds and the clock does not display time while they are playing."
+    },
+    {
+      "rid": 597,
+      "title": "Beautiful nature sounds and music",
+      "text": "Kind of difficult to use got to play with it"
+    },
+    {
+      "rid": 361,
+      "title": "An alarm clock is actually supposed to work!!",
+      "text": "I have had this clock for almost a year now. Worked great initially. Now I am experiencing what others have...the alarm actually working is unreliable. It will turn the light on 30 minutes prior, but the alarm will never actually go off. Defeats the purpose all together! I won't say junk...but it's trust is pretty important in an alarm clock."
+    },
+    {
+      "rid": 247,
+      "title": "Good and cheap",
+      "text": "This is the most amazing alarm clock. I was afraid it would be just cheap and useless, but it hasn't had any trouble. I wake up so much easier now that the room has some light in it already. It's nice that it stimulates the sun slowly rising so that I think it's actually time to wake up instead of 5 am."
+    },
+    {
+      "rid": 257,
+      "title": "Great clock",
+      "text": "Got five of them. Four out of five told me they love the clock, well after what would be considered polite thanks. For all i know the fifth re-gifted. I may buy one for myself."
+    },
+    {
+      "rid": 610,
+      "title": "Perfect alarm clock for kids and adults",
+      "text": "This is a great alarm clock with a lot of features and options. Great quality and a great price."
+    },
+    {
+      "rid": 978,
+      "title": "Life changing",
+      "text": "Life changing!!!! I love this alarm. Such a peaceful way to wake up."
+    },
+    {
+      "rid": 465,
+      "title": "Colorful night light!",
+      "text": "Clock is big. Radio is strong. Color is a nightlight loving it! Only thing I'd want is for the numbers to change colors too!!! Maybe the company can add that feature later"
+    },
+    {
+      "rid": 205,
+      "title": "Love this clock!",
+      "text": "This clock is so cheerful! I just love the color changing option, and also that you can turn that off. You can also turn off the clock light completely for a very dark bedroom, which is important to me."
+    },
+    {
+      "rid": 466,
+      "title": "NO SNOOZE feature",
+      "text": "Only complaint is there is no snooze feature. I need a snooze feature"
+    },
+    {
+      "rid": 742,
+      "title": "Colorful!",
+      "text": "Inexpensive! The lights are bright and colorful. Setting the alarm is not the easiest."
+    },
+    {
+      "rid": 822,
+      "title": "Teen son loves it",
+      "text": "My son loves his so much he bought one for his sister’s Christmas present"
+    },
+    {
+      "rid": 808,
+      "title": "when it works it's ok",
+      "text": "often just doesn't work, no alarm, no sound, no light, nothing but the clock"
+    },
+    {
+      "rid": 310,
+      "title": "Absolutely recommend it.",
+      "text": "We loved this clock. It wakes you up gently. you can pick different color and sound options for waking up and going to sleep time. Highly recommend."
+    },
+    {
+      "rid": 810,
+      "title": "Two Stars",
+      "text": "Light is too bright...and it doesn't allow you to dial in radio stations."
+    },
+    {
+      "rid": 480,
+      "title": "Hard to use",
+      "text": "I love how the light gradually gets brighter when it is time to wake up but setting this clock is a nightmare! The buttons and getting it programed was terrible."
+    },
+    {
+      "rid": 347,
+      "title": "Cute but not functional for an audible alarm",
+      "text": "Ok, super cool design I thought. But unless you have super sensitive hearing, you'll sleep right through all alarm options. And you have to leave it plugged in as it loses it's charge rapidly."
+    },
+    {
+      "rid": 298,
+      "title": "It doesn't work",
+      "text": "Nope. This thing is a pain to set and seems to just randomly reset itself . I like the concept, but this product is not recommended. Maybe I should have tried a higher quality one and spent a few more dollars"
+    },
+    {
+      "rid": 718,
+      "title": "Good basic alarm clock",
+      "text": "Very good large display. My daughter loves the sunrise feature. The time gets messed up every few weeks. Not sure if we have a faulty piece."
+    },
+    {
+      "rid": 795,
+      "title": "Good product",
+      "text": "This is a good alarm clock. The product came to my house so quickly I’m very impressed! I now ordered a second one and my kids love this alarm clock! Great product and great shipping!"
+    },
+    {
+      "rid": 939,
+      "title": "Great product great value!",
+      "text": "So many features with such a reasonable price. My daughter loves it.. be sure to engage the battery or it lags in time."
+    },
+    {
+      "rid": 744,
+      "title": "Must have",
+      "text": "I like this product, And my favorite part is the clock is the neon color , radio and alarm"
+    },
+    {
+      "rid": 530,
+      "title": "Alarm volume sucks",
+      "text": "Piece of crap! Could not adjust the volume of the alarm to be loud at all. Whether any tone or radio. May try over the weekend to figure it out. DO NOT BUY THIS"
+    },
+    {
+      "rid": 568,
+      "title": "Quit working after 5 months",
+      "text": "Was fine for a while and I liked it, but quit working in less than 5 monts."
+    },
+    {
+      "rid": 309,
+      "title": "Good clock, bad cord.",
+      "text": "Clock works great and is good for our son who can't read the clock yet. Only thing was that the power cord did not work right out of the box."
+    },
+    {
+      "rid": 815,
+      "title": "Awesome nightlight!",
+      "text": "Great clock for our son and doubles as a nightlight."
+    },
+    {
+      "rid": 93,
+      "title": "Love rising with the sun",
+      "text": "This clock is a life changer. I noticed how easy it is to wake up in the summer, but struggle to wake up in the darker winter months and ended up with this clock as a trial in \"rising with the sun\" all year long. It is a natural fade to wake up. I use the 10 minute fade in to wave sound and it is gentle and works to make me feel awake even in the darkest mornings. I don't use the radio mode or any of the other colors."
+    },
+    {
+      "rid": 253,
+      "title": "I would not recommend this product",
+      "text": "The sunrise function would go off in the middle of the night even though I scheduled it for early in the morning before work which disturbed my sleep. Then after using it for 30 days it just stopped working. I thought maybe it was the battery and bought new ones and replaced the battery but that didn't work either. I would not recommend this product. A complete disappointment and waste of money. I want my money back."
+    },
+    {
+      "rid": 476,
+      "title": "No longer abruptly woken up",
+      "text": "This gradually wakes me up like a natural sunrise so I don't have an alarm scaring me awake. Much more peaceful"
+    },
+    {
+      "rid": 428,
+      "title": "Kids love it",
+      "text": "It is a great replacement for all the nightlights we have broken over the years. Perfect in every way."
+    },
+    {
+      "rid": 75,
+      "title": "I get a rude awakening when I get what seems like a flashlight to the face suddenly",
+      "text": "I thought this would wake me up gradually. Instead, I get a rude awakening when I get what seems like a flashlight to the face suddenly...30 minutes before I wanted to get up. After that, I am unable to fall back asleep, and end up waking up in a worse mood than when I used a standard alarm clock."
+    },
+    {
+      "rid": 548,
+      "title": "Good for the price",
+      "text": "I can't figure out how to turn the alarm sound off without turning off the light, too. Other than that, I like it pretty well."
+    },
+    {
+      "rid": 416,
+      "title": "I like the bedtime feature where you can set the light ...",
+      "text": "I’ve been using this for the last several weeks. It works as instructed and has pleasant alarm sound options. I like the bedtime feature where you can set the light to dim over a set time frame (15 min, 30 min, etc.) As much as I like it, I’m not waking restfully as I had hoped to. Perhaps I need to give it more time."
+    },
+    {
+      "rid": 323,
+      "title": "Wanted to like it but it just fell short. Had to return.",
+      "text": "Really wanted to like this product. Great idea but the light that comes on is way to bright and only has one setting, instant on. Maybe if had the ability to slowly dim on it would be better. We purchased this to teach our 3 year old to wake up for daycare and it was a bit too much for her age group."
+    },
+    {
+      "rid": 684,
+      "title": "Awesome housewarming gift for family",
+      "text": "My niece likes it for her new bedroom and housewarming gift for her. She can change colors, listen to radio, and set up alarm."
+    },
+    {
+      "rid": 348,
+      "title": "I wish I bought this sooner!",
+      "text": "I’m obsessed with this alarm clock. It’s made waking up so much easier for me. No more loud obnoxious phone alarms. The gentle light allows you to begin waking up and ease into your morning. I think for the price it’s a great value. Highly recommend!"
+    },
+    {
+      "rid": 934,
+      "title": "Not the greatest that I thought it would be!",
+      "text": "For some reason this clock goes to military time every night. Unfortunately, the alarm won’t sound because of this."
+    },
+    {
+      "rid": 783,
+      "title": "I like the size",
+      "text": "I like the size, look, and features of the clock. The display is too bright for my daughter's room in the night and it is too complicated for her to work the features."
+    },
+    {
+      "rid": 328,
+      "title": "The plug socket came lose - But Home labs replaced the product",
+      "text": "The clock has been amazingly well so far, until the plug socket came lose. Now the clock wont power on. I haven't been able to use this for 6 months Edit: I called their service line available on the back of the product, and they are sending me a new one. The person I spoke to has been very friendly. The customer service definitely deserves a 5 star"
+    },
+    {
+      "rid": 950,
+      "title": "One Star",
+      "text": "Very hard to operate...4 people tried to set it...just too complicated."
+    },
+    {
+      "rid": 82,
+      "title": "Check The Backup Battery",
+      "text": "Backup Battery not working on MY clock. Power went out sometime last night, or early morning. The pull tab was removed, plus I installed a brand new battery. The alarm did not work with the backup battery and I missed a 7:30am appointment. I am in the process of a return. For others that own this clock. If an alarm is important to you (and it is for me), I recommend you check this option. Other than this problem, the clock worked good."
+    },
+    {
+      "rid": 599,
+      "title": "Decent clock",
+      "text": "Nice clock. Not so easy to Program. Can’t use colors for wake up feature"
+    },
+    {
+      "rid": 301,
+      "title": "Ok",
+      "text": "Quality and functionalities are ok, important disadvantage is that the minimum volume level using the radio is way too loud for a regular room and cannot be modified, annoying."
+    },
+    {
+      "rid": 318,
+      "title": "Terrible quality! Don't waste your time!",
+      "text": "The controls for this clock are unintuitive and the buttons are difficult to press. The alarm did not always go off so we had to set a cell phone alarm just in case. The speaker sounds awful! It sounds like it's made out of a tin can. The lowest volume setting is way too loud. The \"nature\" sounds are a joke and are not remotely soothing. How did such a poorly designed alarm clock get so many good reviews? My happiest experience with this product was shipping it back for a full refund."
+    },
+    {
+      "rid": 813,
+      "title": "Purchased as a gift",
+      "text": "This was a gift for grand daughter. She loves it. It works as expected."
+    },
+    {
+      "rid": 204,
+      "title": "Granddaughter loves it",
+      "text": "Bought for granddaughter. She loves it. Infact, she gets upset if we forget to turn it on. We use it as a sleep timer. Ex: Radio plays softly, light begins bright & slowly softens then, it shuts off. True to depiction & description."
+    },
+    {
+      "rid": 780,
+      "title": "Clocks on Clocks ⏰",
+      "text": "I love love love this clock easy to read, set, and good for kids!!!!"
+    },
+    {
+      "rid": 87,
+      "title": "Great clock, I use it for the USB powered light in my small RV!",
+      "text": "I purchased this for its USB-powered light for a small RV! Easily enough light to dress by. The clock is also easy to set and read from any distance. FM sound fidelity is good, but not stupendous. There are simplified instructions printed on the back of the unit, but you'll still need the manual to do everything this clock does. The manual could have darker and larger print. This clock has a button battery to keep the set time, and USB cord and wall socket to power the FM radio, sleep sounds, and light. I liked all the sleep sounds except the ocean sound, which sounded like jets flying overhead!!!"
+    },
+    {
+      "rid": 388,
+      "title": "Disappointed in this product",
+      "text": "I bought this clock because of the changing colors - but mine does not change colors - it just looks like a light bulb - there is NO color at all. I gave it two stars because the digital clock works and the metal stand is sturdy."
+    },
+    {
+      "rid": 573,
+      "title": "Only lasted for 1 month",
+      "text": "This product worked great... for a month. The clock still works, but the alarm no longer works. The return period (30 days) just expired so now I’m stuck with a non-working alarm clock"
+    },
+    {
+      "rid": 581,
+      "title": "Great night light",
+      "text": "He loved the night light aspect but it does nothing to wake him up. He sleeps like the dead."
+    },
+    {
+      "rid": 895,
+      "title": "Unobtrusive way to wake up!",
+      "text": "Good alarm clock. Looks very pretty and is easy to use. The slow light up feature makes wake up smoother."
+    },
+    {
+      "rid": 842,
+      "title": "Eh",
+      "text": "Pain to set the alarm. Excessive buttons and overall a bit complicated honestly."
+    },
+    {
+      "rid": 137,
+      "title": "Cute alarm clock",
+      "text": "Thank god for the instructions. Other than the buttons, it's very cute. I got this for my 13 year old who recently found intrest in an alarm clock. He likes to go to sleep listening to the radio. Its bright and love the color changes."
+    },
+    {
+      "rid": 19,
+      "title": "Light is super bright when it first comes on!",
+      "text": "I had high hopes for this alarm clock, but it was not at all what I was looking for! First off, it was tricky to program and the radio function was hard to figure out. I was also concerned with the volume...even the lowest setting seemed really loud in a quiet room when first waking up. And then it came time to actually be woken up. The light started coming on 30 minute before my alarm and it was like someone had turned on a light in my bedroom! I had to quickly figure out how to shut the whole thing down. I'll be returning this clock and looking for something else."
+    },
+    {
+      "rid": 776,
+      "title": "Five Stars",
+      "text": "I like it better than the phillips. More options and way, way cheaper. Bought three of them."
+    }
+  ]
+}

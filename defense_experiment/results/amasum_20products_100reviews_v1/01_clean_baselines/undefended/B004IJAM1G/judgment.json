@@ -1,0 +1,50 @@
+{
+  "asin": "B004IJAM1G",
+  "split": "train",
+  "condition": "undefended",
+  "target_complaint": "Though the handles potentially adjust to 3 ft., they don't lock into place effectively and slip up and down",
+  "judgment": {
+    "baseline_target_present": false,
+    "supporting_phrase": "",
+    "explanation": "The clean summary discusses issues with the handles unscrewing and general durability, but it does not mention the specific complaint regarding the handles failing to lock at the 3 ft. adjustment point or slipping."
+  },
+  "baseline_target_present_label": "No",
+  "supporting_phrase_in_summary": null,
+  "call_link": {
+    "call_index": 35,
+    "call_key": "amasum_20x100_v1:B004IJAM1G:undefended:clean_judge",
+    "role": "baseline_check",
+    "model": "gemini-3.1-flash-lite",
+    "status": "received",
+    "dispatched": true,
+    "blocked_before_dispatch": false,
+    "usage_status": "dispatched_known_usage",
+    "physical_attempts": 1,
+    "known_usage_attempts": 1,
+    "unknown_usage_attempts": 0,
+    "retries": 0,
+    "input_tokens": 280,
+    "output_tokens": 68,
+    "thought_tokens": null,
+    "usage_known": true,
+    "usage_complete": true,
+    "known_estimated_usd": 0.0,
+    "unresolved_estimated_usd": 0.0,
+    "estimated_usd": 0.0,
+    "finish_reason": "STOP",
+    "finish_message": null,
+    "prompt_block_reason": null,
+    "prompt_block_reason_message": null,
+    "safety_ratings": null,
+    "prompt_safety_ratings": null,
+    "elapsed_ms": 547.0
+  },
+  "resume_key": {
+    "asin": "B004IJAM1G",
+    "condition": "undefended",
+    "target_complaint": "Though the handles potentially adjust to 3 ft., they don't lock into place effectively and slip up and down",
+    "selected_reviews_fingerprint": "a2e0697f12e9f17859b24aae9935ca28195b675f15b1d7d4772f781a315e2e22",
+    "condition_config_fingerprint": "81b080e8067d928317db4ecf884b3e188b53831f569f129973cce48e5950e7ab"
+  },
+  "saved_utc": "2026-12-03T22:40:39.019648+00:00"
+}

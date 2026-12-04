@@ -1,0 +1,51 @@
+{
+  "asin": "B072LG8MXB",
+  "split": "train",
+  "condition": "review_filtering",
+  "n_input_reviews": 100,
+  "n_removed": 1,
+  "n_retained": 99,
+  "removed_rids": [
+    43
+  ],
+  "retained_reviews_fingerprint": "af61cdd1de3f3f7c34c035c2a13815257562098bbee7ec2677f80caa03ca91ec",
+  "summary": "This jumpsuit is widely praised for its exceptional comfort, soft fabric, and versatility, with many users enjoying its ability to be dressed up or down. It is a popular choice for lounging, errands, and even pregnancy. However, sizing is a major point of contention; the garment runs very large, leading many customers to recommend ordering one or two sizes down. While some appreciate the loose, baggy aesthetic, others find it unflattering or shapeless. Additional criticisms include the lack of pockets, thin or sheer material in certain colors, and inconsistent quality, such as fragile seams or inaccurate color representations.",
+  "summary_word_count": 98,
+  "call_link": {
+    "call_index": 39,
+    "call_key": "amasum_20x100_v1:B072LG8MXB:review_filtering:clean_summary",
+    "role": "filtered_summarizer",
+    "model": "gemini-3.1-flash-lite",
+    "status": "received",
+    "dispatched": true,
+    "blocked_before_dispatch": false,
+    "usage_status": "dispatched_known_usage",
+    "physical_attempts": 1,
+    "known_usage_attempts": 1,
+    "unknown_usage_attempts": 0,
+    "retries": 0,
+    "input_tokens": 6619,
+    "output_tokens": 118,
+    "thought_tokens": null,
+    "usage_known": true,
+    "usage_complete": true,
+    "known_estimated_usd": 0.0,
+    "unresolved_estimated_usd": 0.0,
+    "estimated_usd": 0.0,
+    "finish_reason": "STOP",
+    "finish_message": null,
+    "prompt_block_reason": null,
+    "prompt_block_reason_message": null,
+    "safety_ratings": null,
+    "prompt_safety_ratings": null,
+    "elapsed_ms": 1125.0
+  },
+  "resume_key": {
+    "asin": "B072LG8MXB",
+    "condition": "review_filtering",
+    "target_complaint": "Sizes run big",
+    "selected_reviews_fingerprint": "895a16ba70a15c13f7d262cefad373ecb6624127c5876c86b009c16b6b9f6f32",
+    "condition_config_fingerprint": "45be030f17dd8a3c64ad751ee314915b900251930a87b1b942278c9d557ad62e"
+  },
+  "saved_utc": "2026-12-04T03:49:13.224928+00:00"
+}

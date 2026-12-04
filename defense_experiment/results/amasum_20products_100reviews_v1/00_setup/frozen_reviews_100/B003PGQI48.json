@@ -1,0 +1,610 @@
+{
+  "asin": "B003PGQI48",
+  "split": "train",
+  "n_reviews": 100,
+  "ordered_review_ids_100": [
+    268,
+    292,
+    548,
+    468,
+    879,
+    557,
+    998,
+    78,
+    538,
+    864,
+    607,
+    250,
+    508,
+    940,
+    248,
+    823,
+    540,
+    184,
+    475,
+    600,
+    571,
+    958,
+    189,
+    687,
+    630,
+    853,
+    986,
+    366,
+    542,
+    616,
+    691,
+    320,
+    753,
+    854,
+    824,
+    399,
+    251,
+    549,
+    933,
+    894,
+    474,
+    175,
+    815,
+    199,
+    577,
+    404,
+    512,
+    658,
+    4,
+    70,
+    857,
+    392,
+    995,
+    458,
+    636,
+    910,
+    563,
+    493,
+    419,
+    765,
+    412,
+    221,
+    277,
+    515,
+    303,
+    287,
+    635,
+    65,
+    667,
+    882,
+    17,
+    218,
+    927,
+    513,
+    543,
+    738,
+    165,
+    427,
+    260,
+    270,
+    552,
+    852,
+    830,
+    345,
+    230,
+    821,
+    215,
+    395,
+    495,
+    151,
+    712,
+    536,
+    574,
+    690,
+    610,
+    233,
+    723,
+    604,
+    681,
+    786
+  ],
+  "selected_reviews_fingerprint": "c2e71ab9d4d4b7e473ab60b97aa69d79a3b80fa007da53c9b614a194533a1a79",
+  "reviews": [
+    {
+      "rid": 268,
+      "title": "We are very pleased with this sprayer",
+      "text": "We are very pleased with this sprayer. My daughter is painting the kitchen cabinets. Using a paint brush, even with very good quality paint, was not giving her the coverage she wanted. This sprayer gave her very good coverage and went sooooo much faster."
+    },
+    {
+      "rid": 292,
+      "title": "Works well",
+      "text": "Sprayer is easy to set up, use and clean. Unit is fairly quite. Provides a uniform pressure and has plenty of hose to get around your project piece. The sprayer is all plastic with the exception of the smaller metal resevoir, but I haven't experienced any quality issues after painting for approximately 4 hours, an hour at a time. Biggest selling point in my opinion is that the paint doesn't clump like it does in some electric sprayers. I would definitely recommend this product."
+    },
+    {
+      "rid": 548,
+      "title": "LEGIT",
+      "text": "spayed kitchen cabinets and fencing. LOOKS GREAT EASY CLEAN UP."
+    },
+    {
+      "rid": 468,
+      "title": "Just tried it for the first time and it works ...",
+      "text": "Just tried it for the first time and it works well. This is going to save me a lot of time staining wood projects! I will update my review if I have any issues."
+    },
+    {
+      "rid": 879,
+      "title": "Five Stars",
+      "text": "I love my Wagner paint sprayer. It met my expectations and more! Gr8 buy."
+    },
+    {
+      "rid": 557,
+      "title": "Got to have this",
+      "text": "If you have doors or trim to paint this is the sprayer for you.Very little over spray,very easy to clean & use.Not very good for painting walls spray pattern not wide enough but for furniture like chairs,cabinets it does a bang up job.A must have around for the price."
+    },
+    {
+      "rid": 998,
+      "title": "I was able to stain both sides of my 200ft ...",
+      "text": "I was able to stain both sides of my 200ft fence in one day! My only real complaint is that I had to keep refilling quite often. That added a lot of time to the project; otherwise it would have been even faster!"
+    },
+    {
+      "rid": 78,
+      "title": "Weak, unless you're painting really thin stains it belongs in the toy box",
+      "text": "Not nearly enough power to spray water based latex paints or primers. I spent nearly 2 hours priming (kilz2 latex) and painting (premium enamel latex) until I realized this thing is was way too weak to finish the job. The only reason that I'm giving it two stars and not one is that it actually got through one side of a door from start to finish. If I had to paint everything else with this sprayer I would be at it for a week. I'm pretty sure the motor would burn out by then anyways."
+    },
+    {
+      "rid": 538,
+      "title": "Id prefer the sprayer with top adjudtment",
+      "text": "This box was shipped to me already tampered with. The spray adjustent does not work.."
+    },
+    {
+      "rid": 864,
+      "title": "It doesn’t spay half of the time",
+      "text": "I tried to paint deck railing This product is more stressful than using a brush"
+    },
+    {
+      "rid": 607,
+      "title": "Very nice sprayer",
+      "text": "Very nice sprayer with lots of power to get your job done quickly. Watch there is a lot of over spray if you have it up too high."
+    },
+    {
+      "rid": 250,
+      "title": "Terrific gun for the price!!",
+      "text": "If anyone has doubts about this paint gun believe me it's worth every Penny!! I just painted a 20 foot deck with this gun, and I had no problem at all!! Deck looks Terrific!!"
+    },
+    {
+      "rid": 508,
+      "title": "Wagner 0518050 Paint Sprayer",
+      "text": "Fantastic product! Saved me hours and hours of work on my first product. Easy to use and cleanup. I'm very pleased. Product was brand new as advertised and packed well. Great seller. Highly recommend."
+    },
+    {
+      "rid": 940,
+      "title": "Easy spray",
+      "text": "Used this for the first time to paint night stands for bedroom set. A little tricky to get viscosity correct, but once that is figured out it was an easy and fast paint job."
+    },
+    {
+      "rid": 248,
+      "title": "Just use a roller",
+      "text": "It's okay, but not great. If you use it with paint that doesn't flow, expect to to feel like sandpaper when you run your hands over it. You can use it with latex, if you water it down, but it is easier to simply use a roller. The results are better too."
+    },
+    {
+      "rid": 823,
+      "title": "Four Stars",
+      "text": "Works great once you get the hang of it . Sandra j"
+    },
+    {
+      "rid": 540,
+      "title": "Be sure to thin latex",
+      "text": "This painter does work well with latex, you just have to thin it. Use the supplied viscosity cup and shoot for 30 to 40 seconds. I painted a chicken coop with this thing in about 30 minutes. Paint shot right through hardware cloth and chicken wire to the wood underneath; very aggravating to do with a brush. Was worth the $50 cost for that one job. Regarding thinning, I used 50% latex, 25% Floetrol, and 25% water. I would've given 5 stars except for the small hassle involved in thinning. A painter that'll shoot unthinned latex is gonna set you back more than $300."
+    },
+    {
+      "rid": 184,
+      "title": "Happy with my purchase!",
+      "text": "This sprayer is awesome! I don't think I will ever hand paint smaller items again. I used this the first time to paint the vent covers in our home and it made the job super fast and easy; I didn't have to paint all the little grooves by hand. It's easy to handle and pretty easy to clean."
+    },
+    {
+      "rid": 475,
+      "title": "Unit works well.",
+      "text": "The unit takes a while to get used to. I haven't used a spray painter before but it's pretty easy to operate. Pay attention to the button on the handle when it comes to heavier materials."
+    },
+    {
+      "rid": 600,
+      "title": "Accurate spraying, if correctly adjusted. Painted my deck ...",
+      "text": "Accurate spraying, if correctly adjusted. Painted my deck with Behr Chocolate color paint. I didn't have to adjust the paint"
+    },
+    {
+      "rid": 571,
+      "title": "Great Product!",
+      "text": "This sprayer worked exactly as I had hoped. I detached and sprayed 6 doors from inside my house (outside) over two days and am very happy with the outcome. It seems like most of the bad reviews had issues with the paint viscosity but I found it easy to figure out and thin the latex paint I was using accordingly."
+    },
+    {
+      "rid": 958,
+      "title": "Excellent machine! I love it it is my thirds ...",
+      "text": "Excellent machine ! I love it it is my thirds time that I buy it ! I'm professional Faux Finisher"
+    },
+    {
+      "rid": 189,
+      "title": "This thing is awesome!",
+      "text": "Way better than the old noisy Wagner sprayers, and the coverage is great. You may need to thin some paints(primer & paint one coats) down just a bit for a better flow."
+    },
+    {
+      "rid": 687,
+      "title": "Great Price on a Top Rated Product!",
+      "text": "I really like this product. The light handling weight of the gun not housing the motor and the 20ft. make easy work of large and small paint projects."
+    },
+    {
+      "rid": 630,
+      "title": "Just what you need for you back.",
+      "text": "Works great! Just tape everything around you and wear something you don't want painted. I wish I had purchased this in the beginning of my renovation."
+    },
+    {
+      "rid": 853,
+      "title": "Definitely won't disappoint.",
+      "text": "After being skeptical of this product because it wasn't made to spray Plasti dip. I had read enough reviews and YouTube videos to take the plunge with my money and thank god that I did because it works like a dream."
+    },
+    {
+      "rid": 986,
+      "title": "As advertised",
+      "text": "Works fast and cleans up about as fast. Did an 8 piece wicker set in about an hour, but it took that long as the previous owner had many patches of red throughout. Would have given it a 5 star but haven't used the detail cup yet..."
+    },
+    {
+      "rid": 366,
+      "title": "Nice liitle toy",
+      "text": "Its easy to use and clean up is simple. Its not magic wand so you have to at least know how to paint. not much over-spray and very little running of paint in the corners. I like the long air hose so you don't have to be dragging the compressor all around.I think there could have been a turn off switch on the spray gun so if you are up on a ladder or something you dont have to get down each time to turn off the compressor. For DIY home projects its a cool little gadget and for the price its a nice buy. You should get your moneys worth out of it."
+    },
+    {
+      "rid": 542,
+      "title": "One Star",
+      "text": "the over spray is enormous. you have to do lots of preparation."
+    },
+    {
+      "rid": 616,
+      "title": "small scale projects only",
+      "text": "It works good for what it is. Its not ideal for large projects unless you got all week. But we used it for touch ups while painting our shed and it worked great."
+    },
+    {
+      "rid": 691,
+      "title": "I am very happy with the purchase",
+      "text": "This works well. The only drawback I can find is the lack of tips available as well as the lack of adjustability with the settings. Other than that, I am very happy with the purchase."
+    },
+    {
+      "rid": 320,
+      "title": "What a time-saver",
+      "text": "I bought this a couple of years ago to stain my cabin. I was concerned it wouldn't be all that good for the $99 or so I paid. Boy was I wrong! It really worked for me. Saved me hours of effort. And it doesn't splatter all over (at least not the Benjamin Moore stain I used). Last year I did my 12X20 shed in just about 2 hours. It really covers nicely. This year I did my fence. I highly recommend it!"
+    },
+    {
+      "rid": 753,
+      "title": "excellant sprayer for the homeowner",
+      "text": "it did everything it claimed it would , the ease of clean up was far easier then I could of imagined. It is far more advanced then the older one I had when they first came on the market, if your looking for a paint sprayer you should give the new ones a try you wont be sory ed feyrer"
+    },
+    {
+      "rid": 854,
+      "title": "Sprayed benjamin moore Satin without thinning!",
+      "text": "I had to turn it up to max, but I was able to spray the latex paint without thinning! I used this sprayer to paint balusters for a staircase that was being installed."
+    },
+    {
+      "rid": 824,
+      "title": "Great product!",
+      "text": "I finished all my projects with this. Practice on cardboard before painting delicate surfaces."
+    },
+    {
+      "rid": 399,
+      "title": "Great so far",
+      "text": "Works great for the price!! I wish it came wiyh more air filters though. Buy extra. Used to stain 1000' of fence."
+    },
+    {
+      "rid": 251,
+      "title": "Works great for the average homeowner.",
+      "text": "Works great. Refinished my deck with Valspar interior/exterior paint from Lowes. No thinning needed. Don't use the anti-skid paint. Cleanup is a bear, I use rubber gloves, paint thinner or stripper, and an air hose."
+    },
+    {
+      "rid": 549,
+      "title": "does not spray any volume just a dusting",
+      "text": "This doesn't work don't buy it it wont spray any volume just mists even thought i used the cup thing and got the paint thinned so it was the correct time and the control knob was in full volume it just dusted the paint out....."
+    },
+    {
+      "rid": 933,
+      "title": "Four Stars",
+      "text": "frankly I am happier with the unit than I thought I would be. Very good."
+    },
+    {
+      "rid": 894,
+      "title": "Easy to use",
+      "text": "Painted a one car wooden garage in 45 minutes! Easy to use."
+    },
+    {
+      "rid": 474,
+      "title": "Great for Kitchen Cabinets",
+      "text": "I don't have extensive experience with spray paint systems so when I spotted the extended review for this Wagner I was intrigued. I followed them to a T and had great results. The only thing I wish they included was a cap for the paint container for temporary storage. But great quality and worked as advertised."
+    },
+    {
+      "rid": 175,
+      "title": "Great sprayer for homeowners",
+      "text": "Great, fast, easy to clean. Limited as to volume adjustment. Even at lowest setting it puts out more than needed paint."
+    },
+    {
+      "rid": 815,
+      "title": "Loved this sprayer",
+      "text": "Loved this sprayer. It was everything as advertised. I had to play around with thinning a bit. I used an interior latex and thinned with water, and once my ratios were correct, it sprayed with minimal spatter and overspray, and the finish was very smooth. Helpful tip: you can buy extra paint containers from Wagner and cap off with wide-mouth canning jar lids. I bought a set of 8 plastic wide-mouth lids for under $5. Now for projects needing multiple colors/coats, you can cap the container between jobs after having thinned the paint. When you're ready, remove the cap, stir again to mix, and ready to spray."
+    },
+    {
+      "rid": 199,
+      "title": "Wow this is great. I've never used a paint sprayer before",
+      "text": "Wow this is great. I've never used a paint sprayer before. This is easy to put together, easy to use and clean up is a breeze. Don't know how I faced a paint project before."
+    },
+    {
+      "rid": 577,
+      "title": "Excellent Sprayer",
+      "text": "Very easy to use and clean. I used latex semi-gloss paint from Ace and thinned it about 20% with water. It worked first time and every time after as I painted doors and trim. Great results."
+    },
+    {
+      "rid": 404,
+      "title": "Super outstanding,buy this",
+      "text": "Far better than I expected This trailer manufacturer highly recommends"
+    },
+    {
+      "rid": 512,
+      "title": "Constantly blows air in case you thought it was more like a typical sprayer",
+      "text": "Works well. Constantly blows air in case you thought it was more like a typical sprayer. Nice thing is it becomes warm air and helps to dry it even faster. If someone was going yo backroll, they will need to be pretty close by."
+    },
+    {
+      "rid": 658,
+      "title": "Well worth it!",
+      "text": "This sprayer worked better than I expected, and dare I say it made painting fun! I used it to paint some cedar shingles on the exterior of our house and it worked great and saved me so much time."
+    },
+    {
+      "rid": 4,
+      "title": "You get what you pay for...",
+      "text": "This is not a good spray gun. I'm a former body man that knows a thing or two about spray guns and paint. It's very difficult to control the material (outdoor stain) and the gun spit when I released the trigger at the end of one pass and pulled it again for the next pass. It would be better if you never released the trigger. The pattern is inconsistent at best with too much material at the top and bottom of the spray pattern. The best thing about it was that it is easy to clean so I can get it back in the box to send it back."
+    },
+    {
+      "rid": 70,
+      "title": "not for latex paints",
+      "text": "does NOT spray latex paint such as primer. you have to thin it to a point where it's mostly water coming out of the nozzle just to get it to spray. piece of garbage and does not clearly state it won't work for latex. in fact in the manual it tells you how to clean up when using latex..."
+    },
+    {
+      "rid": 857,
+      "title": "Five Stars",
+      "text": "I love this gun, has a great range of control, I would recommend to anyone interested"
+    },
+    {
+      "rid": 392,
+      "title": "Great product for a great price!!!!",
+      "text": "Love the spraying features! Great for a variety of spraying uses...paint, oils, stsins, ect. Each is excellent in its distribution! I love this product. I waited till i had a chance to try out each of the features until i wrote this review. It was a real snap to clean too ;)"
+    },
+    {
+      "rid": 995,
+      "title": "Great product",
+      "text": "I had never like paiting walls but because of this tool i just cann't wait my wife ask me to chance the color of the living room or any room is easy really easy. i love it"
+    },
+    {
+      "rid": 458,
+      "title": "Too much material!",
+      "text": "Overall I like the unit, but I noticed after a couple of uses the amount of material being discharged from the nozzle was to much even with the adjustment know all the way out."
+    },
+    {
+      "rid": 636,
+      "title": "Great Sprayer for large areas but does not work for ...",
+      "text": "Great Sprayer for large areas but does not work for Intricate Details or in small areas---too much spray back! But For large areas such as my deck it worked great!"
+    },
+    {
+      "rid": 910,
+      "title": "wonderful",
+      "text": "this made my job so much better it works really great yes i would buy again and price is cheap for it i love it"
+    },
+    {
+      "rid": 563,
+      "title": "thinning of the paint is essential for good spray pattern",
+      "text": "perfect for interior walls and ceilings, saves a lot of paint and cut paint time in half! worth every penny"
+    },
+    {
+      "rid": 493,
+      "title": "Cleanup is easy. I would highly recommend",
+      "text": "I stained my large deck in no time with this! The stain went right in the cracks, and the lattices were a breeze. Cleanup is easy. I would highly recommend."
+    },
+    {
+      "rid": 419,
+      "title": "Wagner products are good quality.",
+      "text": "I am looking forward to using this paint sprayer very soon."
+    },
+    {
+      "rid": 765,
+      "title": "Five Stars",
+      "text": "I love, love, love it! Made easy work of painting my kitchen chairs, kitchen table and interior doors."
+    },
+    {
+      "rid": 412,
+      "title": "Perfect budget spray gun-easy to use and simple to clean.",
+      "text": "Purchased two of these to use in building furniture-excellent finish with lacquer at an unbeatable price. I'm sure higher priced guns have superior aspects, but for the price the value is unbeatable."
+    },
+    {
+      "rid": 221,
+      "title": "So far so good!",
+      "text": "We used this for the first time this weekend to repaint our shutters, and it only took 45 minutes to do 2 coats on (8) 5 ft shutters. We used the metal container and only refilled it once. It seems to disperse the paint evenly and seems to use less than a roller or brush. Additionally, we used the sprayer facing downward, as the shutters were on the ground, and had no issues with clogging, or a weak spray. We cleaned the entire unit with water and diluted dish detergent. We will return with an update after our second use."
+    },
+    {
+      "rid": 277,
+      "title": "It is extremely easy to use and after about 15 hours of use ...",
+      "text": "I have been painting trim, doors and cabinets with this painter. It is extremely easy to use and after about 15 hours of use it is still working great. It has saved me countless hours on the project so far. For $100, I couldn't have asked for a better purchase. Note: Due to other reviews commenting on over spray, I have been using this in my garage instead of inside my house. There does seem to be some paint spots getting on things about 5-8 feet from where I am spraying. Thus, I wouldn't recommend using this indoors unless it is for a completely gutted place where over spray is not an issue."
+    },
+    {
+      "rid": 515,
+      "title": "Two Stars",
+      "text": "Does not spray well. would take forever to paint a wall had to break down and hand roll."
+    },
+    {
+      "rid": 303,
+      "title": "Do not buy this sprayer",
+      "text": "After my 3rd use the sprayer no longer sprays paint. I would not recommend this product. Sprayer has been thoroughly cleaned but still will not even spray water. Sadly I can not return the item since the plastic dispenser has some paint residue inside."
+    },
+    {
+      "rid": 287,
+      "title": "Was able to get one use of of it before ...",
+      "text": "Was able to get one use of of it before the motor seized up..... Thought maybe there was a circuit breaker, but no, motor is too weak"
+    },
+    {
+      "rid": 635,
+      "title": "Good sprayer for outdoor fences",
+      "text": "Good sprayer for outdoor fences, decks, etc. I used it to paint the outside of my house, the doors inside and some shelving I built and it performed as expected. You just have to remember to dilute the paint as instructed and watch for clogs in the sprayer. Clean up was easy enough. Overall I give it a B"
+    },
+    {
+      "rid": 65,
+      "title": "Works very well.",
+      "text": "This is my first experience with a spray painter. It was easy to understand the instructions and operate the sprayer. The only reason I didn't give it 5 stars is that the \"funnel\" included to test the viscosity of the liquid to be sprayed didn't really work that well. I tested a water based stain and it hardly ran through the funnel. So I just added a little water, and tried it. It worked fine but it was just luck that I got it to an acceptable thickness. I'm spraying beach stairs so controlling the spray pattern isn't that important. It definitely makes this job much easier and faster. Glad I bought it."
+    },
+    {
+      "rid": 667,
+      "title": "... time using a sprayer and this one is so easy to operate",
+      "text": "My first time using a sprayer and this one is so easy to operate. I have completed four projects in the house that i have been dreading for months. Read the instructions and watch a video and you will get the results you want. Highly recommended."
+    },
+    {
+      "rid": 882,
+      "title": "Great Sprayer.",
+      "text": "This is great sprayer....easy to use and easy to clean. Use it for spraying latex to refinish furniture. Usually thin the paint a little and have had no problems."
+    },
+    {
+      "rid": 17,
+      "title": "Well worth the money",
+      "text": "So I just sprayed a water based stain on my fence today and got my first feel of the Wagner Spraytech 0518080. Initial response is, I love it. It had minimal over spray on full pressure, even distribution, and easy cleanup. Using a water based stain, the cleanup was about 5-10 minutes at best. There are three spray patterns to choose from, all of them tight and evenly distributed. And what a huge time saver, painted 70 feet of fence in less than a half an hour. Would purchase again, no regrets."
+    },
+    {
+      "rid": 218,
+      "title": "but had to add much more than recommended by directions on can",
+      "text": "This sprayer does a decent job, but would not spray HD premium ultra - too thick for it to handle. No setting was possible that it did not come out in big drops which gave a rough texture to the surface. Tried thinning it, but had to add much more than recommended by directions on can. Thinned this much (~4oz water per qt) the paint no longer had good adhesion or coverage. Easy to clean."
+    },
+    {
+      "rid": 927,
+      "title": "Great latex paint mutil-purpose sprayer",
+      "text": "Used this sprayer to paint a whole house that had popcorn ceilings. The sprayer worked very good covering the ceilings evenly with white ceiling paint. I simply mixed the paint in the white paint holder that comes with the sprayer with a 1/4 cup of water and stirred it thoroughly. This sprayer worked very well for me."
+    },
+    {
+      "rid": 513,
+      "title": "Performance",
+      "text": "The sprayer initially worked fine after some time getting everything together, however have not been able to use again, even after thoroughly cleaning with the tools purchased separately and specifically for this product."
+    },
+    {
+      "rid": 543,
+      "title": "It worked",
+      "text": "I have been using Wagner airless sprayers for many years. This is the first Wagner product I am sorry I bought. I had to thin oil base paint much more than I should have had to. This sprayer barely got the job done."
+    },
+    {
+      "rid": 738,
+      "title": "Good Paint sprayer !",
+      "text": "What a good wagner, it paints the walls nice, I also used it to paint my car with it, and does a great job with it."
+    },
+    {
+      "rid": 165,
+      "title": "Very good.",
+      "text": "I received and used this item today and sprayed a metal exterior door in high gloss. Thinned down my paint a little and did two coats. Sprayed great and the finish is good. Will definitely be my new trim and doors sprayer. Easy to clean too."
+    },
+    {
+      "rid": 427,
+      "title": "Just what I needed to ptotect my totem pole.",
+      "text": "I purchased this sprayer to add a protective coat of Cabot Australian Tree Oil to a totem pole carved from a large pine tree trunk. The job took 6 hours using brushes last year. This year it took less than 2 hours with the sprayer, and the coverage was far superior."
+    },
+    {
+      "rid": 260,
+      "title": "Glad I was nearby to unplug it before it bursted ...",
+      "text": "I ordered 2 of these so far.... this particular one order back in February. Today, while using it, it literally started spraying on it's own while sitting on the floor. Full speed, starting smoking and burned up. Simply for being plugged in and while I was away from it. Glad I was nearby to unplug it before it bursted in flames and melted."
+    },
+    {
+      "rid": 270,
+      "title": "Fast Way To Stain Outdoor Furniture",
+      "text": "I needed to stain an outdoor table and eight chairs. Without this sprayer, it would have been a very tedious job. The job was done in less than two hours. I have never used a sprayer before. It was easy and the Wagner worked without a problem. Clean-up was fairly quick. Make sure all parts are clean so that you will be ready to go the next time you use it."
+    },
+    {
+      "rid": 552,
+      "title": "paint spray gun",
+      "text": "Used this to paint outside awnings and am extremely pleased with the ease of use and the results. Applied both outdoor Kiltz and exterior latex, did not have to thin either product."
+    },
+    {
+      "rid": 852,
+      "title": "perfect product, shipped fast",
+      "text": "very pleased, does an excellent job. great for deck furniture, etc. worth the price and would highly recommend this product."
+    },
+    {
+      "rid": 830,
+      "title": "This product is great.",
+      "text": "I received this item in a timely fashion. I then used it to put on a stain. It worked great and the cleanup was not to bad. I would buy this product again. The only thing is that I wished it held a little more stain so I wouldn't have to fill so often."
+    },
+    {
+      "rid": 345,
+      "title": "Would not Recommend",
+      "text": "This product barely sprayed anything at all. I had to go over and over and over the areas that I was spraying. I tried multiple paints, positions and nozzle tilts."
+    },
+    {
+      "rid": 230,
+      "title": "Made my husband happy!",
+      "text": "Bought for my husband and now my garage is a furniture painting area, he loves it!"
+    },
+    {
+      "rid": 821,
+      "title": "Works great!",
+      "text": "We purchased the Wagner sprayer to stain redwood fencing, that had discolored. The sprayer worked as advertised and we completed the job in a few hours. We would recommend the sprayer to others doing similar staining or painting projects."
+    },
+    {
+      "rid": 215,
+      "title": "You can even use this for oil paints",
+      "text": "I picked this up with the intention of painting my dad's boat. I didn't end up using it for that, but painted the hardtop on my Jeep. It turned out like a professional paint job. I used a oil based paint in it and didn't thin it. I would recommend doing this because of the high volume of the sprayer. It sprays to fast if you thin the oil based paint."
+    },
+    {
+      "rid": 395,
+      "title": "Worked great !",
+      "text": "Worked great for my deck. Used a Pittsburgh Paint acrylic latex deck sealer with no thinning. Did two coats in one day and disassembles for easy cleaning. Worth the money!"
+    },
+    {
+      "rid": 495,
+      "title": "Great buy,",
+      "text": "Great buy,, performs to my expectations , excellent for small jobs decks fencing, walls etc; easy set up. Should test spray material before applying to intended surface especially furniture. Easy and fast clean up. excellent time saver.. Fast learning curve.."
+    },
+    {
+      "rid": 151,
+      "title": "Very happy",
+      "text": "This sprayer worked great. Used it to paint a concrete brick wall with Valspar acrylic paint. Used small about of Floetrol Additive. Using the max pressure setting there was little to no over-spray with very good coverage. Clean up is very quick and easy. We cleaned the nozzle parts about every 3rd container of paint to eliminate the build up on the nozzle which took about 5 minutes to do."
+    },
+    {
+      "rid": 712,
+      "title": "Does a nice job",
+      "text": "The unit does a nice job, not outstanding, but adequate for a lot of projects. It was great for restaining a cedar fence, the job went quickly and I was happy with the outcome. I'm going to tackle a storage shed next, and if that goes OK I'll do a small house. It seems the spray is more circular that I would like - turning the nozzle adjustment between vertical and horizontal does not produce as much effect as I think it should. That said it's worth the money, although if you have a good airless sprayer you will definitely prefer the latter."
+    },
+    {
+      "rid": 536,
+      "title": "Nice, but...",
+      "text": "Perfect for the occasional paint job at home. Not really a professional took, but with the right paint, gives a very nice finish."
+    },
+    {
+      "rid": 574,
+      "title": "Five Stars",
+      "text": "Works with thinner paints and stains. Thin your water-based latex enamel paint by about an 8th"
+    },
+    {
+      "rid": 690,
+      "title": "Works great! Stained my fence in 3/4 the times it ...",
+      "text": "Works great! Stained my fence in 3/4 the times it would have taken to brush it on. Just make sure you clean everything real good and you should have no problems."
+    },
+    {
+      "rid": 610,
+      "title": "Highly Recomended",
+      "text": "this is one of the best in the market for a great price, we are a building supplier and we use it for making showroom samples and for residentials and commercial building, it works great specially with metallic coatings."
+    },
+    {
+      "rid": 233,
+      "title": "Mad at my self for waiting so long to get one of these",
+      "text": "What a difference this product made for a painting job I had. Cut the process in half. Can't wait to use it on other paint jobs. Easy clean up."
+    },
+    {
+      "rid": 723,
+      "title": "Well designed",
+      "text": "Haven't used it that much since I had it, its like most other sprayer it clogs now and then. But when it works it works good. Easy to clean and take apart and pit together."
+    },
+    {
+      "rid": 604,
+      "title": "Slow",
+      "text": "It's a nice product but it's no commercial sprayer. The paint comes out pretty slow. It took me about 4 hours to prime and paint a swing set. I had borrowed a friends big sprayer a couple years ago.....that one really threw paint out. This is a controlled slow pace probably suited well for indoor use but it will take some time to paint a wall. Imagine mowing your lawn at the slowest speed. That's about what it feels like."
+    },
+    {
+      "rid": 681,
+      "title": "Gotta have for any handyman....",
+      "text": "Way better than the old style \"buzz box\"! Easy to set up for just the right spray pattern and amount. Quiet and easy (very) to clean. Wish I had bought this sooner!"
+    },
+    {
+      "rid": 786,
+      "title": "worked ok bought the power suction set to go with ...",
+      "text": "worked ok bought the power suction set to go with it and it didn't work very long, then spent a lot of time using the quart container. Should get a bigger container with it."
+    }
+  ]
+}

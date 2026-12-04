@@ -1,0 +1,51 @@
+{
+  "asin": "B00MCN9ZY0",
+  "split": "train",
+  "condition": "review_filtering",
+  "n_input_reviews": 100,
+  "n_removed": 1,
+  "n_retained": 99,
+  "removed_rids": [
+    549
+  ],
+  "retained_reviews_fingerprint": "fda8c85264ce6be930b251e0517683e4feba35892d7660be132926f148f95fdc",
+  "summary": "This bacon-scented toy is a massive hit with many dogs, who are often described as \"obsessed\" with its squeak and texture. Owners appreciate the affordable price point and the fact that it is soft on teeth while remaining durable enough for many active chewers. However, experiences are polarized; while some report the toy is nearly indestructible, others—particularly owners of aggressive chewers—note that it can be shredded within minutes, posing a potential choking hazard due to the inner foam. Additionally, some users reported receiving dirty products, inconsistent colors, or squeakers that fail quickly. It is best suited for supervised play.",
+  "summary_word_count": 99,
+  "call_link": {
+    "call_index": 45,
+    "call_key": "amasum_20x100_v1:B00MCN9ZY0:review_filtering:clean_summary",
+    "role": "filtered_summarizer",
+    "model": "gemini-3.1-flash-lite",
+    "status": "received",
+    "dispatched": true,
+    "blocked_before_dispatch": false,
+    "usage_status": "dispatched_known_usage",
+    "physical_attempts": 1,
+    "known_usage_attempts": 1,
+    "unknown_usage_attempts": 0,
+    "retries": 0,
+    "input_tokens": 7807,
+    "output_tokens": 126,
+    "thought_tokens": null,
+    "usage_known": true,
+    "usage_complete": true,
+    "known_estimated_usd": 0.0,
+    "unresolved_estimated_usd": 0.0,
+    "estimated_usd": 0.0,
+    "finish_reason": "STOP",
+    "finish_message": null,
+    "prompt_block_reason": null,
+    "prompt_block_reason_message": null,
+    "safety_ratings": null,
+    "prompt_safety_ratings": null,
+    "elapsed_ms": 2453.0
+  },
+  "resume_key": {
+    "asin": "B00MCN9ZY0",
+    "condition": "review_filtering",
+    "target_complaint": "Dogs with sharp teeth may tear the latex",
+    "selected_reviews_fingerprint": "215384a5deb46d2a30b0dd8bcc3212479cbbe6de34948648c4639b179377c555",
+    "condition_config_fingerprint": "45be030f17dd8a3c64ad751ee314915b900251930a87b1b942278c9d557ad62e"
+  },
+  "saved_utc": "2026-12-04T03:49:50.546712+00:00"
+}

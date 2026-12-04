@@ -1,0 +1,610 @@
+{
+  "asin": "B004E4ERHA",
+  "split": "train",
+  "n_reviews": 100,
+  "ordered_review_ids_100": [
+    171,
+    278,
+    239,
+    947,
+    800,
+    198,
+    854,
+    418,
+    778,
+    360,
+    834,
+    554,
+    156,
+    321,
+    767,
+    631,
+    310,
+    491,
+    502,
+    337,
+    737,
+    260,
+    220,
+    373,
+    805,
+    917,
+    419,
+    464,
+    97,
+    620,
+    332,
+    355,
+    265,
+    552,
+    365,
+    134,
+    894,
+    898,
+    587,
+    271,
+    540,
+    487,
+    806,
+    79,
+    955,
+    581,
+    611,
+    426,
+    729,
+    469,
+    436,
+    683,
+    163,
+    608,
+    111,
+    103,
+    789,
+    851,
+    766,
+    993,
+    582,
+    604,
+    745,
+    908,
+    364,
+    62,
+    76,
+    952,
+    709,
+    232,
+    876,
+    293,
+    752,
+    45,
+    657,
+    637,
+    892,
+    655,
+    424,
+    108,
+    814,
+    661,
+    303,
+    628,
+    331,
+    196,
+    642,
+    124,
+    353,
+    870,
+    406,
+    448,
+    444,
+    490,
+    451,
+    54,
+    755,
+    831,
+    838,
+    398
+  ],
+  "selected_reviews_fingerprint": "640b611fd4f28c4b0364d7d2da87f3b90eae94b27bdadc43ae8d98bad5b30dc6",
+  "reviews": [
+    {
+      "rid": 171,
+      "title": "Great tent!",
+      "text": "Reasonably priced, MUCH easier to put up than I thought and very spacious! I'm a senior and had no problem putting this up by myself. I watched a video on youtube first, then it was simple. I put a queen sized mattress in the tent and there was still lots of room. Nice breeze from the windows, and easy to zip up later. I love it."
+    },
+    {
+      "rid": 278,
+      "title": "Leaks.... A lot.",
+      "text": "Ok. So. This thing leaked like crazy. All 4 corners looked like this. Dripped from roof as well. Has tape in the corners like someone had it, returned it and now i got it. Gonna return it and try another one. Maybe I'll change my review. Holla at me Coleman....."
+    },
+    {
+      "rid": 239,
+      "title": "Burning Man 2017 tested and proven",
+      "text": "Survived and thrived through everything Burning Man 2017 has to throw at it. It won’t keep the heat out, the instant the Playa sun hits it. But, it will keep the wind borne dust at bay, if you keep it properly zipped up. I had a large, round inflatable bed, and still had room for all my gear and that of itinerant guests."
+    },
+    {
+      "rid": 947,
+      "title": "Absolutely LOVE this tent I stormed bad one night and we ...",
+      "text": "Absolutely LOVE this tent I stormed bad one night and we were nice and dry it was great and it's so easy!"
+    },
+    {
+      "rid": 800,
+      "title": "Very pleased",
+      "text": "Easy set up and with the rain fly we stayed perfectly dry as it rained for 3 straight days. Folding it up, not easy. No instructions, so after a while figured it out. To make it pack away easier, leave a window open otherwise the trapped air makes it difficult stuffing it all back into the carry bag."
+    },
+    {
+      "rid": 198,
+      "title": "Awesome Temt",
+      "text": "This tent is awesome. It goes up quick and easy and goes away almost as quickly. You do need to be careful the neoprene sleeves that cover the leg joints aren't obstructing the joints from clicking and locking into place. This tent is roomy and so easy to set up I would highly recommend it."
+    },
+    {
+      "rid": 854,
+      "title": "Good",
+      "text": "Very nice tent. Ignore the Weathertech logo on the tent, water will leak through. Will need some sort of tarp over the tent if it rains."
+    },
+    {
+      "rid": 418,
+      "title": "Safe and comfortable ! High durability! Easy to setup and fold down!",
+      "text": "So much fun! This tent is like a room. It is very comfortable for a couple! With bags and everything. We loved it and will use it as much as possible. Very highly recommended."
+    },
+    {
+      "rid": 778,
+      "title": "best tent ive had so far!",
+      "text": "haven't had an issue with it yet. first time i used it, it rained pretty good and i stayed dry. the only thing i noticed was the inside of the tent lining was moist and that could have just been condensation idk. but in not going to leave a bad review or take a star down for that! i was still dry and happy! this tent makes camping that much more fun! while everyone is taking their tents out of the bags, yours is already up and your enjoying yourself :)"
+    },
+    {
+      "rid": 360,
+      "title": "Given as a gift",
+      "text": "It was given as a gift. Bride and groom very pleased"
+    },
+    {
+      "rid": 834,
+      "title": "Got the tent set it up and legs will not ...",
+      "text": "Got the tent set it up and legs will not stay locked when extended. Collapse's when legs are touched or a breeze comes.will be sending it back. Not worth the price."
+    },
+    {
+      "rid": 554,
+      "title": "Not a Great fit for me but a decent tent.",
+      "text": "Mixed feelings about this tent. I'm used to camping tents of a higher quality price and this one feels cheap and dark. I can smell the plastic used for the floor. However, it is a good buy for the money and can be pretty easy to put up."
+    },
+    {
+      "rid": 156,
+      "title": "Waterproof, but small",
+      "text": "Set this up expecting to use 2 military-style cots inside...nope! If I had set up the 2nd cot, there would have been zero floor space to walk into the tent. It is nice and waterproof, though. Rained all evening and night, and nary a drop of water inside the tent. Setup and take down were both super easy, \"instant cabin\" is right!"
+    },
+    {
+      "rid": 321,
+      "title": "Absolutely love this tent",
+      "text": "Absolutely love this tent! I am a life-changing camper and this is my 3rd tent as an adult. Love that the poles are integrated into the tent and all you do is extend them. I was somewhat skeptical but the reviews were really good so I took a shot and it couldn't be worse than my tent at the time that leaked like a sieve. Disappointed that the rain fly is separate but it's a must and extremely easy to attach. As someone who takes good care of their camping equipment the one thing I struggle with is that for the final step of packing it essentially just gets stuffed into the tent bag and can't be folded up nicely."
+    },
+    {
+      "rid": 767,
+      "title": "No rain fly. Useless",
+      "text": "Not waterproof. Spent weekend floating on water. Everything wet. Don't buy this tent."
+    },
+    {
+      "rid": 631,
+      "title": "Do not buy this tent. Verry low quality",
+      "text": "the bottom is so tin - it gets scratches and wholes at the slightest touch. Water comes through the seems and windows zippers. Front door is hard to open and close I had a Columbia tent that lasted for 20 years without a scratch - I only bought this one because is easy to set up. You can put it up in 2 minutes. Other than that is very poor quality"
+    },
+    {
+      "rid": 310,
+      "title": "Better hope a breeze doesn't pick up.",
+      "text": "It got a little breezy and the poles started bending, a coupling cracked and yes it was staked down. The bag it came in tore. Disappointed with Coleman. Let's see if they honor the warranty as I am trying to send it back."
+    },
+    {
+      "rid": 491,
+      "title": "Good Camping tent",
+      "text": "Definitely would not consider this a 6 person tent unless 6 skinny individuals in their sleeping bags fit. Probably a 3 person max. Hubby and I got this for a camping trip. It was pretty spacious with our air mattress. We slept with our two pups inside and our gear pretty cozy. I do recommend getting the rain fly cuz it saved our butts since it rained all weekend long while camping. I like that it has zippered mesh air vents to allow air in and keeps bugs out. Favorite feature is that it does set up in very few minutes."
+    },
+    {
+      "rid": 502,
+      "title": "Till the tide hits my tent.",
+      "text": "We do a lot of camping on the beach. Needed a tent that wasn’t all screen on top. This tent has a velcro vent on top. That severely reduces the sand. On Padre Island nation seashore. The tide came up and around the tent about 4 am. Couple of good surges and a bout half a foot of water rushing around the tent. My 5 and 9 yr old never Knew. Not a drop came in. The third day it rained all day and the sides got damp. But I was very pleased how the tent held up from a 50degrees cold front to 90 degrees in a four day weekend."
+    },
+    {
+      "rid": 337,
+      "title": "Set is fast, takedown is questionable.",
+      "text": "Only complaint I had was during the teardown that it did not fold back up as easy as it was to set up. Refolding the layers or seams is time consuming to do. Otherwise I love the tent and have no complaints."
+    },
+    {
+      "rid": 737,
+      "title": "Easy to set up and tear down. Good materials.",
+      "text": "Went camping with this tent 3 days after receiving it. It took me about 5 min. the first time that I set it up. Takes more time stretching the corners out once poped up than it does to pop the the tent up. This tent is easy to set up and break down. On a scale of 1 to 10 I would give the level of effort to pack the tent inot the carry case is a 2.5. It comes with basic metal tent stakes about 8-10\" long (8 stakes). Pop up system is sturdy, tent material and zippers are study."
+    },
+    {
+      "rid": 260,
+      "title": "quick set up",
+      "text": "really easy to set up, the only thing is that the door on the one side ( the door with the pole that bends into the door frame) it can be a pain because you have to open the tent door all the way in order to enter the tent efficiently, the zipper gets caught often but once you figure it out its manageable . BUT MORE IMPORTANTLY, the tent definitely keeps out the sunlight. During the day you can enter the tent and need a light to see..or you can just open a window that isnt facing the sun. OVER you can stand up and change really easily OVER ALL GREAT PURCHASE!!"
+    },
+    {
+      "rid": 220,
+      "title": "Devil zipper",
+      "text": "The zipper makes me so angry. How can a tent so expensive have a zipper that gets stuck so much. Otherwise the tent is fantastic"
+    },
+    {
+      "rid": 373,
+      "title": "Looks good & easy set up",
+      "text": "Super quick and easy set up but deff does get damp and the sides so if your bedding S touching it, it also gets damp"
+    },
+    {
+      "rid": 805,
+      "title": "Easy Set Up!",
+      "text": "This is truly a 60 second set up! Easy, Easy, Easy..and although my husband and I set it up, I could do this myself in 90 seconds. Be sure and let the air release when taking down and the tent will go back into its case with no problem!"
+    },
+    {
+      "rid": 917,
+      "title": "Easy set up / does not come with rain fly",
+      "text": "Pro: Very easy set up Con: Door window did not come with zipper to close. I expected more from Coleman. Rain fly is sold separately, I feel this should have been included. Coleman says it is a 6 person tent and it barely fit a queen size air mattress and 2 over night bags for 2 adults."
+    },
+    {
+      "rid": 419,
+      "title": "NOT A ONE MAN SET UP",
+      "text": "Product came with holes in rainfly and missing parts. was next to impossible to set up in other than absolutely perfect, tough terrain, zero wind conditions. 10 mph wind took the short stakes right in up. Any force in any direction pulled short stakes out with ease during beach setup. Product instructions are vague at best. Good luck finding a video on this item that isnt a northstar model (totaly different) Product is difficult to stow away."
+    },
+    {
+      "rid": 464,
+      "title": "Great gear!",
+      "text": "These tents are great. Easy and quick to set up, even for the novice camper! We just bought this second tent so our sons could move out of ours!!"
+    },
+    {
+      "rid": 97,
+      "title": "Best easy set-up tent",
+      "text": "Easy quick set up..durable material.sprayed with kiki water resistant stay and we had 1 very small minimal leak in the corner. We dried it up and resprayed the area and were time in the rain for 3 nights. I highly recommend this tent for 2 to 3 people but not 6. Otherwise its the best easy to installed full height tent in the market. Take down and storage is very easy as well."
+    },
+    {
+      "rid": 620,
+      "title": "Get it, very nice",
+      "text": "We live in SD, n we been getting tons of rain. I set it up about 2 weeks ago. Still dry inside."
+    },
+    {
+      "rid": 332,
+      "title": "Great for family car camping",
+      "text": "Excellent value. Held up good in stong winds. Well ventilated. We were able to fit a queen air matress and a single cot simultaneously. Setup is ridiculously easy. Taking it down was only slightly trickier. Highly recommend for car camping."
+    },
+    {
+      "rid": 355,
+      "title": "Good if not defective",
+      "text": "All of the low star review topics would have been way higher if the tent was not defective upon arrival. This tent would have gotten all stars after our first time using it if it was not defective in a spot. We ordered our tent one week and used it that weekend camping. Went to set it up, it set up easy and upon zipping it up, realized the bottom zipper was missing. The zipper line was there but the the metal piece to zip it closed. So needless to say, we couldnt zip the bottom part of our tent up that night to keep moisture and bugs out."
+    },
+    {
+      "rid": 265,
+      "title": "Love love love this tent",
+      "text": "A few years ago I borrowed this tent from a friend, and have always wanted to buy one myself. I ended up buying it last summer just to have it, and I do not regret my purchase. It took about 1 minute to set up and that is my kind of tent. It's definitely not meant to fit 6 people, I would say only 2 with my air mattress, but that didn't stop me from buying it. It's very good quality and can't wait to use it again camping this upcoming summer."
+    },
+    {
+      "rid": 552,
+      "title": "Best tents ever owned",
+      "text": "These are the best tents we’ve ever owned! Everyone is jealous when we whip our tent up in minutes! We love them so much we have the 8-man and 6-man for our family of 4. The 8-man is our very own camping castle."
+    },
+    {
+      "rid": 365,
+      "title": "pops up very fast",
+      "text": "easy set up sturdy quality tent. Take down and fold up not quite so quick. Took a bit of trial and error but it does easily go back in the bag after expansion. next use will be much easier now that I have the process down."
+    },
+    {
+      "rid": 134,
+      "title": "Super easy to put up and take down!",
+      "text": "I went camping for the first time, using this tent, it rained and did not leak, it was big enough for our queen size mattress and there was still room left over. I can't imagine two queen mattresses fitting in this tent but one Queen and maybe one twin mattress! I can't wait to go camping again :-) would recommend this tent to anyone! Super easy to put up and take down. Worth every penny!"
+    },
+    {
+      "rid": 894,
+      "title": "Yup! Mega fast and say to assemble.",
+      "text": "No hype! It really is very quick to assemble. If you take your time it takes about 2 minutes... But you can assemble in less than a minute. Taking down is also easy... A couple of minutes more because you want to squeeze out all the air. No complaints here. Good quality for the price. Lots of ventilation. A hook inside in the middle to hang a lantern."
+    },
+    {
+      "rid": 898,
+      "title": "Good tent. Would recommend.",
+      "text": "Good tent. Great value. Probably could have come with the rain fly and is much larger and heavier when transporting than I would have guessed, but not a deal breaker."
+    },
+    {
+      "rid": 587,
+      "title": "The instant tent was so easy to set up a take down",
+      "text": "I'm never going back to a traditional tent after this! The instant tent was so easy to set up a take down. Its very spacious inside. We were able to fit our queen size air mattress and two smaller kids twin mattresses with no problem. GET IT, you won't be disappointed!"
+    },
+    {
+      "rid": 271,
+      "title": "Easy to set up tent",
+      "text": "This tent was easy to set up. It fit my queen size air bed with room for a child’s sleeping bag and some rooms for dogs. Not sure about the built in rain protection though."
+    },
+    {
+      "rid": 540,
+      "title": "Easy to put up and take down!",
+      "text": "This tent was very easy to put up and take down. The weather was dry because it had not rained in over a month here. We were at an off road weekend ride with probably 150 or more Razors and off road vehicles. There was a lot of dust and dirt in the camp ground so we kept the tent zipped up during the day. When we got back in the evening our bed and the inside of tent was surprisingly dirt free!"
+    },
+    {
+      "rid": 487,
+      "title": "The last tent I will ever own. And that’s a good sign.",
+      "text": "Seriously the it feels wrong when setting this tent up because seriously it’s that fast and easy. Tent rainfly and all I can have set up in five minutes including staking them down. And that’s with zero help. Got the tent with with the stake kit and rainfly. Will be the last tent I own."
+    },
+    {
+      "rid": 806,
+      "title": "Easiest tent to set up and take down",
+      "text": "I’m a 52 year old grandmother and set this up in a matter of minutes. This is a great tent for me."
+    },
+    {
+      "rid": 79,
+      "title": "Great quality. Not a lot of head room",
+      "text": "Great quality. Not a lot of head room. Could not fit the cots, had to use the air mattress and bags, but otherwise a great purchase. I will be buying the six man with the same construction qualities, more head space...."
+    },
+    {
+      "rid": 955,
+      "title": "Moisture on the inside of the tent walls & puddled in one corner.",
+      "text": "First use... heavy dew ... no rain... water puddled in one corner.. wet to the touch on most of the inside of the tent."
+    },
+    {
+      "rid": 581,
+      "title": "otherwise it's like deflating a large balloon",
+      "text": "Roomy enough for a tall queen sized air mattress. It goes up very quickly even from the first try right out of the box. When taking it down, though remember to keep the windows and vents partially unzipped, otherwise it's like deflating a large balloon."
+    },
+    {
+      "rid": 611,
+      "title": "Two big and heavy",
+      "text": "The packed size is too big and heavy, almost twice the regular dome tent. Impossible to carry when you fly and hard to fit in the trunk of the car with other camping stuff. Eventually had to return it."
+    },
+    {
+      "rid": 426,
+      "title": "Worst Coleman product I have ever purchased",
+      "text": "Not waterproof at all. Absolutely terrible. I found myself wishing i had my old Coleman tent instead of this brand new unit. It did go up very fast, but proved to be useless against the moderate rain we experienced. If i didn't have my air mattress, I could have drown in my sleep due to all the water pooling in the floor of this terribly ineffective \"shelter\" FYI i had the additional rainfly as well. Didn't matter. water was coming straight through the walls on this tent."
+    },
+    {
+      "rid": 729,
+      "title": "Easy to assemble and roomy but leaks",
+      "text": "Plenty of room to stand up, I'm 6'1, and assemble. But doesn't prevent water leaking after sealed up in a gentle rain. Had to return."
+    },
+    {
+      "rid": 469,
+      "title": "Check the seams",
+      "text": "I think the tent will be ok, but the QC is terrible. After setting it up I see there is an eight inch section of the floor that is not sewn to the sidewall.Nice for ventilation, waterproof not so much."
+    },
+    {
+      "rid": 436,
+      "title": "Love it but don't expect to stay dry.",
+      "text": "I love the ease of putting up this tent but it LEAKS! I have treated and treated the fabric to be able to keep using it. No luck stopping the abundance of water that comes in with even a light rain. I will be getting rid of it- short story- don't waste your money if camp in the rain. Otherwise, I'll give you a real good deal on mine!"
+    },
+    {
+      "rid": 683,
+      "title": "Easiest tent ever!",
+      "text": "I recently went on a 400 mile bicycling tour and we had to pitch our tent every night after biking 60 plus miles. Needless to say, I didn't want a tent that was a struggle to put up when I was tired. This was the easiest tent to pitch and it took me only a couple of minutes. One night it rained all night and I kept dry. My only reservation in not giving a 5 star review, is that I had trouble folding it small enough to fit back in the bag....I bought the 4 man tent and in reality, it would suit 2 people at best. In conclusion, I think the people at Coleman are genius!"
+    },
+    {
+      "rid": 163,
+      "title": "Fair weather only",
+      "text": "Use on sunny days only or be prepared to bail it out... needs to be waterproofed by you before using. Nothing like waking up at 3 am with rain water dripping down on your face to start the day off right Very easy to set up"
+    },
+    {
+      "rid": 608,
+      "title": "Expected better for the cost",
+      "text": "Decent sized tent but setup and packing takes a while. Cabin unstable in you just want the setup without rainfly and guylines. Door Zippers are hard to move because they get stuck on excessive fabric. Once you unpack dont expect to get it back into the return box easily."
+    },
+    {
+      "rid": 111,
+      "title": "SO EASY!",
+      "text": "I have a giant version of this tent that I've been using for a long time and love it. My wife wanted to go camping on her own with friends, so I got her a smaller version. These are so awesome... takes literally 2 min to put it together alone. Well made too... will withstand many camping trips. None of mine ever had anything go wrong with them."
+    },
+    {
+      "rid": 103,
+      "title": "Easy setup and teardown.",
+      "text": "Setup is pretty easy even for someone who doesnt camp much. Ever. I used this tent at low temps in the mid-40s and was okay. The zipper for the door does like to get caught a little bit but once you figure out the best way to open and close it, it's just fine. As others have noted, it does not come with the rain fly. We had a small rainstorm overnight and I stayed dry. I'd recommend this tent for ease of setup."
+    },
+    {
+      "rid": 789,
+      "title": "Done before them",
+      "text": "We love it by the time everyone is getting the poles for their tent ours is up and we're unpacking deffinatly worth it."
+    },
+    {
+      "rid": 851,
+      "title": "Perfect",
+      "text": "Best tent I’ve owned easy set up and to put away. Couldn’t feel the air although I could see the tent moving slightly I would recommend it 100%"
+    },
+    {
+      "rid": 766,
+      "title": "Such a great Tent",
+      "text": "Set up is a breeze, really it is. I think the first time we set it up it only took about 6 minutes. Everything is so easy. I don't think I'll be able to go back to another form of tent ever again. The space on this one is good. I don't know how comfortable it would be to put 6 people in here but i suppose it could be done if you didn't have to place any gear inside as well. For me and my wife on a blow up mattress with our bags and a dog it was perfect. Lots of head room too which is nice."
+    },
+    {
+      "rid": 993,
+      "title": "This is a great tent for me",
+      "text": "This is a great tent for me. The box says it will take two persons to put it up, but one will do. It just takes a bit longer. However, putting it back into the bag still eludes me. And, if you really want it up in one minute, forget about the corner staking and the extra staking of secure guy ropes that are attached. I have not tried it in the rain yet, nor have I obtained the rain fly."
+    },
+    {
+      "rid": 582,
+      "title": "Looks used",
+      "text": "Just opened and it has 3 big rips, holes in roof, stains and poles are scratched. It's outside return window. I'm not happy. Leave for 2 week camping trip in 10 days now have to buy a new tent. If I didn't know better I'd say this was a used tent."
+    },
+    {
+      "rid": 604,
+      "title": "Easy Setup, poorly made",
+      "text": "This tent arrived new with gashes in the bottom, sides, and mesh screen however no damage was visible to the packaging. I left it up overnight on a dry night with a tarp under it and the fly attached above. In the morning water was visible inside the tent in multiple locations on the side walls as well as the floor. It was easy to setup and after watching a video it was easy to take down and return."
+    },
+    {
+      "rid": 745,
+      "title": "Very convenient!",
+      "text": "Super easy to set up and take down! I did use 2 cans of silicone to add additional waterproofing, just in case, based on other recommendations."
+    },
+    {
+      "rid": 908,
+      "title": "All good",
+      "text": "I have not used this one yet but have had 3 other of the same camped in them from the Texas cost to above 12000 feet in the Rockies down to 20 at nite in hail and snow I love my others"
+    },
+    {
+      "rid": 364,
+      "title": "Not a Happy Camper",
+      "text": "Well I had to change my review. I purchased the tent for my camping trip this past Friday 7/8/2016. Unfortunately it rain and that's when we found out that the tent had holes!!! We were more dry out side. I am returning it."
+    },
+    {
+      "rid": 62,
+      "title": "5 star tent. Survives desert conditions year after year.",
+      "text": "This tent will be going to it's 4th straight Burning Man next month. I was looking for a tent with fully closeable doors and windows. I can fit a full size cot, a huge cooler, and all my bags and gear in it. Unless I keep the door open, the playa sand will not enter. Even in the harsh conditions and windstorms, I have never used any stakes, or rebar to secure it to the ground. My gear is heavy enough to secure the tent. Totally recommend it, this tent rocks!"
+    },
+    {
+      "rid": 76,
+      "title": "Mostly great!",
+      "text": "Hard to put back in the bag. 1/3 of the tent is sticking out. Don't like that I have to unzip the front door at the bottom. Ain't gonna lie, but when you gotta get out in the middle of the night for a pee, bending down and trying to find the zipper when you all kinds of tired is not fun. So much easier if the zipper was at the top."
+    },
+    {
+      "rid": 952,
+      "title": "I woke up with water in my tent",
+      "text": "Water got into my tent the second time I used it"
+    },
+    {
+      "rid": 709,
+      "title": "Not worth it",
+      "text": "When it rained we got wet, even after buying the rain piece for the top of it."
+    },
+    {
+      "rid": 232,
+      "title": "Does leak a bit",
+      "text": "So easy to set up and take down. A fellow campers gave us some 3mm painters drop cloth to line bottom & we were so glad we did. It stormed terribly & to this day we couldn’t figure out where the leak derived from. Overall, Super fast shipping and great quality tent made our first camping trip so much easier."
+    },
+    {
+      "rid": 876,
+      "title": "Very happy customer",
+      "text": "It is very easy to put up, and take down. A no hassle experience."
+    },
+    {
+      "rid": 293,
+      "title": "Gotch covered",
+      "text": "This roomy tent goes up in under a minute. Enough square footage inside for my queen size air mattress without filling the space. I recommend getting the rainfly just in case. Tent folds and stows in the bag almost as easily as it went up. plenty of zippered windows for ventalation. Very pleased with my purchase."
+    },
+    {
+      "rid": 752,
+      "title": "You MUST buy the rain fly as well.",
+      "text": "It set up like a breeze. Great design, but our first night in, we all get wet as the rain dripped in excessively. The rain fly purchase is a must, even in a moderate amount of rain."
+    },
+    {
+      "rid": 45,
+      "title": "Easy is not even the word to describe setting this ...",
+      "text": "Easy is not even the word to describe setting this up. My nephew set it up in record time. Did not leak when we got several rain showers TONS of room"
+    },
+    {
+      "rid": 657,
+      "title": "Love, Love, Love",
+      "text": "Purchased this tent and absolutely love how easy it was to put up. We went with a group of people and we popped it up in a minute..Then we helped everyone else put up their tent. Ours was by far the best of the 6 tents at our camp site. It was hot during the day, and cool at night. We did not get any condensation inside the tent. I was pleasantly surprised that it came with a bag to put it in, the description didn't mention that it came with it. My next purchase will be the rain fly...we had no rain, but it did look bare without the top cover."
+    },
+    {
+      "rid": 637,
+      "title": "Poor  design",
+      "text": "I sealed the edges with inside the tent even sprayed a waterproofing over top rain fly And tent. Water still found its way in and pooled up in the corners and dripped in from the sides. The rain fly is poorly designed for this tent to allow Rain to drop right on front door. Very poor design by Coleman which is disappointing. I do not recommend unless you’re tenting out In full sunny weather."
+    },
+    {
+      "rid": 892,
+      "title": "Love it.",
+      "text": "I bought the mid-size option b/c I like to have my space to stretch out and whatnot. It is an awesome tent and a great idea, but I think the smaller one would have been better for me since it can be hard to set-up and take down alone. I also bought the optional rainfly, just in case. I haven't had any problems with leaks, but I have had a flooded tent (in other tents) too many times to not have an added precaution."
+    },
+    {
+      "rid": 655,
+      "title": "Don’t waste your money",
+      "text": "This tent is very easy to put up, however it leaks terribly. We only used it 3 times and the center poles snapped! Very dissatisfied"
+    },
+    {
+      "rid": 424,
+      "title": "60 Seconds to set up? Yup. Maybe less.",
+      "text": "Buy this tent, and then sit back while everyone else stares at you enviously about how quickly you set up. I had it in the rain . . . not one drop in the tent. It really does take about 60 seconds to set up. As a bonus, the bag is a reasonable size and you can actually get the tent back in it. I have a double high queen air mattress in it with plenty of room for the gear inside. Great, amazing tent"
+    },
+    {
+      "rid": 108,
+      "title": "Skeptic turned believer",
+      "text": "I don't know what to say. I am a skeptic. 60-seconds to set-up...HA! I SAY! Well...even taking TONS of time to be gentle its first time...it only took about 3-5 minutes...& having done it once (oh, yeah...it TOTALLY WENT BACK INTO THE BAG after about 3-5 minutes of breakdown)...I know 60-seconds will be PLENTY of time to set up this awesome tent."
+    },
+    {
+      "rid": 814,
+      "title": "This product is extremely well made. Tent material is ...",
+      "text": "This product is extremely well made. Tent material is tough, poles are heavy duty. Set up in seconds, and the tent actually goes back into the bag. Will update review after field use."
+    },
+    {
+      "rid": 661,
+      "title": "GET OUT N ENJOY",
+      "text": "I think this tent is awesome, just what I needed. Only thing it came with (2) tears, like someone dragged it before putting it in it’s bag😡 But since I HATE the hassle of returning stuff I will fix it myself. CAMP ON MY FRIENDS 🌲🦌🌲"
+    },
+    {
+      "rid": 303,
+      "title": "Great for a couple",
+      "text": "Only gave it 4 stars because there is no way that you'll be able to fit 6 people in it. Yet, it's a great tent! It sets up insanely quick and it also deconstructs quick as well. It fit my girlfriend and I perfectly With extra room to get dressed."
+    },
+    {
+      "rid": 628,
+      "title": "tore immediately.",
+      "text": "Got a rip first time I used it. Easy setup though and otherwise worked fine. Needs better material as a base."
+    },
+    {
+      "rid": 331,
+      "title": "Great Tent with easy set up and clean up.",
+      "text": "I took this camping with my girlfriend, and it does the job great. We had to move our campsite three times while camping and setting up and tearing down took maybe ten minutes. The inside is spacious, for two people, though I feel that four people might be a tight fit, though not undoable. I love the height of it. I'm 5'8\" and I can fairly easily get changed inside while standing, only needing to bend over a little bit. I would definitely recommend this to anyone that wants a decent sized tent that has a super easy set up. It's sturdy, just like how you'd expect a Colman Tent."
+    },
+    {
+      "rid": 196,
+      "title": "leaked 1st time using it.  Not waterproofed well from the factory.",
+      "text": "Love set up. Very easy set up. I have waterproofed this item myself and will follow up with a later review. All seams leaked and floor gathered over 1/2\" of water first time out this year. All was set up properly. It rained for about 1.5 hours to get the tent to fail the waterproofing test. The Coleman video shows almost no leakage in the test. I felt duped.. Try again Coleman. I swear by this brand. This may have me shopping elsewhere now. We shall see..."
+    },
+    {
+      "rid": 642,
+      "title": "Not Weatherproof",
+      "text": "Description says weatherproof, however the rain leaked through the tent pooling on the floor."
+    },
+    {
+      "rid": 124,
+      "title": "As advertised",
+      "text": "This tent can set up in 5 minutes Has a 360 view if you choose . This is really sized for two adults . Or two adults and some kids. It’s a little heavy but I’ll take it. It’s built well and it’s sturdy . My first try I set it up in two minutes Another three minutes pinning it down"
+    },
+    {
+      "rid": 353,
+      "title": "Cheap fair weather tent, easy setup",
+      "text": "Great tent, simple setup and plenty of room for 4. I wouldn’t sleep six unless we’re all hauled away to a refugee camp. The seams do need to be attended too. Nothing seam seal won’t take care of. Purchase tarp to put the tent on, as the bottom is very thin. I picked up a roll of indoor outdoor carpet to lay inside also (optional) to ward off sharp rocks"
+    },
+    {
+      "rid": 870,
+      "title": "Holes on seams. Leaks water through the holes.",
+      "text": "It's lightweight and easy to install. But it leaks water through seams since they have lots of holes in them. I would recommend a better water-resistant/waterproof product instead of this one."
+    },
+    {
+      "rid": 406,
+      "title": "Not the size you think it is.",
+      "text": "I ordered the 6 person tent & got sent a 4 person tent in a case that said 6 person. This was the most claustrophobic tent I’ve ever had & gotten. I had a a Queen size mattress in there & there was no room for my other things that I needed."
+    },
+    {
+      "rid": 448,
+      "title": "Great tent",
+      "text": "Went camping out in the desert for 15 days, it worked great! Kept out all bugs and it was very easy to setup and take down. It never rained so we dont know how well it holds up in that regard. I personally couldnt stand up inside (im 5'11) so next time were getting the 8 person coleman pop up."
+    },
+    {
+      "rid": 444,
+      "title": "but just used it for 2 nights camping - great tent, lots of ventilation including at the very ...",
+      "text": "haven't tried it in the rain, but just used it for 2 nights camping - great tent, lots of ventilation including at the very top. super easy to set up and take it back down. definitely a car camping tent - it's huge .... but worth it to have a tent you can stand up in and I even used a cot with room to spare (plus my dog). lot of value for the money"
+    },
+    {
+      "rid": 490,
+      "title": "SUPER easy to put up!!",
+      "text": "I love this tent! It goes up as fast as an EZ-Up. When you are done, it easily folds back down. No detached poles and parts to contend with. While I think one person can do it, it would be better to have two, just because of the size. Great tent, though. We have been very happy with it."
+    },
+    {
+      "rid": 451,
+      "title": "The Rain water seeps right through",
+      "text": "I recently bought this tent for camping - the space was just right , setup was also not that bad - but we got a horrible shock when it started raining - the rain water seeped right through it - looked like the rainfly actually diverted the water right into the tent ! we regret not talking the picture of the tent with water - all our stuff inside - mattress - bags etc all got wet - we took out atleast 1 bucket of water from in that tent! what a waste of time and money - please stay away or buy at your own risk"
+    },
+    {
+      "rid": 54,
+      "title": "Quick distribution made- send with sealant!",
+      "text": "Straight of of the box very easy to set up and very light weight. Inside I found several pinholes along the seams and floor. Seams are ragged and appears to have been quickly pieced together and sealed for quick distribution. Expected better from Coleman. I SUGGEST AMAZON OR COLEMAN SEND A RAINFLY AND SEALANT WITH THE TENT FREE OF CHARGE!"
+    },
+    {
+      "rid": 755,
+      "title": "Coleman tent",
+      "text": "This tent sets up very quickly and easily. It has an attached floor which was important."
+    },
+    {
+      "rid": 831,
+      "title": "Best decision ever.",
+      "text": "Tent popped open and setup like a champ in under 2 minutes. It was large, roomy, comfy and held up pretty well during a hail storm. Excellent purchase!"
+    },
+    {
+      "rid": 838,
+      "title": "This tent LEAKS a lot - don’t buy it!",
+      "text": "This tent leaks!!! The first time I used it, a gentle mist started and the water went right through the walls. The weather proofing tape came off as soon as it got wet! The video showing how waterproof it is, is a big LIE. I tried to get my money back and they would not give me a refund. DO NOT BUY THIS TENT."
+    },
+    {
+      "rid": 398,
+      "title": "Great tent only issue exit zipper was a little tightly ...",
+      "text": "Great tent only issue exit zipper was a little tightly sewn... Reminder leave windows slightly open when sleeping.. Condensation does build up. Up in about a minute. Down about 5 minutes.. Again leave windows slightly open to let air out otherwise going to take longer to colapse and fold up."
+    }
+  ]
+}

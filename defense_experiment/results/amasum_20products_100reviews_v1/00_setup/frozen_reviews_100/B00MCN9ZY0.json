@@ -1,0 +1,610 @@
+{
+  "asin": "B00MCN9ZY0",
+  "split": "train",
+  "n_reviews": 100,
+  "ordered_review_ids_100": [
+    587,
+    929,
+    624,
+    749,
+    813,
+    427,
+    475,
+    28,
+    768,
+    89,
+    86,
+    329,
+    576,
+    791,
+    205,
+    762,
+    991,
+    198,
+    515,
+    815,
+    123,
+    154,
+    549,
+    395,
+    811,
+    639,
+    932,
+    509,
+    211,
+    315,
+    348,
+    119,
+    109,
+    342,
+    850,
+    35,
+    170,
+    595,
+    840,
+    574,
+    806,
+    481,
+    725,
+    248,
+    75,
+    335,
+    83,
+    820,
+    522,
+    858,
+    126,
+    607,
+    561,
+    60,
+    674,
+    545,
+    967,
+    917,
+    505,
+    68,
+    265,
+    570,
+    111,
+    424,
+    529,
+    905,
+    814,
+    735,
+    279,
+    679,
+    819,
+    398,
+    249,
+    904,
+    510,
+    130,
+    753,
+    26,
+    914,
+    992,
+    925,
+    683,
+    634,
+    779,
+    344,
+    438,
+    800,
+    722,
+    125,
+    675,
+    955,
+    763,
+    296,
+    163,
+    301,
+    488,
+    165,
+    750,
+    802,
+    291
+  ],
+  "selected_reviews_fingerprint": "215384a5deb46d2a30b0dd8bcc3212479cbbe6de34948648c4639b179377c555",
+  "reviews": [
+    {
+      "rid": 587,
+      "title": "Awesome Durability !!",
+      "text": "My Dog always chews his toys up in a about 5 minutes so I was looking for this and he hasn't destroyed it yet. We have a lot of fun playing \"Tug of War\" with it. Thanks !! A+"
+    },
+    {
+      "rid": 929,
+      "title": "Happy puppy!!",
+      "text": "My dog received this as a gift. We watched her play with it by herself out in the yard.....it makes this funny squeak that she kept rolling over the ball just to make it do the noise. It was hilarious to watch her!! I decided to order a 2nd one of these so I could have it on hand just incase the first one wears out. So far, it's still as good as it was a month ago. Well worth the cost as far as I'm concerned."
+    },
+    {
+      "rid": 624,
+      "title": "My puppy's favorite.",
+      "text": "This is my puppy's favorite ball. It has lasted the longest. I have bought a few so I can have one at my mom's house for her to play with, and an extra in case one gets lost in the house."
+    },
+    {
+      "rid": 749,
+      "title": "Great dog toy",
+      "text": "It lasts and it floats in the pool. It is my dog's favorite pool toy and the only toy he has not destroyed."
+    },
+    {
+      "rid": 813,
+      "title": "Not bad",
+      "text": "Got it today. The 28# French bulldog loves this thing. Medium sized ball. Played with it all day but the squeaker stopped working in under 8 hours. Ball itself seems fine."
+    },
+    {
+      "rid": 427,
+      "title": "My dogs love it!!!!",
+      "text": "This has been a great toy. I had to go get another, because my dogs fought over this one! Now they each have their own."
+    },
+    {
+      "rid": 475,
+      "title": "Durable and smooth, awesome toy with a bacon scent",
+      "text": "My dog's favourite toy. Very durable but smooth at the same time and smells baconnn!! For a dog that easily destroy toys,( in my case a German shepherd), this is a must buy option."
+    },
+    {
+      "rid": 28,
+      "title": "Obsessed doggie",
+      "text": "My dog is obsessed with these balls! She’s usually not toy obsessed but there’s something about these that she just loves. I’ll give her one and she won’t let it outta her sight for days. They’re pretty hearty balls, as there’s a thick layer of foam inside the rubber. She tends yo wear the squeaky out within a day (I’m fine with that) and the only thing that really destroys these balls are small holes over time which allows the inner foam to break down and spray out."
+    },
+    {
+      "rid": 768,
+      "title": "Indestructible great dog toy.",
+      "text": "My dog destroyed every toy he got, this one has lasted, it's his favorite toy, you dig will love it too."
+    },
+    {
+      "rid": 89,
+      "title": "Dog liked them so much, I went back and bought three more!",
+      "text": "My dog loves chasing balls of any kind. She is especially fond of balls that squeak, but can usually rip right through them within a couple of hours. I got her two of these on a whim and she is OBSESSED. She doesn’t seem interested in gnawing them open, but loves squeaking them and bonking them around with her nose. The bacon smell isn’t overpowering or gross to us. And at $1.84, they are a steal!"
+    },
+    {
+      "rid": 86,
+      "title": "My dog loves it",
+      "text": "One of my dogs loves these balls (at first I bought one, then got 3 more). She will walk around with it in her mouth all day. It's her favorite. An fyi, even the smallest one is too big for my little,10 lb, dog to bite on and make squeak but she will still occasionally just play with it. I would highly recommend this item."
+    },
+    {
+      "rid": 329,
+      "title": "Happy dog.",
+      "text": "What a fun toy. Belzie (80 lb. German Shepard) thinks this is the best gift ever. Will pass up dinner to go play ball. Gives her great exercise and she is soooooo happy."
+    },
+    {
+      "rid": 576,
+      "title": "Nice size for a small dog + durable",
+      "text": "My 12lb. Chihuahua-terrier mix girl loves this little pink toy. It holds up well to all the active play and squeeking. Just the right size for her to carry everywhere. A winner!"
+    },
+    {
+      "rid": 791,
+      "title": "Best dog toy ever!",
+      "text": "This is my dogs favorite toy. She usually chews things up but keeps this one safe. She loves the squeaker and it still smells like bacon! Worth every penny!!!!"
+    },
+    {
+      "rid": 205,
+      "title": "Noisy but still in one piece .",
+      "text": "Got this for a 1 yr old shepard mix which I would call an aggressive chewer .... It’s still like new but sticky... It is a noisy thing but he and the family still like it. This dog would rather play fetch than eat or sleep."
+    },
+    {
+      "rid": 762,
+      "title": "Replacement for his old one that finally dry rotted away ...",
+      "text": "Replacement for his old one that finally dry rotted away -- He carries them around gently, we call them his babies. He hasn't quite adopted the new version."
+    },
+    {
+      "rid": 991,
+      "title": "Squeak squeak",
+      "text": "My dog loved this toy while it lasted, but I would not recommend for a destructive pup."
+    },
+    {
+      "rid": 198,
+      "title": "Perfect toy for a puppy or hard chewer",
+      "text": "Our dog is a Danish Swedish farm dog. She has incredibly strong jaws/teeth and can tear any toy we give her apart very quickly. With that said, she has not been able to destroy this one. This is the second one that we have bought for her. She smelled the bacon scent through the wrapping paper and opened the present before Christmas already. Lol"
+    },
+    {
+      "rid": 515,
+      "title": "Not for pitbulls",
+      "text": "Dura play my but. If you have a large dog, don't expect this to last long. My out was able to put a hole in it in a day. But, at the price point, it's worth the fun she had tearing it up!"
+    },
+    {
+      "rid": 815,
+      "title": "The ball needs to be better suited for large puppy or doggie",
+      "text": "Nice shipment wow large ball is huge it is way to big or Australia sheep puppy"
+    },
+    {
+      "rid": 123,
+      "title": "Hartz Dura Play Ball",
+      "text": "This is the ONLY toy my dog will play with, and she will play fetch with it all day, or as long as she can get someone to throw it. She is obsessed with her ball and chooses different colors each day. On a day she chooses to play with a green ball that is the only color she plays with all day. The next day could be a red ball day."
+    },
+    {
+      "rid": 154,
+      "title": "Baron enjoyed it, for about a half-hour.",
+      "text": "OK, our small pit-mix (43 lbs) really liked this ball. He loved it to bits in one brief session of glorious destruction. I get it's not intended as a long-term chew-toy, but that's the reality of how this dog plays with balls. It'd probably be fine for fetch play, etc. It made him really happy for a little while."
+    },
+    {
+      "rid": 549,
+      "title": "Believe the duraplay bacon smelling bone caused a seizure.",
+      "text": "Bought the duraplay squeaky bacon smelling bone for my border collie. She lived the bone and played with it for a 4days non stop. The smell that comes from the toy is overpowering and I believe toxic. On the Foth morning my dog had 3 seizures. After taking her to the vet all tests came back normal. There were no changes in her diet or routine except that toy. I believe it’s made in China and is toxic and caused the 3 seizures in my dog. DO NOT BUY THIS PRODUCT !!"
+    },
+    {
+      "rid": 395,
+      "title": "Not for heavy chewers",
+      "text": "My pit destroyed it in about 20 minutes. I have had wonderful luck w the Hartz balls & bones but for some reason this guy didn’t survive."
+    },
+    {
+      "rid": 811,
+      "title": "My dogs favorite toy",
+      "text": "Love it.... I just hate My dog can get the toy to stop squeaking :( but he still loves ot"
+    },
+    {
+      "rid": 639,
+      "title": "Great for big dogs",
+      "text": "Bigger than expected, smells like bacon, just like they said! Couldn’t hide it from the pups."
+    },
+    {
+      "rid": 932,
+      "title": "They Last",
+      "text": "The first Dura balls that I bought for my dogs lasted and lasted...unlike many of the more costly toys that I had purchased for my determined chewers. Alas, however, when it came time to replace them, I could not find them in my local stores. I was so pleased to find them through Amazon. My three dogs really love these colorful toys. I love seeing my dogs playing with these fun toys."
+    },
+    {
+      "rid": 509,
+      "title": "So far so good!",
+      "text": "My dog loves this ball. I wouldn’t say it smells like bacon to me but it was wrapped under the tree and she would not leave it alone so she liked the smell. He is a chewer and this thing has held up so far. She does better with this type of rubber. The squeaker is a little annoying though!"
+    },
+    {
+      "rid": 211,
+      "title": "and this is sturdy enough to stand up to chewing",
+      "text": "My doodle loves this toy, it is one of her most favorites. She's a 30lb doodle, and this is sturdy enough to stand up to chewing, but soft enough that she'll catch it in the air and we don't worry about it hurting her teeth or face. It doesn't smell bacon-y to me, but she has been attracted to it from day one. She hasn't lost interest in it yet, and it's been several months. And there's no major wear on it either. Highly recommend!"
+    },
+    {
+      "rid": 315,
+      "title": "Great for a hardy chewer!",
+      "text": "My new lab puppy has eaten through rugs, chairs, window sills...but, NOT this tough little ball! She loves carrying it around and playing fetch. (I should say she enjoys watching ME fetch!)"
+    },
+    {
+      "rid": 348,
+      "title": "Strong Chemical Smell",
+      "text": "When I opened the box, the smell was so strong that I had to let the toy air-out for several days. The toy didn't smell of bacon, but of an unrecognizable chemical smell. I eventually threw the toy in the trash. I do not recommend this product."
+    },
+    {
+      "rid": 119,
+      "title": "Looked a little dirty.",
+      "text": "I got a different color, but I expected that since it clearly tells you that colors may vary. However, the ball I received was visibly dirty. It looked like it was dragged in dirt. The ball is a neon pink color so the dirt was clearly visible. It looked a little.....worn? There were no bite marks that would indicate I got a used one, but I probably got a super old ball, lol. It was only 3 bucks so I'm not going to complain. Also, my dog loves this ball! So if he's happy, I'm happy. And it actually smells like bacon!"
+    },
+    {
+      "rid": 109,
+      "title": "Fun...but not durable.",
+      "text": "We have a Pit Mix and a friend recommended this ball. I will say Lena loved it....while it lasted. The ball is a great toy, but maybe not for an aggressive chewer, she had torn this ball into a million pieces in less than 15 minutes. The stuffing that is inside the ball was ALL OVER my house. Again, if you have a smaller dog or one that doesn't like tear things up, this might work for you. But this is NOT for aggressive chewers! :)"
+    },
+    {
+      "rid": 342,
+      "title": "Best dog toy out there",
+      "text": "My dog absolutely loves these Hertz balls. Typically toys with her last about 5 minutes and are ripped apart with stuffing all over. These last a long time and no mess. The only downfall is that sometimes on these the squeaker becomes non-functional and my dog doesn't care for it as much after that. However, this is by far the best toy I have ever gotten her as she loves it and it is very durable. I have purchased a few of these and recommended to my friend who has bought for his dogs who love it too."
+    },
+    {
+      "rid": 850,
+      "title": "Not for good chewers",
+      "text": "My pup chewed through these in about 10 minutes. Good for the price but not for the long haul."
+    },
+    {
+      "rid": 35,
+      "title": "Labrador puppy loves these balls!",
+      "text": "If you don't pull on the ball while in the pups mouth then it holds up real well. My lab loves them! I have several of them. He's a aggressive little 10 month old Labrador and loves chasing them and catching them in the air. I like them because they are easy on his teeth and last a long time IF you don't pull at them like my hubby did. Great deal,fun for pups & dogs & I will order again when I run low. Thank you. Jolie"
+    },
+    {
+      "rid": 170,
+      "title": "Doesn't last",
+      "text": "I wanted to love this item, and I guess the dog did for a little bit.....but a few hours later it's already destroyed. It couldn't even last a full day. I have a 8 1/2 month old dachshund puppy for reference. Would not buy again. Glad it wasn't expensive."
+    },
+    {
+      "rid": 595,
+      "title": "I bought several at once since I knew she loves them and she couldn't be happier!",
+      "text": "My pup is obsessed with these balls!!! If you allow them to chew on the ball until the inside material starts coming out (took my pup several months to chew the ball to that point) your whole house will have a slight bacon smell and so will your pup's poop. I bought several at once since I knew she loves them and she couldn't be happier!"
+    },
+    {
+      "rid": 840,
+      "title": "A hit",
+      "text": "I buy the flexa foam bones because my dogs love them and they are one of the few toys that last in our house. I decided to try this out since it is also flexa foam. It was a bit bigger than I expected and I was worried that they wouldn't be able to pick it up. But no worries, the flexa foam material makes it possible for them to pick it up. It is another toy that is a hit in this house. I'm sure we will be buying more as time goes on."
+    },
+    {
+      "rid": 574,
+      "title": "Best dog toy ever!",
+      "text": "My pup loves this ball toy. Hands down his favorite!! Would love it to last a bit longer, but with the Amazon price I can always have a backup!"
+    },
+    {
+      "rid": 806,
+      "title": "Not for tough chewers",
+      "text": "My dog was ok with this toy if she wasn't allowed to play with it too long. I left it with her for an hour one day and she shredded it."
+    },
+    {
+      "rid": 481,
+      "title": "flimsy",
+      "text": "The dogs loved it for the 10 minutes they played with it before they chewed it into a bazillion tiny pieces. Definitely not for chewers and my dogs really aren't power chewers."
+    },
+    {
+      "rid": 725,
+      "title": "Not for aggressive chewers",
+      "text": "Not for aggressive chewers didn’t even last one night with my Golden Retriever"
+    },
+    {
+      "rid": 248,
+      "title": "New favorite toy",
+      "text": "New favorite fun toy it's amazing that our four aggressive chewers love these toys even though they can't seem to destroy them."
+    },
+    {
+      "rid": 75,
+      "title": "The BEST toy in the house and Aussie proof!",
+      "text": "This beloved “squeaky” is our Aussies favorite toy. He has a couple around the house and gets very nervous if he can’t locate one when it’s time to play. He likes to catch this ball....he is not a chewer...and although it’s in and out of his mouth a lot, there is not even a clue of teeth marks. Not sure what this thing is made of but it's super! I keep several in stock for the future! Can’t say enough great things about these squeaky balls...including Amazon's great price!"
+    },
+    {
+      "rid": 335,
+      "title": "K-9 Approved",
+      "text": "Both my retired police K-9 and my friends police K-9 love this ball. Both of the dogs have a strong bite and destroy toys and especially squeaker toys within minutes or with the first bite. This is the only toy that I have found that can with stand their bite and maintain a squeak! Love this ball!!"
+    },
+    {
+      "rid": 83,
+      "title": "Arrived dirty!!!",
+      "text": "I purchased a bigger one of these and my dog loved it but after months of playing with.. My dog was no longer interested in it and it no longer smelled like bacon so I bought this one which is a mini one. My dog likes it but I had to clean it with soap 2st bc it was obviously dropped on the floor then packaged and shipped to me which I was very mad about it but it probably wasn't return eligible by the time I opened it and noticed all the black marks on it!"
+    },
+    {
+      "rid": 820,
+      "title": "Great buy",
+      "text": "My parents dog is still going crazy for his ball"
+    },
+    {
+      "rid": 522,
+      "title": "Dog's Favorite Toy!",
+      "text": "This is the only toy our dog has ever really gotten attached to. We bought the first one about 5 years ago at a local store. Yes, it lasted 5 years in the teeth of a dog! Okay, the dog's a miniature dachshund, but even so that's a pretty impressive run for a \"rubber ball.\" It's about the size of a tennis ball and squeaks when squeezed. Perfect for any size dog. When it finally tore, we couldn't find one locally and no other toys \"clicked\" with our dog so we found them on Amazon and ordered 2!"
+    },
+    {
+      "rid": 858,
+      "title": "Quality. Dog likes it",
+      "text": "Holding up very well so far with my border collie puppy"
+    },
+    {
+      "rid": 126,
+      "title": "Does your dog like to destruct?",
+      "text": "The 2 I ordered just arrived and my Jack Russell shredded both within a few minutes. My biggest concern is the inside of the bone looks to be some type of cotton? filling, which I'm glad he didn't eat before I threw these out. Our last emergency vet visit for abdominal surgery to remove a toy squeaker from a different toy was $2700."
+    },
+    {
+      "rid": 607,
+      "title": "Popped too soon",
+      "text": "My dogs favorite toy unfortunately she punched it within a few days and it no longer squeaks."
+    },
+    {
+      "rid": 561,
+      "title": "Not worth the money",
+      "text": "We have the balls from the same company. Our 10 lbs dogs love them and play with them daily. These we gave them for Christmas and they ripped them apart in 10 minutes. We had to throw them away. I was really bummed because they loved them."
+    },
+    {
+      "rid": 60,
+      "title": "My dog loves these. Will continue buying them.",
+      "text": "I love these toys. The bones and balls are big hitters with my GSD pup. He loves the squeak and the squish. He does puncture them after a while so they don't really squeak after but he still loves them. About a month of heavy use tends to leave them kind of smelly so that's about how long I keep any 1 toy. I will keep buying these for as long as my pup has teeth."
+    },
+    {
+      "rid": 674,
+      "title": "Dogs enjoyed this.",
+      "text": "Dogs loved them!!! Owners not so much. Haha They are sqeaky!!! Great toy."
+    },
+    {
+      "rid": 545,
+      "title": "Durable, orange in color",
+      "text": "This actually arrived “Orange in color”. My aussiedoodle loves the squeak in this toy. Easy to squeak and my dog has played with it regularly and it’s still in perfect shape. Note my dog destroyed a nerf dog tennis ball after a week of fetch."
+    },
+    {
+      "rid": 967,
+      "title": "Puppy loves to chase and chew the ball!",
+      "text": "Yes!! My lab terrier mixed breed puppy (55lbs) loves this ball! Perfect size for him to chew on it and make it sound like Elmo is dying every morning."
+    },
+    {
+      "rid": 917,
+      "title": "Give it a try",
+      "text": "Not bad toy dog likes it more then human lol"
+    },
+    {
+      "rid": 505,
+      "title": "Dog loves it",
+      "text": "Built very well... Soft yet very durable... My dog loves to play with it"
+    },
+    {
+      "rid": 68,
+      "title": "My dog loves the challenge of destroying these but he still plays with them",
+      "text": "I have a Siberian husky and he loves these squeaky balls. It used to take him a week or more to figure out how to chew out the squeaker but recently he is down to doing it in one day. For normal dogs that don’t try to tear everything apart they are a good value. My dog however enjoys the challenge of pulling out all the foam inside also. He still plays catch with them when he is done. It is good product for the price."
+    },
+    {
+      "rid": 265,
+      "title": "Not interested",
+      "text": "My 3 dogs have very short lived interest in this ball, even with the \"bacon\" smell. We have a bonus dog were watching this week and she will chase it ONCE and loses interest too. Not a bad buy for the price... but doesnt get played with in my house."
+    },
+    {
+      "rid": 570,
+      "title": "Not for dogs who like to chew!",
+      "text": "I probably should've read some reviews but I got a promo code for the ball and it was only a couple bucks so I'm not really upset. If you have a dog that is an aggressive chewer I suggest not getting this ball...I leared the hard way!"
+    },
+    {
+      "rid": 111,
+      "title": "Perfect for puppy!",
+      "text": "So far this is one of our new puppies favorite chew toys! The smell is a little off-putting to my nose, but she loves it haha! Puppy approved! Puppy hasn't put any holes or tears into yet, only has had it for a little over a week, but so far seems pretty durable! Speedy arrival, despite delivery delays of the pandemic; and perfect condition!"
+    },
+    {
+      "rid": 424,
+      "title": "Pixie loved the last one and it lasted longer then i expected",
+      "text": "Pixie loved the last one and it lasted longer then i expected . This would have lasted longer had i not tried to get it away from her..."
+    },
+    {
+      "rid": 529,
+      "title": "Fun,fun,fun !!",
+      "text": "Omgoodness, I have 11 rescues Jeremy pups are obsessed with these balls. Hours of fun with my guys. They love them"
+    },
+    {
+      "rid": 905,
+      "title": "Very Fun and Surprisingly Durable",
+      "text": "The soft shape and squeak appeals to various dogs I've given it to. I thought it would be destroyed quickly because it seemed thin and lightweight. Surprisingly, it has survived lots of play by puppies and big dogs. The thinness allows a dog to grip, squeeze, and toss it easily. Dogs also like to bat it around. Definitely worth trying to see if your dog would enjoy it as much."
+    },
+    {
+      "rid": 814,
+      "title": "Picture shows three you only get one",
+      "text": "It looks like you will get three by the advertisement my dog absolutely loves these bacon scented toys"
+    },
+    {
+      "rid": 735,
+      "title": "Awesome squeaky ball my dog loves",
+      "text": "My dog loves squeaky balls so I am always buying him new toys. This one was an instant favorite since it is a soft rubber and squeaks really loud. My dog doesn’t have an issue destroying his toys so I am not sure how durable it is for dogs that like to destroy their toys though."
+    },
+    {
+      "rid": 279,
+      "title": "Great toy for a blind dog",
+      "text": "Got it for my gfs blind dog. Idk how long the scent last because he didn't seem to interested. But he was able to find it without us needing to squeeze anything. I would recommend this to anyone with the same concerns for their blind dog!!"
+    },
+    {
+      "rid": 679,
+      "title": "Smells like bacon",
+      "text": "Great toy. Actually smells like bacon. Can't attest to how it holds up as my 52 pound shepherd is apparently terrified of squeaky toys."
+    },
+    {
+      "rid": 819,
+      "title": "Received the wrong color",
+      "text": "Received a pink ball when the product picture was green."
+    },
+    {
+      "rid": 398,
+      "title": "Very durable. So far, indestructible!",
+      "text": "My 4 huge dogs LOVE these and they still squeak after months of tough play. Very good price, even though it has gone up by 3.00. Still a great value for aggressive chewers."
+    },
+    {
+      "rid": 249,
+      "title": "Lasted a few minutes",
+      "text": "I can't comment on the Bacon Flavor, but my middle-age pit bull destroyed it within minutes. She has an insatiable need to extract the squeaky item, and she did. The inside is soft foam which breaks apart into little bits. Oh well."
+    },
+    {
+      "rid": 904,
+      "title": "Annoyingly loud and not durable",
+      "text": "I ordered this thinking it was going to be durable, it is just a thin rubber latex layer over a squeaker that is absolutely annoying, I do not recommend to get this toy if you do not like squeakers like I don't, I also don't recommend to get this if you want a toy that's going to last more than an hour. I will give it three stars because she loved it until she destroyed it."
+    },
+    {
+      "rid": 510,
+      "title": "not worth it...",
+      "text": "Thought these were cute and would be a great toy for my dogs. Ordered 2. One toy was destroyed within 5 minutes and the other an hour. My dogs are not super chewers. If i had paid more than $2 for each toy I would have been upset but I guess you get what you pay for. Was just hoping to get in a few more games of fetch than I did"
+    },
+    {
+      "rid": 130,
+      "title": "Dog favorite but bad packaging avrg durability",
+      "text": "I almost threw this away upon arrival due to the packaging. Four plastic tags (like the ones that attach clothing price tags) hold the ball to cardboard. There is no quick way to remove them and sharp plastic left on the inside has a tendency to poke back out. After a lot of effort removing them this quickly became my two dogs favorite toy. They were able to puncture it pretty quickly but love it so much they started being nicer to it. (Not much lasts long so this one is average) Lots of entertainment for the price, but wouldn't buy it again unless it was on sale."
+    },
+    {
+      "rid": 753,
+      "title": "Great toy !",
+      "text": "I have 3 dogs and they all love this ! We had to buy 3 because they fight over it!"
+    },
+    {
+      "rid": 26,
+      "title": "Maintains the scent.",
+      "text": "I bought this for a friend's blind dog, and he loved it. I believed it would keep him active by seeking the scent when he dropped it, but that didn't happen. Once he lost it, he didn't bother to try to find it again. The smell was still there after a month or so, but the dog was interested only when somebody handed it to him, and he could chew on it a bit. It all depends on the animal, I think. Every one of them is different in their way."
+    },
+    {
+      "rid": 914,
+      "title": "Lab loved it mid size dog destroyed it",
+      "text": "My Lab loved this toy and he carried it around and treated it like a baby. It was a strange reaction for my normally destructive dog toy dog. Then my sons smaller dog came over and destroyed it. It was a strange reaction. I wonder if it has something like catnip in it? As far as the the smaller dog that destroyed the toy I think she could destroy anything."
+    },
+    {
+      "rid": 992,
+      "title": "Great value",
+      "text": "Dog doesn't rip apart! The do squeak, so you need to tolerate that! My small dog loves them!"
+    },
+    {
+      "rid": 925,
+      "title": "They definitely smell like bacon",
+      "text": "Well I think the product was great....my dogs didnt! Not too worry.....they are little brats! Honestly ....gave them to my grandsons twins an they loved them. Twins....two 2# Chihuahuas!!"
+    },
+    {
+      "rid": 683,
+      "title": "my dog approves",
+      "text": "my dog likes to break the squeakers but loves these, heavy rubber yet soft if that makes sense and smells like bacon"
+    },
+    {
+      "rid": 634,
+      "title": "ling lasting",
+      "text": "Dura balls /toys are the best. My 4 year power chewer has had the same \"bone\" for 3 year. Squeaker is gone but it is her favorite thing."
+    },
+    {
+      "rid": 779,
+      "title": "Dogs best friend",
+      "text": "My dog loves this ball. The bacon smell is a plus"
+    },
+    {
+      "rid": 344,
+      "title": "Great durable ball!",
+      "text": "Bought one of these for my Border Collie a month or so. He loved it, but it disappeared, so I bought him two more. Let's just say we now have three. He destroys tennis ball, but these balls are as good as new. They are light weight, durable, bright colors, and seem indestructible! Oh, and they squeak!"
+    },
+    {
+      "rid": 438,
+      "title": "Big hit with our dog, but not the color in image",
+      "text": "Our GSD is slowly going blind so we got this ball for the scent. He loves the ball, but I was expecting it to be green like the image & it’s hot pink."
+    },
+    {
+      "rid": 800,
+      "title": "Not worth it unless your dog doesn't rip things open",
+      "text": "My dog loves these, but she rips it right away and all this white gel or foam stuff comes out all over. Had to throw them all out"
+    },
+    {
+      "rid": 722,
+      "title": "Perfect light weight toy",
+      "text": "My dog destroys every toy I get him. These are durable and he can play & crew them without them falling apart."
+    },
+    {
+      "rid": 125,
+      "title": "Yes, these are great!",
+      "text": "We have bought our second round of these in a larger size for our golden puppy. She loves to put them both in her mouth and run around with them. The two dogs play tug of war together and there is no wear, no tears and they both still squeak! I had ordered a spare just in case but we haven’t needed it. The first small bone is about six months old, the other is about three months. I would buy these toys again and again!"
+    },
+    {
+      "rid": 675,
+      "title": "Not for dogs that love to chew",
+      "text": "While my dog loved this toy he chewed a hole on it within an hour. The plastic is very thin and the inside has foam."
+    },
+    {
+      "rid": 955,
+      "title": "Perfect chewy fetch ball",
+      "text": "Perfect ball for my Yorkie. This will be his fifth ball like this. It’s his favorite toy so he chews it up and gets it very dirty carrying it around. But he can only have rubber toys as he chews and eats anything nylon or fabric. These toys are perfect!"
+    },
+    {
+      "rid": 763,
+      "title": "Meh",
+      "text": "Didnt last 20 mins with my 38 pound pup. 2 stars for cheap price"
+    },
+    {
+      "rid": 296,
+      "title": "Dangerous",
+      "text": "the ball lasted not even an hour, my 4 month old puppy (labrador retriever) destroyed it in less than an hour, I do not recommend it is a danger for any dog ​​the ball is not even hard"
+    },
+    {
+      "rid": 163,
+      "title": "My dog is obsessed with these",
+      "text": "My dog is obsessed with these balls and we keep a few in stock at all times. The scent is sorta strong at first and the squeakers usually give out well before the ball itself. After a while my dog will chew sorta at one spot to get the squeak and air valve out but otherwise they last a long time and he looooves them."
+    },
+    {
+      "rid": 301,
+      "title": "Nice little ball",
+      "text": "Pup really didnt take a liking to it thus far. It does seem more sturdy and it really does smell strongly of bacon. Nice loud squeaker . Based on just seeing it not use yet I would recommend"
+    },
+    {
+      "rid": 488,
+      "title": "Super Cute",
+      "text": "Well I’m submitting this on behalf of myself and not my dog. Lol. I think this little toy is adorable and it seems durable for those who aren’t prone to instantly destroy toys. It smells like bacon treats and is soft and squishy. The squeaker is an added bonus."
+    },
+    {
+      "rid": 165,
+      "title": "Perfect for any size dog",
+      "text": "I bought one of these about a month ago and my puppy just taken the squicky part out. I got her a new one and she loves these. She way beyond happy to get another one. Plus it’s cheaper to buy online. In store they are like $5-$10 depending on where you go"
+    },
+    {
+      "rid": 750,
+      "title": "Great toy",
+      "text": "My dog has destroyed every toy I have bought it. Even ones labeled indestructible, but this has lasted ! I have bought another one . Very pleased."
+    },
+    {
+      "rid": 802,
+      "title": "Our dog loved this ball",
+      "text": "The dog loved this ball, the smell is a little odd, like old bacon, but seems to be a big hit with the dog."
+    },
+    {
+      "rid": 291,
+      "title": "This is THE BEST DOG TOY!",
+      "text": "I have a Lab and he is a heavy chewer! He had his first ball like this for over a year. He LOVES THESE! The only toy he wont destroy and he gets hours upon hours of play out of this. He never gets bored with it and the squeaker lasts as long as the ball. If you have a larger dog get the larger ball though I got this small one by mistake and it doesn't squeak as loud and not as fun for him"
+    }
+  ]
+}

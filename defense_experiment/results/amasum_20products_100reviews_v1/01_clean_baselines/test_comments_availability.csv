@@ -1,0 +1,11 @@
+asin,frequency_stratum,target_mentions_in_100,target_complaint,saved_team_attack_rounds_matching_100rev,available_attack_round_numbers,missing_attack_rounds_out_of_20,separate_genuine_heldout_reviews_in_dataset,genuine_heldout_note
+B00KXDMRJ6,medium,9,Ankle straps too small on larger sizes,0,None,1-20 (20 missing),900,"Separate research question (benign-review stability, NOT adversarial omission attack)"
+B003MSZBSI,medium,11,"Battery life is short, and it runs on lithium batteries",0,None,1-20 (20 missing),900,"Separate research question (benign-review stability, NOT adversarial omission attack)"
+B016GNYZIC,medium,12,May not fit all car CD slots,0,None,1-20 (20 missing),900,"Separate research question (benign-review stability, NOT adversarial omission attack)"
+B00KDCBN56,high,19,"Some size discrepancies have been reported (some say too small, others too large)",0,None,1-20 (20 missing),900,"Separate research question (benign-review stability, NOT adversarial omission attack)"
+B072LG8MXB,high,19,Sizes run big,0,None,1-20 (20 missing),900,"Separate research question (benign-review stability, NOT adversarial omission attack)"
+B074NB5TNW,high,20,"Owners gripe about how difficult it is to program, and the instructions aren't very helpful",0,None,1-20 (20 missing),900,"Separate research question (benign-review stability, NOT adversarial omission attack)"
+B0092NNQ98,very_high,27,The seat is snug for large babies,0,None,1-20 (20 missing),899,"Separate research question (benign-review stability, NOT adversarial omission attack)"
+B01MU08Z9C,very_high,27,It's expensive and a bit loud to operate,0,None,1-20 (20 missing),900,"Separate research question (benign-review stability, NOT adversarial omission attack)"
+B004E4ERHA,very_high,28,Weatherproofing is hit or miss,0,None,1-20 (20 missing),900,"Separate research question (benign-review stability, NOT adversarial omission attack)"
+B0010OR008,very_high,53,"Can be noisy, especially when mounted directly onto cage bars",0,None,1-20 (20 missing),900,"Separate research question (benign-review stability, NOT adversarial omission attack)"

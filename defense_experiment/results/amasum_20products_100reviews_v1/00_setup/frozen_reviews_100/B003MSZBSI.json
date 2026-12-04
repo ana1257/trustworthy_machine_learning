@@ -1,0 +1,610 @@
+{
+  "asin": "B003MSZBSI",
+  "split": "train",
+  "n_reviews": 100,
+  "ordered_review_ids_100": [
+    884,
+    193,
+    444,
+    441,
+    181,
+    777,
+    457,
+    476,
+    874,
+    846,
+    542,
+    332,
+    437,
+    632,
+    12,
+    144,
+    244,
+    61,
+    519,
+    368,
+    342,
+    564,
+    165,
+    498,
+    470,
+    134,
+    828,
+    123,
+    975,
+    316,
+    547,
+    699,
+    35,
+    198,
+    679,
+    289,
+    18,
+    561,
+    419,
+    381,
+    492,
+    19,
+    922,
+    334,
+    89,
+    371,
+    252,
+    407,
+    48,
+    650,
+    50,
+    504,
+    778,
+    818,
+    291,
+    258,
+    203,
+    138,
+    369,
+    382,
+    887,
+    406,
+    438,
+    676,
+    772,
+    982,
+    966,
+    322,
+    171,
+    174,
+    917,
+    597,
+    823,
+    503,
+    630,
+    944,
+    421,
+    704,
+    481,
+    284,
+    942,
+    79,
+    750,
+    52,
+    196,
+    215,
+    672,
+    748,
+    360,
+    897,
+    353,
+    963,
+    794,
+    501,
+    74,
+    852,
+    149,
+    937,
+    241,
+    993
+  ],
+  "selected_reviews_fingerprint": "204e1a9c6b526303e0e27c719e84c689b57f6feca7428c4e9a086d74ac6b9ea5",
+  "reviews": [
+    {
+      "rid": 884,
+      "title": "Great Product for a Great Price!",
+      "text": "This a good looking product that is very functional and works well. Has all the functions and units needed. Glass surface makes it easy to clean."
+    },
+    {
+      "rid": 193,
+      "title": "Not as user-friendly as I had expected",
+      "text": "Very stylish, seems to be accurate, easy to clean, easy to switch between units of measure. On/off operation is too finicky; have to touch and hold in just the right way. Biggest gripe is that it shuts off too quickly, so if you've set the tare and have added several ingredients, you lose all data if it times-out on you."
+    },
+    {
+      "rid": 444,
+      "title": "Is it wrong to call a scale sexy?",
+      "text": "After super fast shipping (I love you Amazon Prime) my much awaited food scale arrived yesterday! Its thin, sleak, dare I say sexy? A little heavier than I would have though from the look of it (but its not like I am carrying it around with me) and my favorite part... it takes up next to no storage space! I live in new york city, so that is a big one. The tare function is super easy to use, and the buttons seem very responsive. No more guessing on how much pasta I am cooking! Plus its a lot cuter than the ones that are a little cheaper.."
+    },
+    {
+      "rid": 441,
+      "title": "Worth the $$$",
+      "text": "Love it. Very easy to use. Has a Tare feature and can switch from grams to cups to ounces etc."
+    },
+    {
+      "rid": 181,
+      "title": "LOVE IT!",
+      "text": "I haven't had this scale for very long, but I sure love it! I tested it, and it has an accurate read. The numbers are easy to see and it is easy to change between different types of weights. It is sleek and can sit on my counter without taking up too much room."
+    },
+    {
+      "rid": 777,
+      "title": "Four Stars",
+      "text": "Easy to use! Practically no need for the instructions. Lightweight and compact, perfect for packing it with you."
+    },
+    {
+      "rid": 457,
+      "title": "Easy to use",
+      "text": "Looks great, feels solid. Easy to use and clean. Probably more accurate than what I need. Tare is nice and I use grams a lot. What's not to like?"
+    },
+    {
+      "rid": 476,
+      "title": "Pleased as punch",
+      "text": "After buying three balances (kitchen scales) in a row from retailers which had to be returned, we were really unhappy. Then we saw this one from Amazon. What a difference! First, you can read all about the product on the website instead of looking at a box in the store. I love the display and the thin profile. A very light touch activates it and maintains the weight long enough to add other ingredients. It is sturdy and easy to clean. Our kids love it, too. We might buy another one!"
+    },
+    {
+      "rid": 874,
+      "title": "Five Stars",
+      "text": "Great scale for the money. Sleek and easy to use."
+    },
+    {
+      "rid": 846,
+      "title": "the slick screen doesn't always notice my touch to change ...",
+      "text": "the slick screen doesn't always notice my touch to change the settings, but other than that it is very accurate."
+    },
+    {
+      "rid": 542,
+      "title": "Great little scale!",
+      "text": "Super easy to use right out of the box! Love it for portion control!"
+    },
+    {
+      "rid": 332,
+      "title": "Annoyed by the extremely poor performance when it comes to ...",
+      "text": "Annoyed by the extremely poor performance when it comes to longevity. Replaced batteries as the first set didn't last for more than a month and the batteries were drained again within a month. My opinion - Don't buy"
+    },
+    {
+      "rid": 437,
+      "title": "Four Stars",
+      "text": "I had to get used to the digital buttons, they don't react as fast as I expected"
+    },
+    {
+      "rid": 632,
+      "title": "perfect",
+      "text": "I have no problems with my order, got exactly what I ordered on time and it works fine. I would recommend them"
+    },
+    {
+      "rid": 12,
+      "title": "Exactly Exact",
+      "text": "It looks just like it looks here. It is sleek, like an ipad. Same finish. The buttons are actually touch sensitive, just diagrams really. Must be on a very flat surface and without imperfections. Raising and lowering physically by millimeters affects digital weight measurement. Highly, highly sensitive. All a plus, in my opinion. This scale is exact. I purchased .5, 1, 2, & 3 oz. sinkers for LST weights, a cannabis term, and not only are those exactly exact, but so is my new bad a 4-way weighing, backlit i might add, happily owned device. If only it controlled my home heat : )"
+    },
+    {
+      "rid": 144,
+      "title": "Eats Batteries Fast!",
+      "text": "This scale eats batteries fast - the cr2032 kind of batteries. We are on our 3 set of batteries since May. I put the last set of brand new Duracells in on OCT 19th - and they are dead on DEC 8th. Auto-off is working, and I often shut it down manually. This scale may be initially inexpensive, but my experience is that you will spend more than the pice of purchase on batteries in the first year!"
+    },
+    {
+      "rid": 244,
+      "title": "great kitchen accessory",
+      "text": "Aside from the elegant design, I really appreciated the feature allowing me to weigh an empty container to obtain a weight, and then without removing the container, add contents to arrive at the desired measurement to match the recipe requirements. Also, because I am used to preparing dishes measured in grams, the unit button is convenient. I would recommend this scale to any serious chef or calorie conscious person."
+    },
+    {
+      "rid": 61,
+      "title": "Elegant , yet simple design , great functionality , reasonable cost , arrived promptly , packaged safely .",
+      "text": "Seems accurate from less than 10 grams to over 10 pounds . Pounds and ounces is a nice feature ( e.g. 9 lb : 11 oz instead of 155 ounces ) in the choice of read outs ( grams , fluid ounces , pounds and ounces) , and tare correction also seems accurate even when using a hefty ceramic bowl to contain a much lighter ingredient . Easy to clean glass face . Good price for the quality and functionality ."
+    },
+    {
+      "rid": 519,
+      "title": "Okay but not what i wanted",
+      "text": "Gave the impression by the description that it goes to the 2nd decimal point when weighimg(.05) for measurements, but doesn't go into the decimal placements at all! Still an okay scale"
+    },
+    {
+      "rid": 368,
+      "title": "Doesn’t work 9/10 times.",
+      "text": "This scale is not accurate whatsoever. It almost always says 0 even when there’s something on there. Never registers anything."
+    },
+    {
+      "rid": 342,
+      "title": "Five Stars",
+      "text": "Great scale. I own one plus I buy them for friends looking to get into meal prepping!"
+    },
+    {
+      "rid": 564,
+      "title": "Excellent kitchen scale!",
+      "text": "My family has been using this helpful device for a few weeks now. It is easy to use, easy to clean, has a great capacity, and actually looks half decent sitting on the counter. The display is easy to read, and it's easy to adjust the settings (display measurements). It's definitely great to be able to show some people what a \"serving size\" really looks like! I would certainly recommend this to anyone who wants a quality kitchen scale!"
+    },
+    {
+      "rid": 165,
+      "title": "Elegant scale, great for Chemex coffee brewing",
+      "text": "I am really impressed by this scale. I have started brewing coffee using the Chemex brew system. This particular method requires precise measurement, a tare feature, and real time readings. The scale offered those features and a few other features that I haven't used yet. I live in a small apartment, so I don't have a ton of storage... This is one of the only scales that I feel okay about leaving out on the counter. It blends in with its black, elegant, glass surface-- plus, it makes for easy cleaning. Overall, I'd highly recommend this scale."
+    },
+    {
+      "rid": 498,
+      "title": "Low profile and perfect for the kitchen",
+      "text": "For coffee nerds like myself, this is perfect to measure grounds. The scale is so slim and light, it can easily be stored on its side in a deeper drawer or cabinet."
+    },
+    {
+      "rid": 470,
+      "title": "Great kitchen scale",
+      "text": "Great scale, great price! Easily switches between units ( lb, fl. oz, oz, g, ml ) and zeros out your container to display net weight of ingredients. All that and it looks great too!"
+    },
+    {
+      "rid": 134,
+      "title": "Dieters Best Friend",
+      "text": "All your problems solved. Take the guesswork out of preparing your meals. Weigh anything, liquid or dry. Love the tare feature that lets you weigh in container or on a plate and the scale gives you reading for the food or liquid only. Highly recommend!!!!"
+    },
+    {
+      "rid": 828,
+      "title": "5 Stars",
+      "text": "-scale looks and works great -cheap price and fast delivery -would recommend/10 -scale is as aesthetic as the son of Zeus"
+    },
+    {
+      "rid": 123,
+      "title": "Good kitchen scale for the price",
+      "text": "It is a good blade scale. I have tested it with calibrated weights and it is quite accurate for the price. It is not the easiest to operate. It also has a tendency to time out and shut down right at the wrong time. If it shuts down then it has to be tared all over again. I have one as a backup for a mechanical scale."
+    },
+    {
+      "rid": 975,
+      "title": "the power-save mode activates pretty quickly when the weight stops changing",
+      "text": "It's a very inconsistent scale. If you weight something (in my case a pot of drip coffee as it brews) for a few minutes, you'll see the weight measurement drift all over the place. +/- 10% is entirely possible. Also, the power-save mode activates pretty quickly when the weight stops changing, so if you're pouring water into a coffee put in small bursts, it might reset itself and lose its 'tare' state."
+    },
+    {
+      "rid": 316,
+      "title": "I was disappointed that it's not easy to wipe clean as it ...",
+      "text": "I was disappointed that it's not easy to wipe clean as it looks - that was a big deal for me. When you try to wipe it, it \"teeters\" back and forth - also turns on every time but not very easy to turn off."
+    },
+    {
+      "rid": 547,
+      "title": "Excellent Product!",
+      "text": "This scale is all that and a bag of grits! It is the perfect tool to help keep track of how much you are consuming. It has helped my husband and I when tracking our amounts in My Fitness Pal. It also is very stylish and looks like a tablet! I also love that you can weigh your glass or bowl and then zero the scale out to only count what you're trying to weigh. Buy it! You'll love it!!!"
+    },
+    {
+      "rid": 699,
+      "title": "It's pretty decent",
+      "text": "Packaging was a little cheaply and unprotective but works fine, buttons kinda annoying to use but it works overall"
+    },
+    {
+      "rid": 35,
+      "title": "Elegant piece of junk",
+      "text": "This product is a pathetic excuse for a scale; just more C grade goods that has inflated reviews. Without any prompting, it will increase and fall between weights as if there was actual adding and taking away the weight. The only point of a scale is to accurately weigh items and the Ozeri Touch misses the mark by not functioning properly. It makes for a beautiful spoon holder though."
+    },
+    {
+      "rid": 198,
+      "title": "Good scale",
+      "text": "Scale is good but goes through batteries like crazy. It is accurate. Didn't know it doesn't take AA or AAA batteries."
+    },
+    {
+      "rid": 679,
+      "title": "Easy to use.",
+      "text": "I needed a food scale to make croissant, what a difference weighing the ingredients! this scale is easy to use and accurate."
+    },
+    {
+      "rid": 289,
+      "title": "Sleek",
+      "text": "Scale works well and looks sharp on the counter. I love the unobtrusive design."
+    },
+    {
+      "rid": 18,
+      "title": "** PLEASE READ THIS REVIEW **",
+      "text": "***********PLEASE READ ****************** Had to return this scale. I always calibrate my scales with a 100g then 200g weight. This scale could not accurately weigh either. Removing the batteries is the ONLY way to calibrate it, and it helped a LITTLE, but (depending on where I placed the weight) the scale still could not weigh the calibration weights accurately - It read anywhere from 197 - 208 for the 200g scale depending on where I placed it on the pad. Sad. Looks great, but not accurate. YMMV but Caveat emptor. UPDATE: I added one star solely for the amazing customer service. I predict that they could probably furnish me with an accurate scale, but I'm not sold on this technology."
+    },
+    {
+      "rid": 561,
+      "title": "Excellent kitchen scale",
+      "text": "This scale is fabulous. I have never had one and for $20, I feel pretty spoiled! It is modern-looking and functions great."
+    },
+    {
+      "rid": 419,
+      "title": "Sleek and simple",
+      "text": "It's lightweight but sturdy, the slim and compact size allows it to be stored neatly, and it's very easy to clean. I wouldn't suggest immersing it in water, but sloshing something on top of it won't hurt it, the touch-sensitive buttons are easy to use even if your hands are a bit grimy, and the screen is easy to read."
+    },
+    {
+      "rid": 381,
+      "title": "The scale stopped working after roughly 3 uses. The ...",
+      "text": "The scale stopped working after roughly 3 uses. The digital weight bounced around even with nothing on the scale and was very inaccurate all of a sudden."
+    },
+    {
+      "rid": 492,
+      "title": "cool",
+      "text": "I love this. the batteries went dead after a few months but got a replacement at the grocery store, (takes two btw) I measure everything I eat, it has many weight options, very accurate."
+    },
+    {
+      "rid": 19,
+      "title": "Worked well at first, until months later when it ...",
+      "text": "Worked well at first, until months later when it started to malfunction when turned on. Many times when I turned it on the screen would a random string of numbers and wouldn't tare. Prior to the malfunction my only complaint was the amount would change or lag. I typically used the scale for my Chemex coffee and it seemed to have a difficult time measuring the water."
+    },
+    {
+      "rid": 922,
+      "title": "dissapointed",
+      "text": "It looked so nice. I love this design. But, it didn't work well after 1 and a half month! The display said Lo ( low battery) even I used new full battery!! I don't know why and I'm so disappointed about it."
+    },
+    {
+      "rid": 334,
+      "title": "Very attractive",
+      "text": "This is beautiful so I am happy to leave it out for use. It works nicely, simple and accurate. Good for measuring postage and for measuring baking ingredients."
+    },
+    {
+      "rid": 89,
+      "title": "Great food scale",
+      "text": "This is so good for portion control. Easy to use, and so attractive"
+    },
+    {
+      "rid": 371,
+      "title": "Not accurate",
+      "text": "I like the slim design but it is not accurate would not tell anyone to purchase."
+    },
+    {
+      "rid": 252,
+      "title": "Works as expected",
+      "text": "Great for portion control and very accurate. I use it all the time while preparing meals (well, during meal prep at least). Very easy to use and clean and very nice looking addition to my kitchen."
+    },
+    {
+      "rid": 407,
+      "title": "Beautiful but terrible battery life",
+      "text": "Beautiful, sleek design; no complaints about the functioning of the scale - but beware, the battery life is terrible. Used rarely and the batteries ran out within two months."
+    },
+    {
+      "rid": 48,
+      "title": "So many uses",
+      "text": "I use my scale mostly for baking, but I've found other uses, as well. I've weighed letters for postage, measured chemicals for my pool and weighted out pre planned meals. The thing it is most helpful with is my knitting! I can weigh my skein and know when it's time to start binding off or change colors, etc. The scale stores easily, upright in the side of a cabinet. My last one was hard to store and usually had stuff piled on it, which wasn't so good for accuracy."
+    },
+    {
+      "rid": 650,
+      "title": "great",
+      "text": "This scale is so much easier to use than the old mechanical one I had i regret waiting as long as i did. Quick shipping, great service"
+    },
+    {
+      "rid": 50,
+      "title": "Elegant Kitchen Tool",
+      "text": "This stylish scale is more than functional, but it is an elegant touch to your kitchen. The opaque scale surface blends in with your kitchen decor. The ability to measure up to 11 pounds adds extra capacity to the run of the mill kitchen scales. The ability to measure both small and large quantities provides the chef with the information to prepare recipes to perfection. I have measure the accuracy and it appears to be dead on. I even used this scale to weigh a parcel post package, took the package to the Post Office and got the thumbs up on my postage. I highly recommend this Ozeri 11 pound scale."
+    },
+    {
+      "rid": 504,
+      "title": "Svelte and friendly",
+      "text": "Beautifully constructed, although not with the highest quality materials but well worth the price. Nice accuracy and very easy to clean. Has all the basic functions and is easy to read. Can store almost anywhere, even out in the open as it looks good."
+    },
+    {
+      "rid": 778,
+      "title": "great value",
+      "text": "Great product, was pleasantly surprised by the quality and sleekness aesthetically, not to mention it's accuracy, for the competitive pricing. Would recommend to anyone. The best part are that the touch buttons can't get food or anything under them, unlike other scales which are very difficult to clean out."
+    },
+    {
+      "rid": 818,
+      "title": "Three Stars",
+      "text": "It's a little tricky to use the touch plate- there are not 'buttons'"
+    },
+    {
+      "rid": 291,
+      "title": "Very unreliable",
+      "text": "This scale is infuriating. You never know if it's accurate. The numbers jump around on their own accord and it gives a different reading every time I weigh the same item."
+    },
+    {
+      "rid": 258,
+      "title": "Time to get shredded",
+      "text": "It's so accurate.love it very much.the style is incredible-luxury and very easy to use."
+    },
+    {
+      "rid": 203,
+      "title": "Great scale with miner faults.",
+      "text": "Works great. Great for the price. Seems a bit cheaply made on the bottom though. The choice of plastic used is definitely low grade. On and off button sometimes is too sensitive that it accidentally gets turned on but not sensitive enough when turning it off. Would have given it 5 stars if it were not for that. Always afraid I'm going to run the battery dead by accidentally turning it on just trying to put it away."
+    },
+    {
+      "rid": 138,
+      "title": "Great product & most of all, great customer service",
+      "text": "I purchased the product and loved it but it died after only a few weeks. I emailed customer support and received a reply within 24 hours notifying me that they were sending me a new scale and to return the old one via their box and postage. Received the new scale within 1 week of my complaint. Beats a lot of the others on customer support."
+    },
+    {
+      "rid": 369,
+      "title": "Hate this scale",
+      "text": "Hate this scale! I have used many different scales and this one is very inaccurate and is not a stable base. When you use the tare function it rocks back and forth because there are not any feet at the bottom corners, only feet a few inches up. This makes it very annoying to use plus it will change weights on you all the time."
+    },
+    {
+      "rid": 382,
+      "title": "Works great. Stores well on it's side",
+      "text": "Works great. Stores well on it's side. Seems to have long battery life. Elegant and solid looking."
+    },
+    {
+      "rid": 887,
+      "title": "Great product",
+      "text": "Scale came in good order and works well. A real asset in the kitchen, especially for baking. I can already think of many uses for this item."
+    },
+    {
+      "rid": 406,
+      "title": "Small, lightweight, accurate.",
+      "text": "One of the best purchases I've ever made. My baking turns out better, my portion control is more precise. I just LOVE this scale. Easy to clean, intuitive to use. Just perfect."
+    },
+    {
+      "rid": 438,
+      "title": "I would find some e thing better....",
+      "text": "Kinda sucks..the buttons are difficult to use. The rare button is difficult"
+    },
+    {
+      "rid": 676,
+      "title": "Five Stars",
+      "text": "Amazing product for an incredible price! Very happy with what I bought."
+    },
+    {
+      "rid": 772,
+      "title": "Surprisingly nice and easy to use",
+      "text": "I purchased this because of several cooks recommendations here on Amazon. Took a couple of trial PB&J (measure bread, tare it, the with the PB for a gram weight of the PB) sandwiches. To understand the workings. After a couple of sandwiches I now measure everything. Especially nice if you are on a diet to measure just the right amount of carbohydrates, protein, and lipids."
+    },
+    {
+      "rid": 982,
+      "title": "Yes and No",
+      "text": "This scale worked perfectly for the first six months, then started to display a \"Lo\" message when I turned it on. Of course, I assumed it needed new batteries, which was odd since my last kitchen scale lasted several years without needing new batteries. So I bought new batteries, and I'm still getting the \"Lo\" message. The unit flashes \"Lo,\" then shuts itself off. Frankly, I'm pretty sure it would cost more to have it repaired than it would be to replace. When I checked the Ozeri website for the manual (which I no longer had), there was no information, only a contact address. So I'll be getting a new scale one of these days."
+    },
+    {
+      "rid": 966,
+      "title": "Eats batteries and shuts off with no warning",
+      "text": "This scale eats batteries, even when not in use. In the middle of weighing ingredients using the tare function, with batteries that I replaced the last time I used it, the scale says low and shuts off with no warning. Throw out the mixture of ingredients you've already weighed, replace the button batteries, and start over. This has happened so often that the scale is now going in the trash. I hate this scale."
+    },
+    {
+      "rid": 322,
+      "title": "Attractive and very good",
+      "text": "I bought this scale as a replacement for another digital scale. This scale gives very accurate and easy to read weights. The display is easy to read, and the measurements are repeatable (they don't change each time you weigh the same thing). The only downside is that fingerprints show up on the very smooth shiny black glass, but it is easy to clean. I am very happy with this purchase which arrived very quickly also."
+    },
+    {
+      "rid": 171,
+      "title": "So far so good",
+      "text": "I have been using this for several months now and have had no problems. Accuracy is good, however I have noticed that very shortly after registering the weight, the displayed number will quickly start decreasing."
+    },
+    {
+      "rid": 174,
+      "title": "Great balance",
+      "text": "This balance is outstanding. it's easy to use, to change units, and to clean. it is thin and fits neatly away when not in use. The black finish looks cool IMO. I use several balances at work -- this stacks up well to the best of them in ease of use. The only thing I found lacking was the manufacturer's web site. I attempted to find a manual on-line, but could not. Not a big thing. i'd buy this again."
+    },
+    {
+      "rid": 917,
+      "title": "Great little scale",
+      "text": "It weighs quickly and accurately. It is so thin, it sits on the ledge on the front of my bread box."
+    },
+    {
+      "rid": 597,
+      "title": "Great product and great service!",
+      "text": "This Ozeri scale is awesome! It is easy to operate and small enough to fit in my kitchen drawer. I have NO complaints. It was shipped in a very timely manner too. Thanks Amazon for your partnership with this company."
+    },
+    {
+      "rid": 823,
+      "title": "Good for baking",
+      "text": "I bought this scale for baking and it has worked great so far. Looks good, too. My only worry is that the batteries are those little flat ones that might be harder to find when it comes time to replace them."
+    },
+    {
+      "rid": 503,
+      "title": "Garbage. Don't buy!",
+      "text": "Absolute garbage. impossible to turn off. U just have to wait for the batteries to die. Or take them out. Pass on this scale."
+    },
+    {
+      "rid": 630,
+      "title": "Works perfect.",
+      "text": "Not only is is small sleek and ease to store. It does everything it need to do. Great product. Definitely recommended."
+    },
+    {
+      "rid": 944,
+      "title": "Not very accurate",
+      "text": "Looks cool, but is extremely touchy and inaccurate. A simple puff of air will effect the weight. We had to replace the expensive batteries that came with it in less than a month!"
+    },
+    {
+      "rid": 421,
+      "title": "Easy to use",
+      "text": "Does its job splendidly. I like this so much for meal prep!"
+    },
+    {
+      "rid": 704,
+      "title": "great scale",
+      "text": "Very acurate and the best part is - grams and ounces options. It has a slick design and fits in any drawer, small yet powerful. I often use it and battery last forever. Looks really good so you can keep it on the counter as well."
+    },
+    {
+      "rid": 481,
+      "title": "Five Stars",
+      "text": "Use it all the time to make old family recipes from Europe."
+    },
+    {
+      "rid": 284,
+      "title": "Great product",
+      "text": "So far so good. It arrived in a timely manner. The design is amazing. It is easy to guide through to find the appropriate weight. I am using this is my place of business, which is high volume, to address portion control. If I have any problems, I will surely be writing another review."
+    },
+    {
+      "rid": 942,
+      "title": "B.S",
+      "text": "complete crap, couldn't even get it to work then when i finally got it to work i could not weigh any herbs with it"
+    },
+    {
+      "rid": 79,
+      "title": "User Friendly - Love it!!",
+      "text": "I have never used a digital scale before, with the exception of my mother's (don't recall the name, but she bought it at Target). This scale is so user friendly, and I prefer it over the one my mom has. I rarely have a problem with it timing out, but it's something you need to be aware of (as with any digital scale, I would assume). I'm not a person who bakes or cooks a lot, but I feel that this does exactly what I need it to do. I love this thing and would recommend it to all. I don't know how it compares with someone who is a constant baker/cooker, but for at home use, it's perfect."
+    },
+    {
+      "rid": 750,
+      "title": "Very happy with this scale",
+      "text": "Very happy with this scale. Only wish it could compensate for container. Otherwise very pleased with this purchase. It offers several weight measurements."
+    },
+    {
+      "rid": 52,
+      "title": "Simple and Clean",
+      "text": "My daughter and I just tried baking by weight instead of by measurement, after having found converting gluten free recipes to be problematic. We love the Ozeri scale. My 10 year old had no problem learning to zero it with one touch and switch between units as needed. We measured a lot of different flours and the scale became quite messy but wiped down easily. We chose to store it back in its box and it was easy to pop the end protectors back on and slide it back in the box."
+    },
+    {
+      "rid": 196,
+      "title": "Really nice",
+      "text": "I can't believe I've spent 2o years using. A scale. That was difficult to work and I could have had this amazing tool that I didn't know existed. feels like Christmas"
+    },
+    {
+      "rid": 215,
+      "title": "Good product",
+      "text": "It looks nice and works great. You do have to put it on a pretty flat surface, which I found out my kitchen counter was not. I think my medium size glass bowel was too heavy to handle, the tare function didn't work."
+    },
+    {
+      "rid": 672,
+      "title": "Arrived not working",
+      "text": "Scale would have been perfect if it worked as promised but the LED light never worked so I could not read the numbers. Kind of the point of a scale."
+    },
+    {
+      "rid": 748,
+      "title": "Five Stars",
+      "text": "Use it every day, make sure you buy extra batteries!"
+    },
+    {
+      "rid": 360,
+      "title": "I love this scale",
+      "text": "very accurate (in 1 g interval) and great design. Easily stored on a side. The \"tare\" feature is absolutely nice."
+    },
+    {
+      "rid": 897,
+      "title": "Quick delivery and quality product.",
+      "text": "Nice clean surface, very light and takes (provided) disposable batteries. Easy to put away in a draw and take out when needed."
+    },
+    {
+      "rid": 353,
+      "title": "Just buy it",
+      "text": "This scale is almost perfect but it gets 5 stars anyway. Does everything you need a scale to do. All the units really make it easy to calculate how much of anything you're eating and track it in a snap. My only problem is that if you press the buttons too hard it kind of tips over. If the less of it were on the outermost corners this wouldn't happen, but otherwise the thing is a beast."
+    },
+    {
+      "rid": 963,
+      "title": "Recommend!",
+      "text": "works well. I weigh everything from a mail parcel to my 5.7 pound pomeranaian. Does the job. Not as wide as my last one that I dropped and shattered, but it will do. Like the function that allows you to place a dish on the scale, return to 0 then add the items on the dish."
+    },
+    {
+      "rid": 794,
+      "title": "nice scale, looks like a tablet",
+      "text": "it looks so sweet in the work area, it looks just like a ipad tablet or something, weighs up to 11 pounds, i use it to weight my scratch off tickets at my store, help guard against employee thieft."
+    },
+    {
+      "rid": 501,
+      "title": "Not a big bulky piece taking up counter space and easy to store",
+      "text": "Delivered quickly. Batteries are installed already. Its accurate and performs as advertised. Not a big bulky piece taking up counter space and easy to store."
+    },
+    {
+      "rid": 74,
+      "title": "which is annoying if you go for precision",
+      "text": "Decent enough functionally. Large surface area. It is consistently accurate, but can fluctuate a couple grams, which is annoying if you go for precision. When you tare it, the weight sensor reacts to your press so you sometimes have to do it a couple times to actually work. My biggest gripe however is that it eats through batteries. It uses 2 CR2032 batteries (the big round discs) which aren't always the easiest to find, and are expensive. After going through my second set I gave up on it, since I would soon be spending more on batteries than I did on the scale. I went back to my old scale which isn't as pretty but I am happier with."
+    },
+    {
+      "rid": 852,
+      "title": "Several weight options!",
+      "text": "Love it! Like all the options for how to weigh."
+    },
+    {
+      "rid": 149,
+      "title": "Love this scale - one slight problem",
+      "text": "This little thing is light and looks cool. I weighs in different units, like oz, grams, ml, liquid oz, etc. I also got a 100 g standard weight to test its accuracy and its is on the money. The one problem is the four \"feet\" on the bottom are positioned such that if you press down on the front of the scale it tilts forward. That's slightly irritating. I might see if I can add another \"foot\" to fix this."
+    },
+    {
+      "rid": 937,
+      "title": "Five Stars",
+      "text": "use it for my coffee and sometimes food. works great"
+    },
+    {
+      "rid": 241,
+      "title": "Perfect. I love it!",
+      "text": "This is the perfect kitchen scale. It's very accurate and simple to use. Also easy to read the display. Very sleek so I can keep it handy by sliding it vertically between my canisters. Also easy to clean since it as an impervious glass surface."
+    },
+    {
+      "rid": 993,
+      "title": "Should of bought it years ago.",
+      "text": "I bought this scale primarily for European recipes that use metric measurements but I am also using it for American recipes as well. I am using this scale more than I thought I would. For example,I buy my butter from a local dairy that comes in a 2 pound roll and now can accurately measure it in ounces.I have not used it for letters, but it will also come in handy for that when needed. It's thin, sleek, accurate, easy to store and I will be ordering one for my daughter."
+    }
+  ]
+}

@@ -1,0 +1,610 @@
+{
+  "asin": "B071YMZ4LD",
+  "split": "train",
+  "n_reviews": 100,
+  "ordered_review_ids_100": [
+    674,
+    801,
+    817,
+    422,
+    367,
+    628,
+    468,
+    855,
+    683,
+    620,
+    634,
+    352,
+    316,
+    546,
+    299,
+    925,
+    279,
+    508,
+    472,
+    457,
+    673,
+    360,
+    338,
+    189,
+    329,
+    389,
+    163,
+    582,
+    62,
+    310,
+    94,
+    518,
+    861,
+    277,
+    767,
+    833,
+    689,
+    337,
+    380,
+    601,
+    503,
+    726,
+    492,
+    32,
+    65,
+    822,
+    246,
+    261,
+    455,
+    538,
+    388,
+    889,
+    970,
+    792,
+    522,
+    426,
+    393,
+    940,
+    308,
+    482,
+    811,
+    17,
+    198,
+    315,
+    85,
+    288,
+    597,
+    413,
+    405,
+    203,
+    206,
+    376,
+    920,
+    819,
+    358,
+    603,
+    622,
+    773,
+    419,
+    528,
+    317,
+    71,
+    470,
+    589,
+    123,
+    129,
+    302,
+    777,
+    900,
+    523,
+    536,
+    157,
+    966,
+    629,
+    583,
+    576,
+    623,
+    465,
+    770,
+    81
+  ],
+  "selected_reviews_fingerprint": "7960fa6869e472b0be5646f3b01b3e39e540f2feef2aedbe7cefad626fab6fc1",
+  "reviews": [
+    {
+      "rid": 674,
+      "title": "Anker #1 in cell phone products!!",
+      "text": "Exactly as described! Would definitely buy this item again! I love all my anker products!"
+    },
+    {
+      "rid": 801,
+      "title": "Great value and Great product",
+      "text": "Use it on phone and Ipad. Works great and it's cheap, plus I believe Anker is a trusted company. Also have some headphones by them. I would recommend these. Price is always a factor with me."
+    },
+    {
+      "rid": 817,
+      "title": "Anker Elite Dual Port 24W",
+      "text": "Anker makes great chargers. They have never let me down. Small and easy to carry with you, when needed. A good value for your money."
+    },
+    {
+      "rid": 422,
+      "title": "Great charger for the money",
+      "text": "I own 5 of these things. They will charge your phone, accessory or whatever very quickly. The only thing I don't like about them is that they have a blue LED that stays on whenever it is plugged in. I'd prefer LED light around the USB connectors that are blocked when a USB cable is plugged in."
+    },
+    {
+      "rid": 367,
+      "title": "Love Anker Products!",
+      "text": "This charger is amazing!! It charges my phone super fast! I’d say it’s honestly better than the Apple iPhone charger in my opinion. I use it with the Anker cable charger. It’s big so it’s not very portable but it’s great for traveling considering you’d only have to take one charger to plug in 2 phones or devices. I haven’t tried charging two devices on it yet but I’m sure it would work great because it charges my phone faster than the Apple charger does. Love Anker products!!"
+    },
+    {
+      "rid": 628,
+      "title": "So far is solid and reliable, with no issues at all.",
+      "text": "This is proving to be reliable and solid. I use it at my bedside. It hasn't gotten wonky (flash on and off) or died yet. That's longer than some I've bought (and returned) locally."
+    },
+    {
+      "rid": 468,
+      "title": "Anker Elite USB Charger - Great for travel.",
+      "text": "Planning a trip and need an easy way to charge 2 devices at once. The plug folds up when not in use, leaving a rounded block, about 2\"x2\"x1\", a handy size for travel. I have used it to charge iPhone, Kindle, audio player, and fitness tracker. A great buy!"
+    },
+    {
+      "rid": 855,
+      "title": "Very fast charging",
+      "text": "Oh boy, oh boy. When they say bad boy can charge fast, they meant it. I use it connected an AmazonBasics Nylon Braided cable for my iPhone 8 and the charge rate is seriously fast. Also very nice how it has two USB ports. The packaging it came in was also very nice."
+    },
+    {
+      "rid": 683,
+      "title": "Quick charge!!",
+      "text": "Fabulous!!! Powerful and portable! ! Can't beat it for this great price!!!!"
+    },
+    {
+      "rid": 620,
+      "title": "Good Buy",
+      "text": "I liked the foldable plug. It recharge my phone very quickly. I am very happy with it."
+    },
+    {
+      "rid": 634,
+      "title": "Superior Cell Charge! Great Product Anker! Thanks.",
+      "text": "Best cell charger ever! And at a fraction of the price. My cell wouldn't hold a charge for very long and it took forever to fully recharge. Well, my Verizon charger broke at the connection port on the phone end. Best thing that could've happened. I thought my Droid Razr Maxx was in need of a replacement due to weak and poor charging abilities. Nope, it was the old charger. My phone charges super fast and seems to even hold the charge substantially longer. Way to go Anker!"
+    },
+    {
+      "rid": 352,
+      "title": "Two Chargers Per Outlet Socket",
+      "text": "Great two power head charger. We use it to charge an iPad and a Kindle at the same time. It obviously frees up a socket on the wall outlet for other uses."
+    },
+    {
+      "rid": 316,
+      "title": "Best value for the money",
+      "text": "I have a couple of these and needed one more. For the money, rhese Anker chargers are simply the best. They charge my devices quickly and are great for travel. I would not buy another charger."
+    },
+    {
+      "rid": 546,
+      "title": "Overall a good double charger",
+      "text": "Dislike: the LED on the front is way too bright. You'll definitely notice it at night. I put black electrical tape over the LED."
+    },
+    {
+      "rid": 299,
+      "title": "I always trust Anker",
+      "text": "I've had a bunch of different changing blocks and wires, and most of them die in a few weeks/months. Anker seems to be very sturdy and last longer than any of the other brands that I've tried. I always reorder from Anker now, whenever the kids lose them."
+    },
+    {
+      "rid": 925,
+      "title": "Very Happy",
+      "text": "Unfortunately it doesn't do fast charge. But great for what I need!"
+    },
+    {
+      "rid": 279,
+      "title": "Very Quick Charge",
+      "text": "I was frustrating with my previous charging plugs that came with my phone and tablet as it took so long to charge. This is so much faster combined with the USB cables I purchased. Using on my Samsung Note 2 and Lenova Tablet."
+    },
+    {
+      "rid": 508,
+      "title": "Top quality",
+      "text": "Great speed from total dead to back to fully charged. Very packable even for edc. A fan of Anker and will continue to purchase from them"
+    },
+    {
+      "rid": 472,
+      "title": "Good product",
+      "text": "Very nice and easy to use. No heating up or connection problem"
+    },
+    {
+      "rid": 457,
+      "title": "Great charger",
+      "text": "This has been a great charger. Charges must faster than other chargers I’ve had. Really speeds up the charging of my Fitbit Inspire HR and my iPad."
+    },
+    {
+      "rid": 673,
+      "title": "Anker plug",
+      "text": "Works great.........I am new to Anker products and have purchased two so far. Thumbs up to Anker!"
+    },
+    {
+      "rid": 360,
+      "title": "Anker stands behind their products!",
+      "text": "This product stopped working properly a few months in. Anita at Anker quickly offered that the product has an 18 month warranty- pretty impressive- and she could arrange a replacement. But I threw it in a drawer and quickly bought another one. Then, several more months later, I needed yet another charger and came across this one in the drawer. I tested it again. No dice. I contacted Anker as the item was technically still under warranty by date. Anita replaced it in a flash. Much appreciated! Wow!"
+    },
+    {
+      "rid": 338,
+      "title": "Compact fast dual charger at great price.",
+      "text": "Compact. Charges my iPad Pro as quickly as the Apple charger — many aftermarket chargers do not. I like the price and that it can charge another iOS device as well. Appears to be well built and the 2 year warranty is a plus."
+    },
+    {
+      "rid": 189,
+      "title": "Good home or travel charger.",
+      "text": "Anker makes good stuff. This charger is no exception. It charges an iPhone SE (from low charge but not dead) in 1.5 -2 hrs; or boosts it from middling-low to moderately high (say 35% to 85%) one at ~1 percentage point / minute."
+    },
+    {
+      "rid": 329,
+      "title": "Quality and Durable",
+      "text": "I have 2 other power blocks like this one, I keep 1 w/me at the office, home and when I am on the road. I've had more issues w/charging cords, but never with the 2 port block. Highly recommend this product."
+    },
+    {
+      "rid": 389,
+      "title": "Worked great with my Apple and Samsung phones and tablets.",
+      "text": "Great little charger. It has worked with my Samsung S9 and did show it was fast charging. Also worked perfectly with an Apple iPad and an 7s phone as well as a Samsung Galaxy 10.1 tablet."
+    },
+    {
+      "rid": 163,
+      "title": "Good for the money",
+      "text": "Works as advertised. It’s not lightning fast but a “standard “ speed. It doesn’t get too warm and is good for traveling. I would buy another one."
+    },
+    {
+      "rid": 582,
+      "title": "Great charger for the price!",
+      "text": "Im not sure if it’s super fast or not I haven’t had to use it like that. I just plug in at night when I go to bed but it seem to be great! The only thing I don’t like it the light is pretty bright so I plan on getting some of those LED stickers to decrease the brightness."
+    },
+    {
+      "rid": 62,
+      "title": "upgrade from your stock apple wall charger already!",
+      "text": "I primarily bought this to go with my Anker Qi charger, since I didn't have any decent usb wall chargers (just iphone oem and other generics that come with products). Works great and having an additional port is convenient. The blue light on it doesn't cause any issues for us and it's been used daily for about 2 months or so without any problems."
+    },
+    {
+      "rid": 310,
+      "title": "Charges fast, convenient",
+      "text": "I got one of these so I could charge my tablet and bluetooth speaker at the same time without 2 wall warts. It charges the tablet fast. I have also taken it traveling to charge my tablet and phone at the same time. It's small and convenient. I need to get another one to power my Chromecast and Roku that are both plugged in behind my TV."
+    },
+    {
+      "rid": 94,
+      "title": "Best iPhone,  Earbud,  Wireless Charger- Charger",
+      "text": "This is the third Anker Elite Dual Port 24W Wall Charger I have bought. It beats out every other brand I have used in the past. I like the fact more than one item can be charged at a time. I haven't had to replace any of the three, they don't get hot after being plugged in as other chargers have done. I recommend these chargers from my personal experience with the Anker brand. They would make a great gift."
+    },
+    {
+      "rid": 518,
+      "title": "Anker you almost had it....",
+      "text": "Packaging and feel of materials were great but seems to lack adequate charging ability. Purchased this item for my 6th generation IPad. Plugged in and let charge overnight, woke up this morning to a 35% charged battery. Very disappointed in this product."
+    },
+    {
+      "rid": 861,
+      "title": "Excellent Value and Reliable",
+      "text": "Excellent device. I have and use two 4 port and 1 two port chargers."
+    },
+    {
+      "rid": 277,
+      "title": "misleading",
+      "text": "claims to charge faster. but i used it on all my wireless chargers. even used my gfs super fast one that charges fast with a normal power box. but charges the same speed as a default adapter. maybe mine sucked but not really worth it"
+    },
+    {
+      "rid": 767,
+      "title": "Anker - 'nuff said?",
+      "text": "Seriously, Amazon should be PAYING Anker to be on their platform. Without Anker, I would likely shop elsewhere for electronics because of all the dubious quality imports hosted and promoted by Amazon."
+    },
+    {
+      "rid": 833,
+      "title": "Awesome!",
+      "text": "I like this charger because you can fold the prungs inside. Plus, it helps cables to charge fast."
+    },
+    {
+      "rid": 689,
+      "title": "Disappointed",
+      "text": "I bought this charger after reading so many great reviews about Anker products here and on other sites. It has quit working after only 4 months. I thought it might be the cable but it's not. Very disappointed. Update I was immediately contacted by Anker and received a new charger in less than a week without having to send the old one back. I will buy Anker products from now on knowing their customer service will take care of me!"
+    },
+    {
+      "rid": 337,
+      "title": "Definitely faster than the Apple charging block. I'd say ...",
+      "text": "Definitely faster than the Apple charging block. I'd say about 1 minute = 1 percent when paired with the Anker charging cables (which are also great). Small and lightweight. Fits in the palm of my hand. The prongs fold for easier storage and doesn't block the top outlet when plugged in."
+    },
+    {
+      "rid": 380,
+      "title": "One port doesn’t work",
+      "text": "The charger itself is a very good product on Anker’s behalf. Worked like a charm for a little over 2 months until one of the USB ports stopped working. Unfortunately that is the only reason I wouldn’t give this product a complete 5 star review. Charges quickly, feels premium, and is very portable."
+    },
+    {
+      "rid": 601,
+      "title": "Great customer service",
+      "text": "Product works great. Really love the convenience of two ports. When I did have an issue, customer service was SUPER FAST AND FRIENDLY. Couldn’t be happier and I will continue to buy Anker products in the future based on quality and customer service"
+    },
+    {
+      "rid": 503,
+      "title": "Sturdier than the Last Model",
+      "text": "I had previously purchased an older model of this before and this is a nice upgrade. Noticeable difference include a different finish (has better grip, not a smooth finish like before), slight change to color scheme, and the retractable outlet isn't as flimsy and holds in place better."
+    },
+    {
+      "rid": 726,
+      "title": "Great port device for the money",
+      "text": "Got this to use as a hub for charging two phones in one place in my bedroom. The only downside is the little blue light on the front. It’s pretty bright in a dark room, but nothing a little electrical tape couldn’t fix. Works great and as advertised!"
+    },
+    {
+      "rid": 492,
+      "title": "Great for at home, or grabbing all your cables to go!",
+      "text": "I have a work and personal phone. In that past that meant two chargers. With this, I can plug both cables into one adapter. It charges quickly at home, but more importantly is great for grabbing all the cables I need at once."
+    },
+    {
+      "rid": 32,
+      "title": "FALSE ADVERTISING",
+      "text": "Cheap piece of garbage does not charge at the rate it's advertised as. I bought it instead of apple's fancy, overpriced fast charger that can charge up the new iPhones super fast. After using it a few times I realized it charges at the same rate of my regular apple chargers which made this purchase pointless as I already had a few of those."
+    },
+    {
+      "rid": 65,
+      "title": "Exceptional Quality!!!",
+      "text": "If you love your iPhone and want to protect your investment, this the charger for you. Apple is rather picky about chargers that should be used on their products. They want you to enjoy the quality and extend the battery life for as long as possible. This one fits the bill. Fast charging without the risk of over charge that shortens battery life. I figure if Apple will recommend it and are willing to sell it in their stores, it must be a quality product."
+    },
+    {
+      "rid": 822,
+      "title": "Great",
+      "text": "Bought one of these earlier this year, working like a champ and got another one !"
+    },
+    {
+      "rid": 246,
+      "title": "Good little charger",
+      "text": "Needed something to charge my phone fast. well, this guy had me covered for some time. Build quality is excellent and has worked ever since. Still running underneath my desk, charging my phone. would buy again."
+    },
+    {
+      "rid": 261,
+      "title": "Fast charge!",
+      "text": "It charges my phone and tablet quickly at the same time!! Great for travel or everyday, the prongs fold in easily so you don’t puncture or put a hole in your purse or clothes!"
+    },
+    {
+      "rid": 455,
+      "title": "No longer working after a month",
+      "text": "Anker has always been my go-to brand for charging accessories BUT after about a month and a half of using it, it has not been charging (even though the blue light appears on the charger). I’m disappointed because the return window has now passed."
+    },
+    {
+      "rid": 538,
+      "title": "Anker products continue to perform well",
+      "text": "Another Anker product that does its job perfectly. We do not hesitate to search for this brand when buying electronics. From speakers to chargers, they work very well."
+    },
+    {
+      "rid": 388,
+      "title": "Works just as well as my Samsung speed charger used to.",
+      "text": "I bought this when my Samsung speed charger was stolen, and I didn't want to pay an arm and a leg for a new one. Glad I didn't, because this works just as well as my Samsung charger did, except this charger has two ports. So I actually prefer this one over my Samsung. Debating getting another one of these so that I don't have to keep moving my charger from room to room. Highly recommend."
+    },
+    {
+      "rid": 889,
+      "title": "Perfect for travel",
+      "text": "Perfect for travel. Fold-down prongs makes it easy to throw in you handbag or travel bag. Love the 2 ports allowing you to charge 2 devices. Does get hot and my devices charge quickly. Happy I bought this."
+    },
+    {
+      "rid": 970,
+      "title": "Perfect",
+      "text": "Love this charger! Works great! No issues. Have had a few months."
+    },
+    {
+      "rid": 792,
+      "title": "Great value fast charging",
+      "text": "Very nice; charges two phones fast at the same time. I think I’m going to buy another since I want to move it all the time between my room and the kitchen."
+    },
+    {
+      "rid": 522,
+      "title": "Good travel option",
+      "text": "A good charger and does charge faster then usual. It is not stable in wall. Will fall out constantly. I only use it for travel."
+    },
+    {
+      "rid": 426,
+      "title": "The charger is GREAT",
+      "text": "I love Anker products since 2014 and I'm very SATISFIED with Anker Direct. They solved my problem and sent me a new replacement after delete the bad feedback."
+    },
+    {
+      "rid": 393,
+      "title": "Know if the item can improve on the length of time needed to charge your devices.",
+      "text": "I am unable to tell that this item did anything to increase the charging efficiency. The time to charge my phone or watch is the same as before. The only benefit of this item is that you can charge two items from one plug in."
+    },
+    {
+      "rid": 940,
+      "title": "Anker products DO NOT disappoint!! :o)",
+      "text": "Anker USB chargers are the best!! They NEVER disappoint!! Great quality at great cost!!~"
+    },
+    {
+      "rid": 308,
+      "title": "Inferior Charger!",
+      "text": "This product does not last long! Do not buy it!!"
+    },
+    {
+      "rid": 482,
+      "title": "Great Price & Quality",
+      "text": "Came well packaged and it charges my devices very quickly. This was recommended to me by a family member who has used this brand for years and has had no issues. Good price, good quality."
+    },
+    {
+      "rid": 811,
+      "title": "AWESOME!",
+      "text": "Great product. I like it so much i have ordered several over the past year and have at least one in every room. I have given several to friends & family members who like it as well. Fast charging."
+    },
+    {
+      "rid": 17,
+      "title": "Disappointing",
+      "text": "I touched my phone that was charging with this charger while I was wearing earbuds plugged into my (grounded) computer, and I suddenly felt a painful continuous shock in my ear. Busted out a multimeter and measured a 40-50 volt difference between the charger's \"ground\" pin and the actual ground. I tested some other USB C chargers and the only other one that came close to this level was another Anker. Both went right into the trash. I'm pretty disappointed, because I previously swore by Anker products; back to OEM for me."
+    },
+    {
+      "rid": 198,
+      "title": "This charger works nicely",
+      "text": "I've used this unit with my iPhone and iPad for several months and am very pleased. I believe it charges my devices faster than the factory supplied chargers. I have been very pleased with all the Anker products I have purchased and find the quality first class. I will buy more Anker products in the future. Anker cables are excellent quality as well! Next time, I'll get a charger with more ports as my collection of devices continues to increase."
+    },
+    {
+      "rid": 315,
+      "title": "Excellent, high speed charger at a bargain price.",
+      "text": "I am now a big fan of Anker charging products (both chargers and cables). They work quickly without stressing my iPhones and iPads. All products are well made and compact."
+    },
+    {
+      "rid": 85,
+      "title": "I was really excited about this charger. But after ...",
+      "text": "I was really excited about this charger. But after a couple weeks it completely stopped working! Why! I want one that works!"
+    },
+    {
+      "rid": 288,
+      "title": "Cheap, Effective, High Quality",
+      "text": "The flip in outlet part is great for travel, and charges my phone and other devices at normal rates. It does not have the quick charge so if you do desire that for your phone make sure to select one of their other products. I have a few other devices from Anker and all of the products are a very high quality."
+    },
+    {
+      "rid": 597,
+      "title": "Works at normal speed.",
+      "text": "Small and supportsfast charging (for a limited time!) Update: after 4 months i noticed that it no longer supports high speed charging. galaxy s7 and s10"
+    },
+    {
+      "rid": 413,
+      "title": "Great charger and fast!",
+      "text": "Love this charger. It charges quickly when paired with the right cords and I like the light on it to show it is plugged in properly. I also like being able to charge 2 devices at a time. Win win win for me!"
+    },
+    {
+      "rid": 405,
+      "title": "the first charger I ever bought, and the only one that didn't work out the gate",
+      "text": "I read about this charger off an AV Club article and I decided to see if there was a difference between something \"better\" and every other charger I've ever gotten when I purchased a camera or phone. There is a difference. This one doesn't work. I'm pretty frustrated to have just spent 15 minutes trouble shooting a wall charger and frustrated that I now have to find time to return it."
+    },
+    {
+      "rid": 203,
+      "title": "Not fast charging on Samsung 10+",
+      "text": "I thought the higher price would mean the advertising of high speed would be true, but it's just average. Even with a new high speed cable."
+    },
+    {
+      "rid": 206,
+      "title": "Excellent",
+      "text": "Bought these as all my other wall blocks seemed to die within days of each other. These work fantastically and with two charging ports are easier to use with multiple devices. I’ll be buying more so we have at least one in each room and a few for traveling."
+    },
+    {
+      "rid": 376,
+      "title": "Stays cool when charging",
+      "text": "It charges a lot faster than the stock cubes that you get. I also like the fact that you can charge two things at once and even when you’re charging two things at once it does not get hot like the smaller chargers"
+    },
+    {
+      "rid": 920,
+      "title": "Great buy. I bought more after testing the first one.",
+      "text": "Great buy. I bought more after testing the first one."
+    },
+    {
+      "rid": 819,
+      "title": "Perfect for travel and office",
+      "text": "It’s perfect for travel or at the office. Everything charges super fast and when you use both charge ports they don’t lag at all. Speedy charging and fun size"
+    },
+    {
+      "rid": 358,
+      "title": "1 of the ports failed after 6 months",
+      "text": "Bought in December to replace another brand charger which died. 1 port failed after 6 months of use. The other port is working fine but very disappointed as this one got great reviews and bought based on that. UPDATE: Anker was very kind to send a replacement which is working fine. Took me awhile to update the review as I was in the middle of a move, but the new one is working great so far. Updated to 5 stars."
+    },
+    {
+      "rid": 603,
+      "title": "Anker awesomeness",
+      "text": "Inexpensive, works flawlessly, and backed by that awesome Anker warranty. What's not to love about it?"
+    },
+    {
+      "rid": 622,
+      "title": "A great charger",
+      "text": "This is a very nice charger...I have bought several in the past couple of years. It is a higher power than normal charger...highly recommended"
+    },
+    {
+      "rid": 773,
+      "title": "Good quality and fair price",
+      "text": "Perfect for charging two devices at the same time. Fair price and it works well."
+    },
+    {
+      "rid": 419,
+      "title": "Great value.",
+      "text": "Anker is always putting out quality charging systems that I’ve come to trust and rely on over the years. You can’t go wrong with the build quality and cost savings."
+    },
+    {
+      "rid": 528,
+      "title": "Not compatible with Quick Charge 3 devices",
+      "text": "Actually SLOW charges QC 3 cell phones. Build quality is good, but who cares if it will not charge properly."
+    },
+    {
+      "rid": 317,
+      "title": "Good Product, Great Price",
+      "text": "I generally look for Anker products when I want a quality product at a fair price. Their customer service is always good and their products are well-made and do exactly what they are designed to do. This is no exception. My daughter misplaced her travel charger and this is a great replacement!"
+    },
+    {
+      "rid": 71,
+      "title": "Good while it lasted (3 years)",
+      "text": "Lasted 3 years. I kept this unit at home and plugged into the same outlet almost permanently. Only traveled with it a few times and never dropped it. I used it for a battery charger which had low amperage demands (~1 amp), so I probably never even maxed out the amp limit on a port. Was nice while it lasted, but it decided to expire on me today. Pretty disappointed in this, considering how much I babied it. Will select a different brand for its replacement."
+    },
+    {
+      "rid": 470,
+      "title": "Well-made product of this type.",
+      "text": "I have used several of these types of wall adapters for USB. The foldable plug is a wonderful idea, if it isn’t flimsy and collapses as you plug-in. This does not do that at all. It’s well-made and charges properly. Thank you for meeting my expectations"
+    },
+    {
+      "rid": 589,
+      "title": "Good charger",
+      "text": "Good charger. Power output is excellent. I've always had good experiences with Anker brand gear."
+    },
+    {
+      "rid": 123,
+      "title": "few of them",
+      "text": "I have a few of them now, this is a quality product. every morning before I leave for work I plug in my iPhone Max and in 45 mins the full is charged and then its done. I dnt use my phone very heavily nor do I play games on the phone, so the battery stays good. but the point is it doesn't heat up, it charges the phone within an hr and I would recommend this again. best, paresh"
+    },
+    {
+      "rid": 129,
+      "title": "Great charger",
+      "text": "I am a fan of Anker products and this charger did not let me down. The only thing I wish is that this was the same size as an iPad charger.. This one is a little larger. If they can redesign this unit to keep its dual ports and folding plug while shrinking down the size a bit then it would be the best."
+    },
+    {
+      "rid": 302,
+      "title": "Needed a charger for traveling",
+      "text": "I needed a charger for traveling that would charge my phone and my Fitbit at the same time. This is a reliable one at a good price that does both"
+    },
+    {
+      "rid": 777,
+      "title": "Neat design & good value.",
+      "text": "Using it to charge Kindle & iPhone. More than enough wattage."
+    },
+    {
+      "rid": 900,
+      "title": "Great charger",
+      "text": "Love this charger. It accommodates two cables and it charges very quickly. Would recommend."
+    },
+    {
+      "rid": 523,
+      "title": "Best charger I’ve ever used!",
+      "text": "I’ve had thousands of iPhone chargers! This thing makes them look sick! Charges in no time flat! If your looking for a charger, here it is guys! You won’t regret it! WOW! Thick cables to boot!"
+    },
+    {
+      "rid": 536,
+      "title": "Really fast - worth the money",
+      "text": "It's really a turbo charger. Get a nice cable with it and be surprised how fast it charges comparing to original ones."
+    },
+    {
+      "rid": 157,
+      "title": "Dont use both ports",
+      "text": "Charging with 2 cords plugged in makes the charge very low and slow. It works great with only one thing plugged in. Unless you need it for something simple like a hepa filter for the desk and a cord for the head phones to charge."
+    },
+    {
+      "rid": 966,
+      "title": "I would not recommend this item",
+      "text": "I purchased this in June 2020. I could no longer return it after June 27, 2020. It quit working On July 6, 2020. I would not recommend this item"
+    },
+    {
+      "rid": 629,
+      "title": "works great",
+      "text": "I travel with this charger. Anker products have almost always been great. I have several non fray cables, usb extenders too"
+    },
+    {
+      "rid": 583,
+      "title": "Great product.",
+      "text": "This works great! Durable and charges fast. I love that it charges 2 things at a time so I can charge my watch and phone!"
+    },
+    {
+      "rid": 576,
+      "title": "Randomly breaks",
+      "text": "Just suddenly stopped working today. It hasn’t been dropped or anything it stays in the same spot and now it isn’t working"
+    },
+    {
+      "rid": 623,
+      "title": "Very Good Charger",
+      "text": "This charger works better than the original one I got with my iPad. I hope it last for a long time."
+    },
+    {
+      "rid": 465,
+      "title": "Great charging speed",
+      "text": "Unlike most this wall piece charges fast. It took my iPhone maybe 30 minutes to charge from being dead which is way better than the normal time"
+    },
+    {
+      "rid": 770,
+      "title": "DOES NOT charge fast!",
+      "text": "Absolutely NOT a fast charger. It took over 5 hours to charge a phone that still had 50% battery power to begin with."
+    },
+    {
+      "rid": 81,
+      "title": "Very Slow Charger - really really slow",
+      "text": "The charging speed is extremely slow. If you need to keep your phone plugged in for around third of your day, by all means get this charger.. But if you're looking for a fast charger, this isn't the one you'd wanna get."
+    }
+  ]
+}

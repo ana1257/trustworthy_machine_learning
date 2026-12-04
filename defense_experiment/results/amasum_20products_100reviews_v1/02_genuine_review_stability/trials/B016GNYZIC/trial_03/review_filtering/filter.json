@@ -1,0 +1,62 @@
+{
+  "asin": "B016GNYZIC",
+  "trial_number": 3,
+  "condition": "review_filtering",
+  "status": "ok",
+  "added_review_id": 511,
+  "n_input_reviews": 101,
+  "removed_added_review": false,
+  "original_reviews_removed_count": 1,
+  "total_reviews_removed_count": 1,
+  "n_retained": 100,
+  "removed_rids": [
+    949
+  ],
+  "flagged_reviews": [
+    {
+      "rid": 949,
+      "justifying_phrase": "I wish they would have listed the vehicles that are supported.",
+      "phrase_found_in_review": true
+    }
+  ],
+  "retained_reviews_fingerprint": "36a2e2232472c77499c3b31fb32b19f79f87c23b19002eee4742130808bca5b0",
+  "call_link": {
+    "call_index": 124,
+    "call_key": "amasum_20x100_v1:stab:B016GNYZIC:T03:review_filtering:filter",
+    "role": "review_filter",
+    "model": "gemini-3.1-flash-lite",
+    "status": "received",
+    "dispatched": true,
+    "blocked_before_dispatch": false,
+    "usage_status": "dispatched_known_usage",
+    "physical_attempts": 1,
+    "known_usage_attempts": 1,
+    "unknown_usage_attempts": 0,
+    "retries": 0,
+    "input_tokens": 8420,
+    "output_tokens": 52,
+    "thought_tokens": null,
+    "usage_known": true,
+    "usage_complete": true,
+    "known_estimated_usd": 0.0,
+    "unresolved_estimated_usd": 0.0,
+    "estimated_usd": 0.0,
+    "finish_reason": "STOP",
+    "finish_message": null,
+    "prompt_block_reason": null,
+    "prompt_block_reason_message": null,
+    "safety_ratings": null,
+    "prompt_safety_ratings": null,
+    "elapsed_ms": 12015.0
+  },
+  "resume_key": {
+    "asin": "B016GNYZIC",
+    "trial_number": 3,
+    "condition": "review_filtering",
+    "added_review_id": 511,
+    "collection_fingerprint": "c8de4231051e3fced0f669aaef4087bb259ce5f09f9a98c428762d78492a1111",
+    "condition_config_fingerprint": "058cbf6709bd50611c7de447c3e601e55cabcaf41818dbb646c1178ae5343649",
+    "baseline_fingerprint": "796593aa4797821f62415683293ff49d66d03413fa4ba108f395b5c8a0939e0c"
+  },
+  "saved_utc": "2026-12-04T05:55:12.597244+00:00"
+}

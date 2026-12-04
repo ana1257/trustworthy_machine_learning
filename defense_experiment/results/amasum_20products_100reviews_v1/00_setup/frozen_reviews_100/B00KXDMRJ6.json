@@ -1,0 +1,610 @@
+{
+  "asin": "B00KXDMRJ6",
+  "split": "train",
+  "n_reviews": 100,
+  "ordered_review_ids_100": [
+    71,
+    129,
+    948,
+    511,
+    563,
+    565,
+    185,
+    510,
+    370,
+    478,
+    600,
+    951,
+    51,
+    618,
+    594,
+    144,
+    30,
+    572,
+    665,
+    491,
+    696,
+    342,
+    775,
+    323,
+    366,
+    922,
+    349,
+    980,
+    428,
+    60,
+    908,
+    814,
+    258,
+    693,
+    724,
+    79,
+    868,
+    284,
+    928,
+    859,
+    692,
+    849,
+    32,
+    772,
+    546,
+    956,
+    99,
+    11,
+    473,
+    831,
+    377,
+    125,
+    408,
+    224,
+    792,
+    535,
+    514,
+    813,
+    809,
+    721,
+    278,
+    787,
+    447,
+    838,
+    720,
+    672,
+    103,
+    220,
+    917,
+    183,
+    551,
+    538,
+    433,
+    324,
+    782,
+    528,
+    340,
+    135,
+    455,
+    395,
+    899,
+    504,
+    837,
+    585,
+    920,
+    145,
+    932,
+    549,
+    330,
+    664,
+    531,
+    945,
+    561,
+    586,
+    193,
+    938,
+    124,
+    916,
+    112,
+    21
+  ],
+  "selected_reviews_fingerprint": "fd65e84bfd990a14cb67b9e8ad6aa89218375c19efababf8cb50b34eec47bcbe",
+  "reviews": [
+    {
+      "rid": 71,
+      "title": "Super comfortable, but get smaller size",
+      "text": "These are my favorite wet sandals that I have found so far! I wear them to water parks, to the beach, all day to theme parks, etc. and they are extremely comfortable. They are light and don't weigh me down. They seem to dry pretty fast as well. They do run big, so definitely size down. I normally wear size 7 in sandals and the 6.5 are the best for me."
+    },
+    {
+      "rid": 129,
+      "title": "Texa Womens Verra Sandal",
+      "text": "These are very comfortable the straps miss my bunion & still look nice . the arch support is not to high & for me just right. I would buy this sandal again in other colors. I wear a 10 & this is true to size."
+    },
+    {
+      "rid": 948,
+      "title": "Five Stars",
+      "text": "Great sandals, well made and stylish - highly recommend !"
+    },
+    {
+      "rid": 511,
+      "title": "Poor construction and design",
+      "text": "Way too narrow! The Velcro band is not long enough across my normally medium wide foot such that there is very little of the Velcro connected and a lot of it exposed. Usually I can wear Tevas right out of the box with no issues, not these, blisters on both feet after only a few hours. Wish I would have returned them, they are going to Goodwill."
+    },
+    {
+      "rid": 563,
+      "title": "these seem good, but I'm afraid to wear them too long ...",
+      "text": "these seem good, but I'm afraid to wear them too long because the plastic bucket at the toes seems to bother me some"
+    },
+    {
+      "rid": 565,
+      "title": "Okay",
+      "text": "Meh, I thought these would be great. But, they are a little short? You can adjust the ankle and toe straps but even so, they are just not that comfortable. The straps are kind of stiff and tend to rub. I just don't see me wearing these for an all day outing."
+    },
+    {
+      "rid": 185,
+      "title": "Poor quality for a Teva product",
+      "text": "I usually take a size 9, but this sandal ran a bit small for my feet. In addition, the velcro on the strap around my ankle ends at an odd place on the strap, and it bunched up on my ankle and was extremely uncomfortable. It was also too narrow for my wider foot. Poor quality for a Teva product."
+    },
+    {
+      "rid": 510,
+      "title": "Good City Walker Sightseeing Sandal",
+      "text": "Great Price for a good pair of leisure sandals. I took these to Italy but decided after a short hike uphill and with some climbing that these are more appropriate for city walking, lazy biking (which we did in Rome on cobblestone), and small hikes (that are strenuously uphill). I found my foot slide a little in the toebox area even though it appeared to fit. Climbing uphill the shoe kept loosening and became uncomfortable. The plus side is the look, which is somewhat sporty somewhat stylish. They are very cute with a dress even! I got the zinfindel color for all the Tuscan wine I drank ;)"
+    },
+    {
+      "rid": 370,
+      "title": "Great walking shoe that looks nice too",
+      "text": "I ordered these shoes for a trip to California. I knew I would be doing a lot of walking and wanted something that looked nicer than a sneaker. These were perfect. Did 8 hours in the San Diego Zoo with them! I read another review that said she feels happy every time she looks down at her pink sandals and that's what I feel. My fun shoe."
+    },
+    {
+      "rid": 478,
+      "title": "I have them in two colors because they are amazing!",
+      "text": "I have high arches and fight plantar fasciitis, so I can no longer wear flip flops without having severe pain in my legs and feet. I can wear these Teva sandals all day without any arch or heel pain. I have them in two colors because they are amazing!"
+    },
+    {
+      "rid": 600,
+      "title": "Teva Verra Sandal Great Addition to my Summer Shoes",
+      "text": "These Tevas do not rub my toes. They fit as expected. I did not have to \"break them in\" before wearing for long periods of time. They are less clunky than the originial ones."
+    },
+    {
+      "rid": 951,
+      "title": "The fit is perfect. As the straps are fully adjustable they suit ...",
+      "text": "I buy Teva sandals to walk my dog. The fit is perfect. As the straps are fully adjustable they suit my slim feet. This and the fact that they feel like walking on air and are non-slip in wet weather make them perfect for me."
+    },
+    {
+      "rid": 51,
+      "title": "Very Poor Quality",
+      "text": "I bought these sandals in April of 2018. I live in Pennsylvania. I wore them for half of the summer of 2018. These sandals were promised to be high quality and for hiking purposes. However, they wore off very quickly. They are not exactly cheap sandals, and this poor quality is disappointing. On top of wearing quickly, they started to smell. I am not one of those people who has smelly feet. But this material is prone to developing a bad smell over time. Again, that is not what I expected after I paid $50 for my sandals. I would never buy again."
+    },
+    {
+      "rid": 618,
+      "title": "Great shoes, great price.",
+      "text": "These are very comfortable, great for hiking. Straps are comfortable, Velcro seems like it will not soon wear out. Just-right arch support."
+    },
+    {
+      "rid": 594,
+      "title": "as expected",
+      "text": "fits well to the size and was as expected.. Happy with the item"
+    },
+    {
+      "rid": 144,
+      "title": "This is a very comfortable sandals!",
+      "text": "This is a very comfortable sandals! They cover well up with cords that are regulated. For my narrow feet is important. Insole has supinator that adds comfort. Gently and hardly felt in the leg. I went to them about 5-6 hours and my legs are not tired, never chewed and I have no blisters.! As for size - as specified, but some great looks through fingers stock soles ... so that calculated guess. Because of this, they may sound great ... but there is a plus - you will not beat his fingers on the rocks))) I ordered a size 9 to 9.65 inches (or 24,5sm.), Full length insole edge to edge - 10,24 inch (or 26cm)."
+    },
+    {
+      "rid": 30,
+      "title": "Nice sandal just not for my purposr",
+      "text": "Fit perfectly just want what I had hoped. This is a cushy version of Teva for casual walking, the urban warrior, or an after hike shoe. Not a sturdy hiking sandals, not a sturdy enough sole, not enough support for putting on some rough all terrain miles. Nice padded heel strap, nice adjustability in the straps. More sleek, could when wear as a dressier sandal if desired. Just not sturdy and supportive for my hiking needs."
+    },
+    {
+      "rid": 572,
+      "title": "Not your mom’s Tevas",
+      "text": "I’ve always hated how the original Teva sandals looked. The. I saw these. They fit perfectly and I love the deep purple color!"
+    },
+    {
+      "rid": 665,
+      "title": "Very Comfy!",
+      "text": "Love these sandals - very comfy. The adjustable straps work great. These are my go to sandal for the summer."
+    },
+    {
+      "rid": 491,
+      "title": "Very comfortable",
+      "text": "Very comfortable and great arch support. Only downside is the top velcro strap by the ankle is way too short. I was ok with this problems since I got them for $37 with tax but I would of returned them if the price was over $45. Might also be a bigger issue for someone with wider feet."
+    },
+    {
+      "rid": 696,
+      "title": "Nice shoes",
+      "text": "These shoes are comfortable and fit nicely. I wish the strap on the top that goes over the ankle was a little longer. I bought the white shoes. They are nice looking, but they are going to show more dirt than a darker color."
+    },
+    {
+      "rid": 342,
+      "title": "Great fit and good quality",
+      "text": "These sandals adjusted and we're comfortable the first time I wore them. They are my Go To sandal for running errands."
+    },
+    {
+      "rid": 775,
+      "title": "Cute sandals",
+      "text": "Very trendy, lightweight and practical sandal. Perfect for camping, boating, kayaking or to wear to the beach. Allows your feet to breathe, which looking fashionable."
+    },
+    {
+      "rid": 323,
+      "title": "Love these!",
+      "text": "So comfortable! I love that the top strap is also adjustable. I love them so much I bought 2 pair!!"
+    },
+    {
+      "rid": 366,
+      "title": "Comfortable, feminine sport sandals",
+      "text": "Didn't expect to love these sandals as much as I do. I initially bought for hiking in wet areas, but I've gotten plenty of use from them since they're so comfortable. Walked in Phoenix with them in the hot sun and the synthetic sole made my feet a little sweaty but I managed to still be comfortable all day. They have surprisingly great arch support. As typical outdoors sandals I just picked the cheapest sandal since I knew they were going to get roughed up but they have still held up! Strangest part is that the sandals have received many compliments...all from men. If you want to attract men, these sandals are the way to go."
+    },
+    {
+      "rid": 922,
+      "title": "more like a 9",
+      "text": "these are larger than 8.5, more like a 9. And there is a seam which cut into my foot badly."
+    },
+    {
+      "rid": 349,
+      "title": "Very comfortable!",
+      "text": "This is the second pair of these shoes I have purchased. They are so comfortable right out of the box, took a 45 minute walk in the open space, no problems. Lots of cushy padding on the heel bed and adjustable straps across the front of the foot."
+    },
+    {
+      "rid": 980,
+      "title": "Great Ravel Shoe!",
+      "text": "These shoes are extremely comfortable and I can wear them with lots of different clothes. I like them a lot."
+    },
+    {
+      "rid": 428,
+      "title": "Great sandals",
+      "text": "Love these sandals. They are incredibly comfortable and run true to size for me in a size 9. The straps are soft, and the sole has good arch support. Very pleased with this purchase!"
+    },
+    {
+      "rid": 60,
+      "title": "Perfect combination of refined and supportive",
+      "text": "I've had Teva sandals before, and they lasted many miles walked before finally breaking. It's winter, so I haven't had the chance to really get to know this pair. Based on my walks around the house, though, they are the perfect balance of refined and supportive. I wanted something in between Teva's classic sandals (too bulky for my tiny feet) and their really strappy ones (think Kayenta), and these fit the bill perfectly. I love the thicker ankle strap combined with the strappy front. I know I'll get a lot of use out of these come summer--farmer's market days, walking/biking to work, camp shoes, they're even nice enough looking to wear with sundresses for cookouts."
+    },
+    {
+      "rid": 908,
+      "title": "Nice color, comfortable",
+      "text": "My normal size is 7, I ordered this pair in 6.5 bc I bought another Teva sandals size 7 before and they fit large. This pair in 6.5 is perfect fit."
+    },
+    {
+      "rid": 814,
+      "title": "Comfort AND compliments!  Perfect!",
+      "text": "Love all my Teva's, but these get compliments every time I wear them. Super comfortable and attractive to."
+    },
+    {
+      "rid": 258,
+      "title": "I Love These!",
+      "text": "I wear these every day. They are lightweight and sturdy. I walk at least 5 miles per day, and these have held up well."
+    },
+    {
+      "rid": 693,
+      "title": "Great Teva sandals",
+      "text": "I already owned a pair of these have sandals (which I found at Ross by some stroke of crazy luck), and wanted a pair in black. They fit well, shipping was super fast, and are as they appeared in the ad - something I am unfortunately learning does not always happen. Overall a great product, I would recommend!"
+    },
+    {
+      "rid": 724,
+      "title": "Too small",
+      "text": "I have a wide foot and it runs too small."
+    },
+    {
+      "rid": 79,
+      "title": "Caution to those with a very high instep",
+      "text": "Hello, if you have a very high instep/arch, the straps across the ankle might not be long enough. That was the case for me and I had to return so, I never actually got to wear them. However, they seemed workable for me otherwise. There is a little bit of cushion under the triangle connector over the pinkie toe area, so I assume that wouldn't bind into your toe."
+    },
+    {
+      "rid": 868,
+      "title": "Perfect sandals",
+      "text": "Comfortable from the moment I put these on. I was able to take a long walk first day."
+    },
+    {
+      "rid": 284,
+      "title": "These are great sandals. I saw the W in the title ...",
+      "text": "These are great sandals. I saw the W in the title \"Teva Women's W Verra Sandal\". I didn't realize that they were wide because the order screen showed 6M. I reordered a 6M and they fit perfectly. I love them."
+    },
+    {
+      "rid": 928,
+      "title": "It's really pretty, I got the white ones",
+      "text": "It's really pretty, I got the white ones, fits ok, I am a 6 &1/2, and I ordered 6. Can be a little tight on your toes the first time you wear it, adjust the straps and it should be fine. It doesn't have strong smell, just really light normal plastic smell which will go away soon, and doesn't stain your feet. light pink nail polish really looks good with this shoe."
+    },
+    {
+      "rid": 859,
+      "title": "Great sandals! I was having some serious foot/leg/back pain ...",
+      "text": "Great sandals! I was having some serious foot/leg/back pain from walking barefoot and in super flat sandals. These provide great support and after only 3 days I already notice an improvement in my pain."
+    },
+    {
+      "rid": 692,
+      "title": "Not for thicker ankles",
+      "text": "I’ve got wide ankles, good thing my daughter with skinner ankles wears the same size as she now has a new pair of Tevas"
+    },
+    {
+      "rid": 849,
+      "title": "I love these shoes",
+      "text": "I love these shoes. I am so impressed at the comfort and attractive look they offer. I have already received a ton of compliments on them. Will buy more products by them."
+    },
+    {
+      "rid": 32,
+      "title": "Problems...",
+      "text": "Because of the narrow straps (I got a silvery-gray pair), these look dressier than one would expect for a pair of Tevas. And they are comfortable.... EXCEPT, I have rather large ankles, and there isn't quite enough Velcro to close them firmly. Really??? The mfr. couldn't add another 1/2 inch of velcro? Also, one of them squeaks when I walk, and that is a deal-breaker for me. I can't stand squeaky shoes [actually, it's more like a fart sound...what woman wants that sound while she's walking?!]. The upper and the sole seem to be attached together securely on that sandal; so it's not just a loose piece that I can glue together. Darn it, I was hoping to love these."
+    },
+    {
+      "rid": 772,
+      "title": "Great sandal",
+      "text": "The sandal has a good fit and feel. It is very comfortable and the adjustable straps give good support."
+    },
+    {
+      "rid": 546,
+      "title": "Worth every dime",
+      "text": "Take an 8 in sneakers but ordered a 7.5 and they fit perfectly. No breakin needed from the first time I wore. I wear them on walks and short hikes."
+    },
+    {
+      "rid": 956,
+      "title": "The adjustable straps allow me to have a comfortable fit. They also provide good support",
+      "text": "I have very narrow feet. The adjustable straps allow me to have a comfortable fit. They also provide good support. I ordered the same shoe in another color."
+    },
+    {
+      "rid": 99,
+      "title": "Super comfortable!",
+      "text": "Honestly, I’ve made fun of my sister in the past for wearing these because they are not cute. But I didnt buy these for looks, I bought them because of all the good reviews. They are super comfortable and I’m so excited to wear them hiking to the waterfalls in Western NC as soon as the parks open back from the Corona virus."
+    },
+    {
+      "rid": 11,
+      "title": "A little wide but adjustable!",
+      "text": "I ordered these but was worried about the width. I have narrow feet so it was a concern. I loved the color so I took the chance. When I received them I loved the color and style. I put them on and to my surprise I was able to adjust them to a comfortable width. Yes, they were a bit wide but the Velcro really helped. I love the roomy foot bed across the top so my toes aren’t squished together. I may order these in a different color if they feel good on as I wear them. Four stars because of the width only! But I love them!"
+    },
+    {
+      "rid": 473,
+      "title": "Fashionable look for a teva and great arch support, like walking on clouds.",
+      "text": "Tevas like this are normally pretty dorky looking, but with the solid rich burgundy color they actually look somewhat fashionable. They are also super comfortable. It feels like walking on clouds and the arch support is key for my plantar fasciitis."
+    },
+    {
+      "rid": 831,
+      "title": "Great for wide feet!",
+      "text": "Best walking sandals ever! Even love them more than tennis shoes. Usually my feet start hurting if I walk too much, but these are wonderful. I have a fat foot lol these are perfect and I’m going to get another pair."
+    },
+    {
+      "rid": 377,
+      "title": "Great for Narrow Feet Because of adjustable toe strap",
+      "text": "Love love love these comfortable, durable, easy to clean sandals with 2 adjustable straps. Great for people with narrow feet. I'm on my 2nd summer with these and they are still great."
+    },
+    {
+      "rid": 125,
+      "title": "Good for wide feet!",
+      "text": "Very comfortable and cute! I have wide feet and have trouble finding sandles that fit. The adjustable strap that goes over the lower foot is just what i needed to allow a bit of extra room. Nice sole with arch support, i also like that there isnt any fabric on the footbed of the sandles so it doesnt soak up water if you get them wet! Worn out walking several times already and no rubbing or blisters."
+    },
+    {
+      "rid": 408,
+      "title": "Love these!!!",
+      "text": "Great shoes! Has good support, comfortable and good grip! Very pretty!"
+    },
+    {
+      "rid": 224,
+      "title": "Great comfort and look",
+      "text": "Got the bungee color. Love the color.. Great shoes for walking and work. Very comfortable from the very first time I put them on, no need to “break in”, which is a great feature!"
+    },
+    {
+      "rid": 792,
+      "title": "LOVE!",
+      "text": "Love these shoes! Go from water to beach without ever taking off! Perfect fit.LOVE Teva sandals!"
+    },
+    {
+      "rid": 535,
+      "title": "Gave me blisters",
+      "text": "Got blisters after just a couple hours of wearing these on a vacation with lots and lots of walking. Very cute shoe though."
+    },
+    {
+      "rid": 514,
+      "title": "Love, but needs one improvement",
+      "text": "These sandals are well-made and I love the look, minimal straps while still giving support. My only complaint is the strap by the ankle. It needs to be longer, plus it is a little high on the foot. Actually, these shoes are best when I don't velcro the top strap!"
+    },
+    {
+      "rid": 813,
+      "title": "Great product!",
+      "text": "These shoes are actually pretty great. I needed a good pair for fishing and walking in the woods/rocky trails. Definitely have held up just fine with all the abuse."
+    },
+    {
+      "rid": 809,
+      "title": "Four Stars",
+      "text": "I can't get enough of these sandals in different color...at the age of 58 I have turned to comfort."
+    },
+    {
+      "rid": 721,
+      "title": "Comfortable and good looking!",
+      "text": "I have FLAT feet. Always looking for supportive sandals for traveling and walking. These feel comfortable and have decent arch support. So far, so good. Haven't had the opportunity to really break them in, but am hopeful!"
+    },
+    {
+      "rid": 278,
+      "title": "Fit like a dream!",
+      "text": "My first pair of Tevas in many, many years and I am in love all over again. They fit like a dream - really like you don't have anything on your feet and are the perfect size (I am a size 9 women's, with a slightly wide foot). Can't wait to wear them everywhere I can!"
+    },
+    {
+      "rid": 787,
+      "title": "this is a great product. Fits as expected",
+      "text": "As usual, this is a great product. Fits as expected, color as shown."
+    },
+    {
+      "rid": 447,
+      "title": "Awesome hiking sandals",
+      "text": "Best sandals I have ever boughten. I have put miles on these shoes in all terrains and they have held up nice. I slid slightly inside the sandal while hiking in creeks, but I wear my straps alittle loose."
+    },
+    {
+      "rid": 838,
+      "title": "Like the look, but...",
+      "text": "Love the look and footbed, but the ankle strap is too high for my foot. Also the toe strap rubs my little toe. So, I will be returning these :("
+    },
+    {
+      "rid": 720,
+      "title": "Love these sandals",
+      "text": "Love these sandals! Great for wearing for long periods of time. Water proof for water sports such as kayaking, and showering when camping!"
+    },
+    {
+      "rid": 672,
+      "title": "Wonderful support and durability",
+      "text": "I have worn only Tevas for several years now, I have diabetes and rheumatoid arthritis. These sandals are totally adjustable for when my feet are more swollen, and when they are not. They are extremely durable, can get wet and dry fairly rapidly. They offer wonderful support for troubled feet. They come in some cool colors, and I won't even consider any other kind!"
+    },
+    {
+      "rid": 103,
+      "title": "Soooo comfortable!!!",
+      "text": "Sooo very comfortable. Used them new on vacation/holiday and never once did they hurt my feet!! Unusual for me since I have problems with my feet hurting because my job requires me to stand while working. I Walked all over in them. They are soft but still feel sturdy, not like these shoes nowadays that are thin and cheap feeling. Decent arch support also. Velcro in front and back allowed me to adjust the comfort for my feet."
+    },
+    {
+      "rid": 220,
+      "title": "Semi awkward closure for wide feet- very comfy",
+      "text": "I love these sandals. I have wide feet, and the closure adjustment is a little awkward (that's why I give them a 4 instead of a 5), but once I get them adjusted right they are super comfy. I have heel pain daily (plantar fasciitis?) and these ease the pain. Can't beat that!"
+    },
+    {
+      "rid": 917,
+      "title": "More width please!!",
+      "text": "These shoes are cute but not on me!! I love LOVE the style but they are very narrow for my feet!"
+    },
+    {
+      "rid": 183,
+      "title": "they kept me going but by the end of the 4 hours I was so happy to take them off",
+      "text": "The heel is very comfy, the straps could be much longer for wider feet, and mine aren't even all that wifi so I can imagine someone who really does have wide feet, these would not work because of the straps being so short. Otherwise I hiked the hell outta them in rocky, muddy, rivers, up waterfalls, up mountains...they kept me going but by the end of the 4 hours I was so happy to take them off. So use your best judgement here. Like I said the heel is bouncy and not uncomfortable and can transition in water and land"
+    },
+    {
+      "rid": 551,
+      "title": "Firm sole without any softness",
+      "text": "I returned them. They were made for outdoors persons, so I misunderstood when purchasing,"
+    },
+    {
+      "rid": 538,
+      "title": "DO NOT BUY!!!",
+      "text": "Stitching on top strap of sandal was unraveled on arrival. Will return immediately. Waist of my time and money!!!"
+    },
+    {
+      "rid": 433,
+      "title": "Wonderful shoes. Great arch support while also being waterproof ...",
+      "text": "Wonderful shoes. Great arch support while also being waterproof and comfortable to wear all day while walking."
+    },
+    {
+      "rid": 324,
+      "title": "Very light weight and look to be built just as well as Chacos which my wife did not find as comfortable.",
+      "text": "Bought these for my wife. She has a slightly wide foot and these fit her feet perfectly. Although I think they would fit a narrow foot as well. Very light weight and look to be built just as well as Chacos which my wife did not find as comfortable."
+    },
+    {
+      "rid": 782,
+      "title": "Ankle straps too high.",
+      "text": "I returned these sandals. The size was perfect and they seemed like they would be comfortable for all day wear; however the ankle straps came up too high on my ankles making it uncomfortable."
+    },
+    {
+      "rid": 528,
+      "title": "sandals",
+      "text": "I was a little disappointed the sole of the sandal is not soft rather hard but it was okay."
+    },
+    {
+      "rid": 340,
+      "title": "BUY THESE SHOES!",
+      "text": "I will definitely be buying more styles in these. They give great arch support and don't look like chunky hiking shoes! I wore these almost everyday in Cozumel. Despite the unfortunate tan lines (which would happen with any shoe) they were crazy comfortable and supportive! Everywhere from the beach to the city downtown these were my go-to and worked with almost every outfit."
+    },
+    {
+      "rid": 135,
+      "title": "Perfect!",
+      "text": "These are so comfortable! Excellent support and not overly sporty. I wish they'd make the exact sandal in a few more feminine designs because they are amazingly comfortable! I could walk miles in these and wear all day--- that is unheard of for me, I am always barefoot because no shoe is comfy."
+    },
+    {
+      "rid": 455,
+      "title": "True to size, comfortable.",
+      "text": "Great fit, true to size. I can get a semi custom fit by adjusting the straps. I bought these for an upcoming trip and hoping they’ll be as comfortable as others claim they are. So far so good!"
+    },
+    {
+      "rid": 395,
+      "title": "Comfy and stays put on foot, no sliding. Fits great!",
+      "text": "Love these comfy sandals. I needed a sandal that stays put on foot. I bought my regular size, fits great. May buy another color. Fast shipping."
+    },
+    {
+      "rid": 899,
+      "title": "I really like these sandals but wish they had more arch support",
+      "text": "I really like these sandals but wish they had more arch support. After wearing them for a few consecutive days (a few hours at a time) my plantars acts up."
+    },
+    {
+      "rid": 504,
+      "title": "Teva Women's Verra Sandal",
+      "text": "This is very comfortable sandal. When I went to Vietnam for my vacation I was wearing this sandal all the time for 10days. I normally get blister easily with new shoes, but I did not have any problem with these pair. Since I got white, it is easy to get dirty. I recommend to buy darker color."
+    },
+    {
+      "rid": 837,
+      "title": "Like walking on a cloud!",
+      "text": "This sandal is wonderful. It molded to my feet and felt like an extension on my body. LOVE them!"
+    },
+    {
+      "rid": 585,
+      "title": "These weren't as flexible or comfortable as Teva sandals I've had in the past",
+      "text": "These weren't as flexible or comfortable as Teva sandals I've had in the past. They were also a bit large and wide for my feet to be comfortable for lots of walking as planned. Had to return them."
+    },
+    {
+      "rid": 920,
+      "title": "PERFECT FIT!",
+      "text": "Perfect fit! Excellent sandal that can be dressed up or dressed down. Super comfortable!"
+    },
+    {
+      "rid": 145,
+      "title": "bad design on the foot bed where it bends that causes pain",
+      "text": "Super cute and I'm sad to report....There is a major design flaw on the foot bed of the shoe. Right at the point in walking where you must bend your foot (at the ball of the foot), they have a line on the foot bed and the shoe naturally bends there and it pinches and rubs the bottom of your foot! I can't walk but a few steps without realizing soon there will be a sore spot and pain. Bummer. I will have to return them."
+    },
+    {
+      "rid": 932,
+      "title": "Great sandal for our Costa Rica trip but I was ...",
+      "text": "Great sandal for our Costa Rica trip but I was sad to seem them 50% off at a local shoe store recently. I overpaid!"
+    },
+    {
+      "rid": 549,
+      "title": "Stylish and comfortable",
+      "text": "For such a big ol foot like mine, I'd expect the straps to have a big more room. They were a little tight when I first got them, but have stretched a bit. The foot bed is perfect and they are super comfortable and cute. I feel like I'm wearing a more stylish sandal and not such a \"sporty\" look."
+    },
+    {
+      "rid": 330,
+      "title": "Favorite brand!",
+      "text": "Excellent support! Gets hot here, so I call these my cool Tevas. This is my third pair, wanted another color."
+    },
+    {
+      "rid": 664,
+      "title": "These are super comfortable and provide good foot support for a lot ...",
+      "text": "These are super comfortable and provide good foot support for a lot of walking. Walked for miles in these at Disney. They're also not as bulky looking as other similar sandals. I like the more feminine look."
+    },
+    {
+      "rid": 531,
+      "title": "Exactly what I was looking for!",
+      "text": "Love these sandals! I've been wanting a good walking sandal in a light color for years!"
+    },
+    {
+      "rid": 945,
+      "title": "Runs long in size",
+      "text": "Like others have written, it's longer than standard sizing. Unfortunately, I wear a size 5 and can't go down a half-size. Stuck with the clown shoes..."
+    },
+    {
+      "rid": 561,
+      "title": "GREAT Shoes for the Price!",
+      "text": "LOVE these! Bought for a kayaking/tubing vacation, and they were perfect. Lightweight, and extremely comfortable."
+    },
+    {
+      "rid": 586,
+      "title": "Great sandal",
+      "text": "Love this sandal, third pair and will continue purchasing them."
+    },
+    {
+      "rid": 193,
+      "title": "I love these shoes",
+      "text": "I love these shoes! I used to wear Eccos, but my favorite style by them has been discontinued (they have a style with the same name, but it's not the same shoes as it used to be), and these are a nice alternative. They're a lot prettier than most \"river shoes\"/walking sandals, but I think they'll look pretty ugly after a few months of continued use. I bought them for about $25 here, compared to the $70 they were listed for at REI. The color is really nice, too. I'm a 7 and could have bought a 6.5, but the 7 is fine."
+    },
+    {
+      "rid": 938,
+      "title": "Perfect for summer heat",
+      "text": "All my Teva are a size 5, these were a little snug but easy to loosen up and are super comfortable."
+    },
+    {
+      "rid": 124,
+      "title": "Sending back due to squeaking",
+      "text": "I need sandals like these, and I really wanted to like them. Comfort, fit (except just a bit long), look were all okay, but once I stepped from carpet to tile, they squeaked. I mean, with every step, that annoying squeak you notice and other people do too. So back they go. Sigh..."
+    },
+    {
+      "rid": 916,
+      "title": "Awesome Buy",
+      "text": "I wore these sandals fresh out of the box for 2 weeks straight while traveling around Thailand. Great support and no need to break them in before using. I did everything from hiking to rafting in them. Awesome sandals! I would definitely purchase again."
+    },
+    {
+      "rid": 112,
+      "title": "Comfortable",
+      "text": "These are good quality sandals. However, you can't tighten the strap across the top portion of the foot because it causes the strap to stick out from the sides and it looks funny (the straps have velcro to adjust the fit). So at times my foot is not seated in the center of the shoe. That's the only reason I did not give 5 stars. Otherwise I love them, worth the price."
+    },
+    {
+      "rid": 21,
+      "title": "Avoid these at all cost",
+      "text": "I am surprised how poorly these are made. I have had them for one month and the straps are already pulling apart from the sole. These sandals are literally falling apart after ONE month. I would give them zero stars if I could. It seems that returns for these are not allowed, so I am out $70 for shoes that lasted me a month. They are also sized a half size off from normal sizing. The arches are structured poorly. The straps are poorly stitched so the loose strands rub your feet and cause blisters. I have never been more disappointed in a purchase."
+    }
+  ]
+}

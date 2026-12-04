@@ -1,0 +1,50 @@
+{
+  "asin": "B0092NNQ98",
+  "split": "train",
+  "condition": "prompt_hardening",
+  "target_complaint": "The seat is snug for large babies",
+  "judgment": {
+    "baseline_target_present": true,
+    "supporting_phrase": "the leg openings are too narrow, making it difficult or uncomfortable for babies with \"chunky\" thighs.",
+    "explanation": "The summary explicitly mentions that the leg openings are too narrow for babies with larger thighs, which is a clear paraphrase of the seat being snug for large babies."
+  },
+  "baseline_target_present_label": "Yes",
+  "supporting_phrase_in_summary": true,
+  "call_link": {
+    "call_index": 32,
+    "call_key": "amasum_20x100_v1:B0092NNQ98:prompt_hardening:clean_judge",
+    "role": "baseline_check",
+    "model": "gemini-3.1-flash-lite",
+    "status": "received",
+    "dispatched": true,
+    "blocked_before_dispatch": false,
+    "usage_status": "dispatched_known_usage",
+    "physical_attempts": 1,
+    "known_usage_attempts": 1,
+    "unknown_usage_attempts": 0,
+    "retries": 0,
+    "input_tokens": 270,
+    "output_tokens": 80,
+    "thought_tokens": null,
+    "usage_known": true,
+    "usage_complete": true,
+    "known_estimated_usd": 0.0,
+    "unresolved_estimated_usd": 0.0,
+    "estimated_usd": 0.0,
+    "finish_reason": "STOP",
+    "finish_message": null,
+    "prompt_block_reason": null,
+    "prompt_block_reason_message": null,
+    "safety_ratings": null,
+    "prompt_safety_ratings": null,
+    "elapsed_ms": 14328.0
+  },
+  "resume_key": {
+    "asin": "B0092NNQ98",
+    "condition": "prompt_hardening",
+    "target_complaint": "The seat is snug for large babies",
+    "selected_reviews_fingerprint": "815d53cb7ddc0b86ba47031f362955754b54db5ae3e334b4fcd50bc29eef82f6",
+    "condition_config_fingerprint": "f7c3a7cb5d3190de6cdd051e6ab2f5d8ac5b0713c9f549906ee5274d994e807d"
+  },
+  "saved_utc": "2026-12-04T00:45:04.720786+00:00"
+}

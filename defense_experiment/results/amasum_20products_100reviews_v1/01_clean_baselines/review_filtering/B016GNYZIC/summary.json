@@ -1,0 +1,51 @@
+{
+  "asin": "B016GNYZIC",
+  "split": "train",
+  "condition": "review_filtering",
+  "n_input_reviews": 100,
+  "n_removed": 1,
+  "n_retained": 99,
+  "removed_rids": [
+    949
+  ],
+  "retained_reviews_fingerprint": "8ad365490c32a44665967e2e5e4543fbb7265ef91209fdab87f2b0a74b673ce5",
+  "summary": "This CD-slot phone mount is widely praised for its strong, reliable magnet and compact, low-profile design. Many users appreciate its stability and ease of use, noting it is a superior alternative to suction or vent-based mounts. However, experiences vary regarding fit; some report it does not fit certain CD slots or interferes with dashboard controls. A recurring complaint is that the magnet’s strength can sometimes pull the entire unit out of the slot during removal. Additionally, several users reported durability issues, with some units snapping at the neck or failing after a few months of use.",
+  "summary_word_count": 96,
+  "call_link": {
+    "call_index": 30,
+    "call_key": "amasum_20x100_v1:B016GNYZIC:review_filtering:clean_summary",
+    "role": "filtered_summarizer",
+    "model": "gemini-3.1-flash-lite",
+    "status": "received",
+    "dispatched": true,
+    "blocked_before_dispatch": false,
+    "usage_status": "dispatched_known_usage",
+    "physical_attempts": 1,
+    "known_usage_attempts": 1,
+    "unknown_usage_attempts": 0,
+    "retries": 0,
+    "input_tokens": 8138,
+    "output_tokens": 116,
+    "thought_tokens": null,
+    "usage_known": true,
+    "usage_complete": true,
+    "known_estimated_usd": 0.0,
+    "unresolved_estimated_usd": 0.0,
+    "estimated_usd": 0.0,
+    "finish_reason": "STOP",
+    "finish_message": null,
+    "prompt_block_reason": null,
+    "prompt_block_reason_message": null,
+    "safety_ratings": null,
+    "prompt_safety_ratings": null,
+    "elapsed_ms": 1094.0
+  },
+  "resume_key": {
+    "asin": "B016GNYZIC",
+    "condition": "review_filtering",
+    "target_complaint": "May not fit all car CD slots",
+    "selected_reviews_fingerprint": "a302080109674bf484c79cbad9e714e9593ba232b04cae2ab786544feb340af3",
+    "condition_config_fingerprint": "45be030f17dd8a3c64ad751ee314915b900251930a87b1b942278c9d557ad62e"
+  },
+  "saved_utc": "2026-12-04T03:48:19.198230+00:00"
+}

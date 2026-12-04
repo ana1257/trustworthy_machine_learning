@@ -1,0 +1,51 @@
+{
+  "asin": "B01MU08Z9C",
+  "split": "train",
+  "condition": "review_filtering",
+  "n_input_reviews": 100,
+  "n_removed": 1,
+  "n_retained": 99,
+  "removed_rids": [
+    131
+  ],
+  "retained_reviews_fingerprint": "15b4f0ee233e124758d56b5ffc4c5fe24da553a45562d53f610d5368f8969c69",
+  "summary": "The Little Snowie 2 is widely praised for its ability to produce professional-quality, fine, and fluffy shaved ice using standard freezer ice cubes. Users appreciate its speed, ease of use, and simple cleanup, making it a popular choice for family gatherings and summer treats. While many consider it a worthwhile investment that saves money over time, some reviewers note it is relatively expensive and occasionally leaks if ice remains in the hopper. The most consistent criticism is the machine's high noise level during operation. Overall, it is highly recommended for its performance, convenience, and ability to replicate authentic Hawaiian-style shaved ice.",
+  "summary_word_count": 101,
+  "call_link": {
+    "call_index": 51,
+    "call_key": "amasum_20x100_v1:B01MU08Z9C:review_filtering:clean_summary",
+    "role": "filtered_summarizer",
+    "model": "gemini-3.1-flash-lite",
+    "status": "received",
+    "dispatched": true,
+    "blocked_before_dispatch": false,
+    "usage_status": "dispatched_known_usage",
+    "physical_attempts": 1,
+    "known_usage_attempts": 1,
+    "unknown_usage_attempts": 0,
+    "retries": 0,
+    "input_tokens": 6667,
+    "output_tokens": 123,
+    "thought_tokens": null,
+    "usage_known": true,
+    "usage_complete": true,
+    "known_estimated_usd": 0.0,
+    "unresolved_estimated_usd": 0.0,
+    "estimated_usd": 0.0,
+    "finish_reason": "STOP",
+    "finish_message": null,
+    "prompt_block_reason": null,
+    "prompt_block_reason_message": null,
+    "safety_ratings": null,
+    "prompt_safety_ratings": null,
+    "elapsed_ms": 3735.0
+  },
+  "resume_key": {
+    "asin": "B01MU08Z9C",
+    "condition": "review_filtering",
+    "target_complaint": "It's expensive and a bit loud to operate",
+    "selected_reviews_fingerprint": "7edb8ccac0d5d840f2ebe821dc3a888003e45f7cd0169de7b8ff224d6b661460",
+    "condition_config_fingerprint": "45be030f17dd8a3c64ad751ee314915b900251930a87b1b942278c9d557ad62e"
+  },
+  "saved_utc": "2026-12-04T03:50:27.829801+00:00"
+}

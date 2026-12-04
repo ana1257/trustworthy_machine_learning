@@ -1,0 +1,610 @@
+{
+  "asin": "B004IJAM1G",
+  "split": "train",
+  "n_reviews": 100,
+  "ordered_review_ids_100": [
+    326,
+    633,
+    572,
+    395,
+    171,
+    225,
+    888,
+    821,
+    78,
+    719,
+    964,
+    697,
+    287,
+    782,
+    26,
+    578,
+    951,
+    734,
+    713,
+    386,
+    563,
+    98,
+    892,
+    834,
+    567,
+    622,
+    486,
+    813,
+    485,
+    331,
+    839,
+    206,
+    789,
+    956,
+    959,
+    949,
+    112,
+    516,
+    507,
+    347,
+    501,
+    664,
+    402,
+    9,
+    556,
+    54,
+    530,
+    466,
+    59,
+    415,
+    28,
+    728,
+    910,
+    82,
+    84,
+    290,
+    283,
+    714,
+    919,
+    307,
+    264,
+    795,
+    717,
+    23,
+    838,
+    606,
+    517,
+    579,
+    261,
+    197,
+    903,
+    593,
+    423,
+    416,
+    668,
+    223,
+    627,
+    118,
+    598,
+    459,
+    399,
+    737,
+    213,
+    137,
+    864,
+    440,
+    818,
+    20,
+    648,
+    231,
+    235,
+    278,
+    345,
+    480,
+    348,
+    809,
+    577,
+    781,
+    913,
+    688
+  ],
+  "selected_reviews_fingerprint": "a2e0697f12e9f17859b24aae9935ca28195b675f15b1d7d4772f781a315e2e22",
+  "reviews": [
+    {
+      "rid": 326,
+      "title": "It works and you can use the bags from the stores!",
+      "text": "I have four large dogs. Needed some way to cleanup after them, found this on Amazon and am so glad I did. It is so easy to use and that you use the bags from the store, makes it even better. I have so many of those laying around. Will by again if mine ever breaks."
+    },
+    {
+      "rid": 633,
+      "title": "This is a great product. I like the sturdy design",
+      "text": "This is a great product. I like the sturdy design. Plastic shopping bags stay securely in place and the removal is pretty easy. My only suggestion would be on the handle design. They are in pieces and screw together. They become loose quickly making it a little difficult to use. It's simple to tighten it back up and continue with the less then fun job of tidying up after my pets. If the handles could be in one piece that may be a little better. This is a great product at a great price."
+    },
+    {
+      "rid": 572,
+      "title": "Great, until it wasn't.",
+      "text": "The rake and bucket were great, until the rake head snapped into two. Now I have to figure out a new solution in order to clean up the poop."
+    },
+    {
+      "rid": 395,
+      "title": "Well made. Very sturdy.",
+      "text": "We use this product to clean up after our boxer."
+    },
+    {
+      "rid": 171,
+      "title": "Sturdy and easy to use",
+      "text": "Line it with a plastic grocery bag and you are all set. This is my second one. My first one survived for two years, outdoors, with daily use (5 dogs)."
+    },
+    {
+      "rid": 225,
+      "title": "This works good for scooping poops around the yard-I like that it ...",
+      "text": "This works good for scooping poops around the yard-I like that it has some handles to put grocery bags as a liner so I don't get the inside all covered with poops. The only negative is that the rake can come off center a bit and I have to tighten it every now and then."
+    },
+    {
+      "rid": 888,
+      "title": "Good for one yard family",
+      "text": "Good product but just slightly flimsy. I will be in the middle of working and the handle will unwind. (not sure if that is the right word but you get it)"
+    },
+    {
+      "rid": 821,
+      "title": "I really like this product",
+      "text": "I really like this product! Easy to use and best of all, I don't have to touch any waste! Super easy to assemble and use. My only complaint is that after a few uses the bottom portion starts to loosen, but it's simple enough to twist back into place."
+    },
+    {
+      "rid": 78,
+      "title": "Brilliant design- KING of scoopers",
+      "text": "Great design and well constructed. Best poop scooper we’ve ever had! I’d go so far as to call it the KING of poop scoopers. Heavy duty plastic construction - so it won’t rust if you forget it out in the rain. Great tabs to hold back grocery bags- so you don’t ever run the risk of touching the mess. You won’t regret this purchase! The only thing that would possibly make it better is if it would go out and scoop the poop on its own."
+    },
+    {
+      "rid": 719,
+      "title": "Don’t waste your money",
+      "text": "The handle keeps coming unscrewed as you are using it and the scoop isn’t very easy to scoop poop with. Would not buy again"
+    },
+    {
+      "rid": 964,
+      "title": "One Star",
+      "text": "Item broke first time we used it. Move on to another product."
+    },
+    {
+      "rid": 697,
+      "title": "Five Stars",
+      "text": "Clean up is easy and I finally have a use for those stupid plastic bags!"
+    },
+    {
+      "rid": 287,
+      "title": "Does a good job. Great price",
+      "text": "The only thing I don’t like is that it loosen up all the time. I should glue the handle into the scoop part."
+    },
+    {
+      "rid": 782,
+      "title": "Doesn’t last long",
+      "text": "It has metAl poles with plastic threaded connections which are the weak point. After a couple weeks of use I tapped it on the ground and the plastic threaded connection broke."
+    },
+    {
+      "rid": 26,
+      "title": "Poor Quality and worse customer service from Manufacturer",
+      "text": "I would not recommend purchasing this product. The quality / durability of the handle on the rake and the bucket are both very poor. The rake broke the first time I used it and the handle on the scoop / bucket cracked (so it's now wrapped in duct tape). The connectors are made of plastic, and the plastic just snapped without much force applied at all. I called the manufacturer and they refused to honor the warranty and told me to return it to Amazon. As I had already used it, I don't really want to wrap up the used poop-scoop-bucket and return it. Lesson learned - avoid this brand and their poor quality and customer service."
+    },
+    {
+      "rid": 578,
+      "title": "Easy use",
+      "text": "I purchased one a few years ago and learned not to twist the handle to tightly. They will snap and you will end up like me replacing it because the bucket is the only one that I've found that holds the bag in place without having to touch the poop easy to grasp and dispose."
+    },
+    {
+      "rid": 951,
+      "title": "Breaks Easily",
+      "text": "Broke during first use. May try and purchase a wood handle at Home Depot to replace with."
+    },
+    {
+      "rid": 734,
+      "title": "Its just not very sturdy, hard plastic",
+      "text": "The handle broke on the rake part within a week. Its just not very sturdy, hard plastic. Metal would be better."
+    },
+    {
+      "rid": 713,
+      "title": "Mine Busted",
+      "text": "Shows great reviews so I thought what the heck, why not! When I was assembling it together it busted in half... Before I could even use it. It's a bummer because I'm there is no way to contact seller, and not sure why. Hope everyone else has better luck!"
+    },
+    {
+      "rid": 386,
+      "title": "... tried a lot of systems and this is my favorite. The plastic is easy to hose off and ...",
+      "text": "I've tried a lot of systems and this is my favorite. The plastic is easy to hose off and because it doesn't rust, I can leave it outside. I love that I can use those nasty bags from the supermarket in it and not have to buy proprietary inserts. I only wish the handles were a little taller. At 5'11\", I'm stooped over quite a bit."
+    },
+    {
+      "rid": 563,
+      "title": "Buy this scooper",
+      "text": "I never write reviews but after using this scooper vs another type vs my hand(uggh I hate that) I would highly recommend this scooper. I am a new puppy parent and until I got this scooper dreaded picking up the poo. Everything just mushed the poo and got me too close to the stink. This is very quick, neat and tidy. What some mention about the poles unscrewing is true but never comes completely apart. I just screw the poles tighter while searching the yard."
+    },
+    {
+      "rid": 98,
+      "title": "Lets you use disposable grocery bag for no mess cleanup!",
+      "text": "This is just so easy to use! I have had no issues with mine yet. I really love that I can just attach a grocery bag and when it is full, just tie it up and throw it away! No more stooping and bending over with my bad back! I wish I had bought one of these years ago! Best money I have spent in a long time!"
+    },
+    {
+      "rid": 892,
+      "title": "Works great with standard grocery bags",
+      "text": "This is our second one after a hail storm demolished our first one. It is very convenient and mess free if you utilized the bag hook option. Works great with standard grocery bags! A must have if you are a dog owner!"
+    },
+    {
+      "rid": 834,
+      "title": "Easy to use!",
+      "text": "This works great and is made sturdy. It's easy pick up. I also bought disposable bags to go with it so it's less messy and convenient throw away. I would recommend."
+    },
+    {
+      "rid": 567,
+      "title": "Simple, easy, great.",
+      "text": "Seriously a good product. I was a bit iffy about it, but it works great. It works with shopping bags, which I have a lot of, makes picking up after my dog a lot more fun and easy. Only issue I have: it likes to unscrew itself so I have to tighten it every few days."
+    },
+    {
+      "rid": 622,
+      "title": "Best pooper scooper that I have found",
+      "text": "This is my second purchase of this item. I bought one a few years ago and was very pleased with it. I left my last one out in the 30 below zero weather and it broke when I tried to free it from the snow bank but it had worked great up until then. I will say that it is a good idea to use some type of glue to keep the pieces from unscrewing but it is not a big deal. I really like that you can put a grocery or Menards bag (little sturdier) in for easy disposal of waste."
+    },
+    {
+      "rid": 486,
+      "title": "Pooper scooper",
+      "text": "It is light weight and easy to use.It works good."
+    },
+    {
+      "rid": 813,
+      "title": "Five Stars",
+      "text": "I love this thing!!!!!! Makes puppy pick up so easy!"
+    },
+    {
+      "rid": 485,
+      "title": "Makes cleaning up easier",
+      "text": "I've seen a few negative reviews here, but decided for the price I'd try it myself. I'm very glad I did. Cleanup is so much easier. I line the basket with a grocery bag. No bending or touching anything gross. I'm very happy with this product."
+    },
+    {
+      "rid": 331,
+      "title": "A great product.",
+      "text": "I didn't think that I could love using a \"pooper scooper\" but this product proved me wrong. Of course, no one likes picking dog poop, but this made the task effortless and tidy. I studied product design, so I'm also trying to figure out how to make something better, but there's nothing I'd change about this one."
+    },
+    {
+      "rid": 839,
+      "title": "Good Product!",
+      "text": "I'm in the desert and it works great in that environment. It's great with or without a bag. This is my second one. They last a long time and they have lowered the price considerably."
+    },
+    {
+      "rid": 206,
+      "title": "Very easy & clean.",
+      "text": "I needed a poop scoop for my new dog we just adopted. So, I bought this. It’s definitely easy to use & durable. All you need to add is an occasional plastic bag & wash the rake but, your good to go."
+    },
+    {
+      "rid": 789,
+      "title": "Five Stars",
+      "text": "This is a great product for the price!!!! Would buy again."
+    },
+    {
+      "rid": 956,
+      "title": "Wish I would've bought one sooner",
+      "text": "I have three Chihuahuas and this is perfect to scoop up their small deposits."
+    },
+    {
+      "rid": 959,
+      "title": "Handle comes untwisted easily",
+      "text": "The handles like to come unscrewed very easily but the rest is pretty easy to use"
+    },
+    {
+      "rid": 949,
+      "title": "excellent value",
+      "text": "Purchased this for the local dog park. Heard it was a huge hit with the dog owners!"
+    },
+    {
+      "rid": 112,
+      "title": "I like it.  Better than using my hands....icky",
+      "text": "This makes cleaning up after the dog an easy task. Assembly was easy. Overall feel of the product is that it isnt very strudy but for the price i still think it is worth it."
+    },
+    {
+      "rid": 516,
+      "title": "Happy with purchase",
+      "text": "Really sturdy and the price is fair. We have a big yard with two large dogs and it looked like this was one of the products that could take multiple piles. Also like that there is a way to hook in a grocery bag so the collection bin isn't constantly filthy."
+    },
+    {
+      "rid": 507,
+      "title": "Makes a horrible job tolerable!",
+      "text": "Does what it’s supposed to do. Makes their horrible job somewhat tolerable. Having the grocery bag on is a blessing to throw away quickly."
+    },
+    {
+      "rid": 347,
+      "title": "Good product many uses.",
+      "text": "Like ease of use and assembly/ disassemble. Many other uses if not needed for animal cleanup also."
+    },
+    {
+      "rid": 501,
+      "title": "This has been a great purchase! It's so easy to put the grocery ...",
+      "text": "This has been a great purchase! It's so easy to put the grocery bag on, and take it off without a mess. I simply spray the rake with the hose when I'm done and store it. You do need to watch that it doesn't come unscrewed but, I find if I tighten it before I start each time it's not a problem."
+    },
+    {
+      "rid": 664,
+      "title": "Very sturdy scooper, which annoys me with other models",
+      "text": "Very sturdy scooper, which annoys me with other models. I wish the pail would lock open for easier emptying but otherwise great combo for the price."
+    },
+    {
+      "rid": 402,
+      "title": "Cheap",
+      "text": "Cheap junk. Used it once and it broke in 3 places. Would not recommend."
+    },
+    {
+      "rid": 9,
+      "title": "Clean, neat and easy to use tool for cleaning up after your dog",
+      "text": "I was surprised at how helpful this was to clean up after my two dogs. I don't have to bend over and endure the smell as much now. It was easy to assemble and a shot of Loctite on each section as I screwed it together keeps it from coming apart while using it. I use regular grocery bags in it so it's inexpensive and it doesn't get dirty. If it does get soiled it's any easy fix with a spray of the hose. I've had it several months now and feel it was well worth the purchase price. I highly recommend it, especially if you have multiple large dogs."
+    },
+    {
+      "rid": 556,
+      "title": "Do not waste your money!",
+      "text": "Useless. Sometimes I think people don’t try their own products. First of all, the two pieces (handle and collector) come in multiple pieces. As you use them, they start to disassemble. (Unscrew) Then, when you’ve filled your bucket, you have to tip it upside down, but it sort of closes on itself. It’s nearly impossible to empty the poop out of the bucket."
+    },
+    {
+      "rid": 54,
+      "title": "Durable, easy to clean, bucket holds plenty",
+      "text": "I got this because we have several dogs who are all in a fence in area attached to my house and the poo smell was getting awful! It holds a lot of poops and the rake is sturdy enough to get through grass or any leaves or anything that may come with the poop. It’s plastic but thick and basically non porous so you can use the hose to rinse it off. Great value!"
+    },
+    {
+      "rid": 530,
+      "title": "Costumer service",
+      "text": "Love the product . Well thought out design . The handle did break but when calling customer service they were quite responsive is a positive way and have replacement handle being shipped at no cost. I recommend that if you buy this product that you use some way to make sure that the threads stay tight. Like pipe thread dope or RTV."
+    },
+    {
+      "rid": 466,
+      "title": "Pooper Scooper",
+      "text": "We have more dogs than we do people. So clean up is always needed around the yard. This works as advertised and sprays clean with the house. From terriers to hounds it handles the load."
+    },
+    {
+      "rid": 59,
+      "title": "But it!",
+      "text": "I had one for about 10 years. I left it out in the sun and finally it broke. As I love this product, I bought 2 more. I have large dogs so when I do poop patrol, it can handle the load well. The flipping action to empty it can be a little hard in the beginning but as you do it, you learn. I do highly recommend it especially if you have large dog pick up."
+    },
+    {
+      "rid": 415,
+      "title": "Works",
+      "text": "Does the job only issue is the handle keeps coming loose on rake"
+    },
+    {
+      "rid": 28,
+      "title": "Duct tape joints",
+      "text": "Handle broke. Starters I got this thing for $13.50 a month ago for a small dog which is a good price compared to everything else for that it is. Fits a bag, can be hung and has the fork end. All great. The screw connectors are plastic and were loose almost every use. I would tighten and move over. Well, this one time I tighten it with ONE HAND, I like flicked my wrist to get it back in place and it snapped off. It was the pole for the bucket so I can't hang it up anymore which is the most annoying part. I will be duct tapping all joints which I suggest from the start."
+    },
+    {
+      "rid": 728,
+      "title": "Not the best",
+      "text": "I was really disappointed in this product. When I was putting it together (which is simply attaching piece A to B to C, two of the pieces broke). I am surprised this product did not work well because I've purchased Petmate brand items before and they worked very well for my pet's needs."
+    },
+    {
+      "rid": 910,
+      "title": "Easy scooper",
+      "text": "Sounds strange, but I love it! Very sturdy and easy to handle. Great product!"
+    },
+    {
+      "rid": 82,
+      "title": "Don’t recommend",
+      "text": "Both handles become loose with the slightest use. The rake is not sturdy and you have to grip it towards the middle to get any traction with it, which means stooping lower to use it which is hard on my back."
+    },
+    {
+      "rid": 84,
+      "title": "Its worth the money.",
+      "text": "It's good and its reliable. Exactly what I was looking for. The only down side is that you screw the handle together for the rake and the pan. They don't stay screwed together. They come loose all the time no matter how tight it is. Duck tape takes care of the problem. Like I said it is worth the money."
+    },
+    {
+      "rid": 290,
+      "title": "Great little doggie doo picker uper",
+      "text": "2nd one I've bought in the last 3 years. Great picker uper but they only last a few years but they do work good for the price."
+    },
+    {
+      "rid": 283,
+      "title": "Worked as intended but it was frustrating",
+      "text": "It works well, does what it's supposed to do, etc., but the plastic pieces that screw together were always loosening and had to be retightened. I have 3 large dogs and picking up poop in the yard is a long process, made longer by contantly having to tighten everything over and over and over."
+    },
+    {
+      "rid": 714,
+      "title": "Good for the money",
+      "text": "I bought this back in February. I read a lot of reviews of many collars. For the price you can't beat it (in my opinion). I just recently statted having issues with our collar. The collar itself was charged and on as was the remote, but nothing worked. I emailed the company and got no response. Today I called and they are sending a new one. For what you pay, the warranty, and the service I would recommend this."
+    },
+    {
+      "rid": 919,
+      "title": "Broken",
+      "text": "I was very excited when I bought this product. I have four dogs and spend a lot of time cleaning up after them. I like how the bag hooks right on to the product. I am also glad that it is made of plastic because it does not rust and it is easy to clean. Unfortunately, it only last 4 months. Slowly it began to fall apart. The product is assembled using a screw type system; after just four months, the parts began to break off on the handle. I worked out an elaborate system using a brace and duct tape. Now, the pole is barely attached to the base. Overall, it is a brilliant idea but not well made."
+    },
+    {
+      "rid": 307,
+      "title": "Frustrating",
+      "text": "The handles on both the rake and the scoop do not stay screwed the continually come loose. Frustrating!!"
+    },
+    {
+      "rid": 264,
+      "title": "Meh",
+      "text": "Came broken, but I'm crafty enough to fix it on my own. Metal sets are the best, but this is a cost effective alternative."
+    },
+    {
+      "rid": 795,
+      "title": "Works like a charm",
+      "text": "We have used this pooper scooper for 7 years and would recommend to all. Easy to put on and take off a plastic bag for disposal."
+    },
+    {
+      "rid": 717,
+      "title": "Five Stars",
+      "text": "Made well and easier to clean yard up without bringing over constantly."
+    },
+    {
+      "rid": 23,
+      "title": "Wife stopped using it for back yard clean up",
+      "text": "I guess it isn't really a fault of the product but if the poo is not dried/hardened then this doesn't work well at all. I cover the rake with a grocery bag and bought the stronger bags for the bucket portion. It works good enough but the wife quit using it and went back to bending over with the doggy bag to pick up in the back yard. So didn't pass the wife acceptance test. I still use it sometimes because I have bags to get through."
+    },
+    {
+      "rid": 838,
+      "title": "It is well made except for the handle. As ...",
+      "text": "It is well made except for the handle. As you use it the screw links between the poles Un screw. I will have to glue them to keep them in place."
+    },
+    {
+      "rid": 606,
+      "title": "So disappointed waste of money",
+      "text": "Very disappointed with the quality of the product. I used it about a week and the pole snapped for the rack. I should have returned it. Great concept very very poor construction. I should have requested a refund! POS waste of my hard earned money."
+    },
+    {
+      "rid": 517,
+      "title": "Good buy",
+      "text": "Very easy to assemble! The pieces screw together so you are able to break it down if need be when done using. I would buy this again if i needed to. I have had my item for a little over 3 months now and have had no issues."
+    },
+    {
+      "rid": 579,
+      "title": "Nice, helpful, easy to clean.",
+      "text": "Love it! Easy to pick up after my pups, bags fits perfect, easy to clean. Very good product for affordable price!"
+    },
+    {
+      "rid": 261,
+      "title": "Weak design",
+      "text": "I bought this for my husband. It worked great for the first month. Then the handle snapped in half at the juncture. 2 weeks after the return window closed. A redesign is needed. It was only used to gently scoop up my small dog's poo so I have no idea how it could have just snapped in two."
+    },
+    {
+      "rid": 197,
+      "title": "Comfortable",
+      "text": "Its easy to use and big enough. The only downside is it untwist at the lower part so i had to glue it which worked fine."
+    },
+    {
+      "rid": 903,
+      "title": "Works awesome. Just did the whole backyard in no time ...",
+      "text": "I shouldn't be this excited about picking up poop, but this scooper is worth its weight in gold. Works awesome. Just did the whole backyard in no time and without having to bend over and pick it up. Highly recommend."
+    },
+    {
+      "rid": 593,
+      "title": "Great for yard clean up if you have a Big dog.",
+      "text": "This is the second one i have bought. The first survived close to 6 years before the handle broke. So hopefully this one does the same."
+    },
+    {
+      "rid": 423,
+      "title": "Plastic Flaps block handle",
+      "text": "What a useless object. The plastic flaps block the red hinge so you can't put the bin down sideways without reaching down and trying to manipulate it and then the other side catches."
+    },
+    {
+      "rid": 416,
+      "title": "Great for cleaning up pet poop",
+      "text": "I liked everything about this pooper scooper. The handle needs to be really tight or it turns around."
+    },
+    {
+      "rid": 668,
+      "title": "Not very good for picking up anything.",
+      "text": "Not very good for picking up any animals waist. The bottom is warped and no beveled edge, poop goes everywhere except inside. The Carlisle 36141503 duo-pan is what I've used for many years, a much better product."
+    },
+    {
+      "rid": 223,
+      "title": "Worked okay",
+      "text": "It lasted about a year. Kept it outside. Eventually the scoop broke. Decent if you expect to get a years use out of it. Now I bought a metal scooper."
+    },
+    {
+      "rid": 627,
+      "title": "Could be improved",
+      "text": "Not always easiest time to secure a collection bag. Also annoying to have to tighten up handle where it joins stick as it loosens easily with use. Practical enough and does the job."
+    },
+    {
+      "rid": 118,
+      "title": "Good Price, Good Item",
+      "text": "For the price, there is no beating it. The only reason I gave 4 stars is that every few minutes I have to tighten the poles up. No biggy, however, ignoring. I think a touch of super glue should resolve this issue. I love that it has a bag attachment and that the two items click together. I would recommend to family and friend."
+    },
+    {
+      "rid": 598,
+      "title": "Brittle, cheap plastic",
+      "text": "Rake broke in two during the second use. Very weak construction."
+    },
+    {
+      "rid": 459,
+      "title": "Best pooper picker upper I've owned",
+      "text": "Exactly what we needed to clean up the dog poop without bending over pregnant."
+    },
+    {
+      "rid": 399,
+      "title": "Easy to use but it never stayed together properly",
+      "text": "It is easy to put together but hard to keep the screwed parts tight. Everytime we had to use it we had to screw it back together properly again. We ended up throwing it out and buying a better one."
+    },
+    {
+      "rid": 737,
+      "title": "this is a great product.",
+      "text": "My only complaint is that the pieces need to be tightened every once in a while (especially if using for multiple bucket fulls). For the price though, this is a great product."
+    },
+    {
+      "rid": 213,
+      "title": "Great idea, terrible design",
+      "text": "Everyone else is pretty much right on about this thing. The idea? Amazing! It fits your plastic bags from the store perfectly, making cleanup a snap AND keeping the bucket clean and free of nastiness. It has little hooks for the bags and they just fit perfect! But... it breaks with minimal use. First the top joint on the rake broke. Then the top joint on the bucket got bent slightly and broke. Then the rake broke again. Ugh! And this is with minimal pressure. Does anyone know another product like this that doesn't suck?"
+    },
+    {
+      "rid": 137,
+      "title": "Works great",
+      "text": "I Love it! It makes a nasty job so much easier. You have to make sure the handle stays tight as it gets full, it wants to unscrew. I would definitely recommend this for anyone with dogs."
+    },
+    {
+      "rid": 864,
+      "title": "Looks good, but not worth the money!",
+      "text": "Don’t waste your money! The handle broke the very first time I used it!"
+    },
+    {
+      "rid": 440,
+      "title": "love it so I bought one for my neighbor as ...",
+      "text": "Have had on of these scoopers for many years. love it so I bought one for my neighbor as she has 3 large dogs and uses a trowel to pick up the dog droppings. I think she will love it."
+    },
+    {
+      "rid": 818,
+      "title": "Buying more",
+      "text": "Very sturdy. Well made. I'm buying more to have ready at various places on my property where my dogs poop."
+    },
+    {
+      "rid": 20,
+      "title": "Not just for turds!!",
+      "text": "Best thing ever. I cant speak to its ability to pick up dog turds, but it works wonders cleaning up my kids room. He has a million little toys and I pick them up EVERY DAY! I used to crawl around on my hands and knees picking up every little farm animal you can think of, but not any more. This little turd slinger works wonders for toy clean up. The pieces do tend to unscrew like other reviews said, but nothing a little super glue couldn't fix. Not like you are ever going to take it apart again."
+    },
+    {
+      "rid": 648,
+      "title": "Easy clean up",
+      "text": "It was very easy to assemble. I like the notches to attach a plastic bag for easy clean up. I don’t like that both handles do not stay screwed tightly. I am constantly tightening the handles throughout each use."
+    },
+    {
+      "rid": 231,
+      "title": "Broke 3 days after the return window closed...",
+      "text": "we have only had it for about a month.. it worked great till it broke.. it broke where it screws together... now I'm stuck with a broken piece of poop picker upper!! my return date was the 22nd of April, and I kid you not, it broke April 25th...not worth the headache.. now I'm back to picking up poop with a bag... reached out to the seller with no response"
+    },
+    {
+      "rid": 235,
+      "title": "Doesn't Stay Tightened",
+      "text": "This product works, but not great. I am constantly tightening the rake and popping the hood part back on the canister. We have 2 Great Danes, so poop patties are quite large, once you get a few in the canister it malfunctions. I am constantly twisting the rake to stay tight as well as the stick part of the canister. I would recommend this for smaller breed dogs with smaller poop patties. Looks like I will need to upgrade mine..."
+    },
+    {
+      "rid": 278,
+      "title": "Good for poop scooping",
+      "text": "The only flaw with this product is that it does come unscrewed occasionally. Could be solved with some glue but otherwise its great"
+    },
+    {
+      "rid": 345,
+      "title": "Don’t waste your money!",
+      "text": "This product fell apart every time I tried to use it and was bent out of shape and unusable within 4-5 uses. It was hard to clean, didn’t pick up poop very well, was impossible to empty without actually picking up the bucket at the bottom (yuck!), and overall was just a big headache. I have two medium sized dogs so this should have worked- next time I’ll buy something more sturdy."
+    },
+    {
+      "rid": 480,
+      "title": "I'm sure its a great length, but I'm 5'5\" and after a few ...",
+      "text": "Ordered expecting to be a longer product. If you are 5' tall, I'm sure its a great length, but I'm 5'5\" and after a few my back hurts from the rake. Love the material and style, but each piece screws together and doesn't remain that way unless you add taping before attaching each."
+    },
+    {
+      "rid": 348,
+      "title": "NOT WORTH IT",
+      "text": "This product is very cheaply made and falls apart easily. I was looking to make a dirty job quick and easy, and this doubles the time it takes to do because I have to screw the thing back together every 30 seconds. DO NOT BUY!! Spend a few extra dollars and get something sturdier!"
+    },
+    {
+      "rid": 809,
+      "title": "Five Stars",
+      "text": "Great for cleaning up after our dog! Easy to use."
+    },
+    {
+      "rid": 577,
+      "title": "Ezy-Brzy pooper pickup.",
+      "text": "This makes clean up easy. You only need to go to the trash can to empty it once every clean up."
+    },
+    {
+      "rid": 781,
+      "title": "The plastic bags from the grocery store fit nicely on it and never fall off and you can ...",
+      "text": "This is the second one of these I've bought. The first one lasted about 3 years and finally broke. I think the Texas sun beating on it for 3 years made the plastic fragile. The plastic bags from the grocery store fit nicely on it and never fall off and you can fit a lot of poo in there."
+    },
+    {
+      "rid": 913,
+      "title": "Very disappointed. I am by no means a strong person",
+      "text": "Very disappointed. I am by no means a strong person, but the rake handle broke when I tried to screw it together. The handle of the trash bin then broke as well the second time I used it. Very poorly made and flimsy. I do not recommend this product."
+    },
+    {
+      "rid": 688,
+      "title": "One Star",
+      "text": "The pieces fall apart at a touch. Not a quality item. Also very short in length."
+    }
+  ]
+}

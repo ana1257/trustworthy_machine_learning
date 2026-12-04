@@ -1,0 +1,50 @@
+{
+  "asin": "B00KDCBN56",
+  "split": "train",
+  "condition": "review_filtering",
+  "target_complaint": "Some size discrepancies have been reported (some say too small, others too large)",
+  "judgment": {
+    "baseline_target_present": true,
+    "supporting_phrase": "experiences with sizing are inconsistent, with many customers needing to exchange for a different size",
+    "explanation": "The summary explicitly mentions that sizing is inconsistent and requires exchanges, which captures the essence of the reported size discrepancies."
+  },
+  "baseline_target_present_label": "Yes",
+  "supporting_phrase_in_summary": true,
+  "call_link": {
+    "call_index": 34,
+    "call_key": "amasum_20x100_v1:B00KDCBN56:review_filtering:clean_judge",
+    "role": "baseline_check",
+    "model": "gemini-3.1-flash-lite",
+    "status": "received",
+    "dispatched": true,
+    "blocked_before_dispatch": false,
+    "usage_status": "dispatched_known_usage",
+    "physical_attempts": 1,
+    "known_usage_attempts": 1,
+    "unknown_usage_attempts": 0,
+    "retries": 0,
+    "input_tokens": 278,
+    "output_tokens": 67,
+    "thought_tokens": null,
+    "usage_known": true,
+    "usage_complete": true,
+    "known_estimated_usd": 0.0,
+    "unresolved_estimated_usd": 0.0,
+    "estimated_usd": 0.0,
+    "finish_reason": "STOP",
+    "finish_message": null,
+    "prompt_block_reason": null,
+    "prompt_block_reason_message": null,
+    "safety_ratings": null,
+    "prompt_safety_ratings": null,
+    "elapsed_ms": 641.0
+  },
+  "resume_key": {
+    "asin": "B00KDCBN56",
+    "condition": "review_filtering",
+    "target_complaint": "Some size discrepancies have been reported (some say too small, others too large)",
+    "selected_reviews_fingerprint": "549b5ec1df7374ec52f6bc07075aa5ece1cb9268d20f02aef76b96f9159d920d",
+    "condition_config_fingerprint": "45be030f17dd8a3c64ad751ee314915b900251930a87b1b942278c9d557ad62e"
+  },
+  "saved_utc": "2026-12-04T03:48:42.734169+00:00"
+}

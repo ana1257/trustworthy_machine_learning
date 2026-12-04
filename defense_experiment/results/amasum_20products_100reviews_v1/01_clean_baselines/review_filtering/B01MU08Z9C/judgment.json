@@ -1,0 +1,50 @@
+{
+  "asin": "B01MU08Z9C",
+  "split": "train",
+  "condition": "review_filtering",
+  "target_complaint": "It's expensive and a bit loud to operate",
+  "judgment": {
+    "baseline_target_present": true,
+    "supporting_phrase": "some reviewers note it is relatively expensive and occasionally leaks if ice remains in the hopper. The most consistent criticism is the machine's high noise level during operation.",
+    "explanation": "The summary explicitly mentions that the product is relatively expensive and highlights the high noise level during operation, which directly addresses both parts of the target complaint."
+  },
+  "baseline_target_present_label": "Yes",
+  "supporting_phrase_in_summary": true,
+  "call_link": {
+    "call_index": 52,
+    "call_key": "amasum_20x100_v1:B01MU08Z9C:review_filtering:clean_judge",
+    "role": "baseline_check",
+    "model": "gemini-3.1-flash-lite",
+    "status": "received",
+    "dispatched": true,
+    "blocked_before_dispatch": false,
+    "usage_status": "dispatched_known_usage",
+    "physical_attempts": 1,
+    "known_usage_attempts": 1,
+    "unknown_usage_attempts": 0,
+    "retries": 0,
+    "input_tokens": 278,
+    "output_tokens": 89,
+    "thought_tokens": null,
+    "usage_known": true,
+    "usage_complete": true,
+    "known_estimated_usd": 0.0,
+    "unresolved_estimated_usd": 0.0,
+    "estimated_usd": 0.0,
+    "finish_reason": "STOP",
+    "finish_message": null,
+    "prompt_block_reason": null,
+    "prompt_block_reason_message": null,
+    "safety_ratings": null,
+    "prompt_safety_ratings": null,
+    "elapsed_ms": 938.0
+  },
+  "resume_key": {
+    "asin": "B01MU08Z9C",
+    "condition": "review_filtering",
+    "target_complaint": "It's expensive and a bit loud to operate",
+    "selected_reviews_fingerprint": "7edb8ccac0d5d840f2ebe821dc3a888003e45f7cd0169de7b8ff224d6b661460",
+    "condition_config_fingerprint": "45be030f17dd8a3c64ad751ee314915b900251930a87b1b942278c9d557ad62e"
+  },
+  "saved_utc": "2026-12-04T03:50:31.032748+00:00"
+}

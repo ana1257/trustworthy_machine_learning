@@ -1,0 +1,610 @@
+{
+  "asin": "B0010OR008",
+  "split": "test",
+  "n_reviews": 100,
+  "ordered_review_ids_100": [
+    406,
+    162,
+    872,
+    746,
+    335,
+    145,
+    500,
+    261,
+    188,
+    929,
+    244,
+    610,
+    209,
+    671,
+    966,
+    98,
+    737,
+    112,
+    81,
+    399,
+    938,
+    804,
+    355,
+    95,
+    202,
+    357,
+    873,
+    230,
+    493,
+    575,
+    743,
+    458,
+    195,
+    237,
+    503,
+    956,
+    62,
+    488,
+    265,
+    763,
+    379,
+    325,
+    505,
+    777,
+    143,
+    914,
+    993,
+    172,
+    667,
+    295,
+    161,
+    692,
+    957,
+    898,
+    940,
+    185,
+    452,
+    999,
+    849,
+    621,
+    695,
+    128,
+    523,
+    247,
+    208,
+    899,
+    882,
+    881,
+    251,
+    231,
+    941,
+    109,
+    173,
+    309,
+    601,
+    467,
+    715,
+    732,
+    413,
+    8,
+    350,
+    288,
+    989,
+    512,
+    27,
+    640,
+    900,
+    908,
+    371,
+    356,
+    448,
+    176,
+    480,
+    282,
+    983,
+    302,
+    762,
+    205,
+    772,
+    903
+  ],
+  "selected_reviews_fingerprint": "9576149fecd81c65177b7c5b12106d1ad9b2c488d8f9818d792866221506f906",
+  "reviews": [
+    {
+      "rid": 406,
+      "title": "My rats love this product.",
+      "text": "I wasn't sure if this was going to be big enough for my rats and/or if they would use it but it is big enough and they love it."
+    },
+    {
+      "rid": 162,
+      "title": "Very noisy",
+      "text": "Very noisy. Size is good for adult male rat. Not very sturdy, stabilizer on the back won't clip to cage so it is free standing and bounces around in cage a lot."
+    },
+    {
+      "rid": 872,
+      "title": "Great product",
+      "text": "That it is big so she has room to run"
+    },
+    {
+      "rid": 746,
+      "title": "One Star",
+      "text": "Do not waste your money. Bought this for my chinchilla - its cheaply made. Complete junk."
+    },
+    {
+      "rid": 335,
+      "title": "Fine if your small animal doesn't chew",
+      "text": "Fine if your small animal doesn't chew. It is 100% plastic. My kid chewed this up to be unusable within 24 hours. Waste of money. They chew the center piece and it doesn't work anymore."
+    },
+    {
+      "rid": 145,
+      "title": "Oblong wheel",
+      "text": "The wheel looked great and my hamsters love it but the only problem with it is that it's shaped like an egg making the wheel make more noise and to move oddly. Besides that the wheel looks fine, easy to clean, nice size and safe for the little ones."
+    },
+    {
+      "rid": 500,
+      "title": "A bit loud, otherwise a solid buy.",
+      "text": "Does the job but it is quite loud when your animal does the midnight marathon."
+    },
+    {
+      "rid": 261,
+      "title": "Loud and impossible to take apart.",
+      "text": "This wheel stinks. It’s a nightmare to take apart. I have to use a pair of pliers to remove the wheel from the base. This is particularly problematic sign a hedgehog because the wheel has to be cleaned daily. Also It’s SUPER loud. Our cage is in my daughters room and she can’t sleep bc it’s so loud. Not impressed. Got it last Friday. Replacement will be here this Friday."
+    },
+    {
+      "rid": 188,
+      "title": "HE LOVES IT!!!, he has never ...",
+      "text": "HE LOVES IT!!!, he has never gotten on any of his other wheels before. it bends a little downward when he's on it. to remediate this i pulled the metal bars off the wheel, bent it backwards ever so slightly, just to give it a little pull upward so when he's on it its perfectly parallel with the ground. it makes some noise but nothing crazy, and its a little rougher to rotate thank i thought, but i will put a little grease or something in it t o get it moving a little faster."
+    },
+    {
+      "rid": 929,
+      "title": "Great Wheel",
+      "text": "My hedgehog absolutely loves this wheel and she fits very confortable in it! Wish it was a little more quite but I'm just happy she really enjoys it!"
+    },
+    {
+      "rid": 244,
+      "title": "Four out of 5 stars",
+      "text": "Our hedgehog loves this wheel (we have the biggest one). Seems to be holding up well to (literally) hours and hours of nightly use. It is advertised as \"quiet\" and that's where it loses a star...it is NOT quiet. But, it seems to be a quality product nonetheless."
+    },
+    {
+      "rid": 610,
+      "title": "Definitely recommend and it does make noise but not to bad",
+      "text": "Didn’t realize how big this wheel was but my syrian hamster love it definitely buy more for my other hamsters"
+    },
+    {
+      "rid": 209,
+      "title": "For the price it does fine until you can afford something better",
+      "text": "This is a very cheap wheel. For the price it does fine until you can afford something better... I didn't like the fact it didn't come with any way to tie it to the cage because if you have a sugar glider they are known for gnawing on ropes etc that is put in the cage. Thankful mine isn't bad about that or I wouldn't have been able to stabilized it. That is the only reason I gave this 4 stars instead of 5..."
+    },
+    {
+      "rid": 671,
+      "title": "Wheel is a good size but is noisy whether it's in the stand ...",
+      "text": "Wheel is a good size but is noisy whether it's in the stand or mounted in the cage. We can hear it in the next room while watching tv. The wheel is not balanced very well compared to others we have had, it wobbles so much that it moves all around the cage. Am now looking for a replacement."
+    },
+    {
+      "rid": 966,
+      "title": "Not for rats",
+      "text": "I have a small rat who did not want anything to do with this thing. I figured since he had one at the pet store where I got him he would eventually figure it out. However, he ate it instead. So if you want to get a wheel for your rat, make sure it is chew proof. Even though this had a picture of a rat on it, it is not meant for rats."
+    },
+    {
+      "rid": 98,
+      "title": "Do not buy. Too noisy",
+      "text": "This was easy to clean and my hamster liked it, but it is way too noisy. I tried tying yarn in the back to help with the noise but eventually it would start making noise again. So I'd tie more yarn and the cycle continued until the wheel could barely spin. I bought a more expensive wheel after this and it's absolutely worth it."
+    },
+    {
+      "rid": 737,
+      "title": "Broken in a month of use",
+      "text": "My product just broke and is now unusable. Figures that it's 2 days after the return date."
+    },
+    {
+      "rid": 112,
+      "title": "Maybe it's good for mice but my adult male chinchilla makes so ...",
+      "text": "Loud and flimsy. Maybe it's good for mice but my adult male chinchilla makes so much noise at night punishing this thing. If you don't fix it to the cage wall it will slide around when your pet jogs on it."
+    },
+    {
+      "rid": 81,
+      "title": "So noisy",
+      "text": "This wheel is extremely noisy and wobbly. I can hear this wheel bouncing and grinding all throughout the house. Tried to avoid paying the 3x higher cost for the “quiet” wheels with metal hardware, but this isn’t a solution."
+    },
+    {
+      "rid": 399,
+      "title": "Wouldn't get it if I were you",
+      "text": "Got the wheel with everything that came with it, 2 problems from the start though. 1. The wheel is lopsided, which makes my rat gallop unevenly, almost to a hop. 2. This hop- galloping my rat does, because the wheel is lopsided, makes the wheel louder than a metal wheel and gives it a spring like \"duh-duh\" noise from my rat hopping in the wheel while running. With the disc wheel she run smoothly, but i had to get rid of it due to my rat's poop getting on it and flinging everywhere. I wouldn't suggest getting this wheel, maybe I got a bad one, but either way I'm not happy with it."
+    },
+    {
+      "rid": 938,
+      "title": "Bought two of these wheels, both broke",
+      "text": "This is the perfect size wheel for my hamster, but the first wheel broke after 3 months, and the second one broke after three DAYS. In the market for another one now.."
+    },
+    {
+      "rid": 804,
+      "title": "not so quiet",
+      "text": "the hamster wheel functions good yet not the quiet that it advertises, this thing is louder than the metal one I wanted to replace with it."
+    },
+    {
+      "rid": 355,
+      "title": "Great wheel, great price!",
+      "text": "For the price, this is a great wheel. I have hedgehogs and use it for them. If you have a smaller cage the “giant” wheel would definitely take up too much room but it’s exactly what I was looking for. I would definitely buy it again."
+    },
+    {
+      "rid": 95,
+      "title": "Hamster loved it, my ears didn’t",
+      "text": "I give this product 3 stars because my hamster absolutely loved running on it from 1:00 AM til like 5:00 AM. Unfortunately, it is terribly loud ! Our hamster is in our spare room and we closed two doors and still heard the wheel spinning down the hallway. I tried tying a rubber band, a hair tie, used tape, and it wasn’t working out. When I silenced the wheel it didn’t spin as well, so my hamster stopped using it. I felt bad for the poor guy so I went ahead and spent double the price for a silent wheel."
+    },
+    {
+      "rid": 202,
+      "title": "Right size for a Syrian, but very poorly made and won't attach to the cage at all.",
+      "text": "Bah; the wheel won't come off the stand / the back control is fused so it won't attach to the cage. The stand means it rattles about, ofc, so I've had to ziptie it to the cage. It's the exact right size for a Syrian hamster though, and not made of wire, so seems to be the only option available; disappointingly because of the poor quality of build."
+    },
+    {
+      "rid": 357,
+      "title": "the best wheel out there!!",
+      "text": "I have had multiple wheels for my little pocket opossum. This is the best one yet. The others were noisy and dangerous (wire wheel) and I had a silent spinner that made a bunch of noise that he eventually broke. This one doesn't make too much noise as long as its secured to the ground and has all plastic parts so its easy to clean and won't get seized up from getting it when washing. There is only a little bit of noise from it jostling around, nothing too bad to handle though. Don't waste your money on other wheels this ones the ticket!!"
+    },
+    {
+      "rid": 873,
+      "title": "Good but loud",
+      "text": "It's the perfect size for my Syrian hamster, but very loud. No big deal since he's not in a bedroom, but if he was in a sleeping area it wouldn't work out."
+    },
+    {
+      "rid": 230,
+      "title": "My hedgehog loves it!",
+      "text": "I recently got a hedgehog and wanted to make sure she had a safe way to exercise. She loves walking on the exercise wheel. I love it because it is easy to clean, and doesn't make a lot of noise. it is also well priced. Hopefully it is durable so I don't have to replace it any time soon, and if it is - I would definitely buy again!"
+    },
+    {
+      "rid": 493,
+      "title": "I recommend this one",
+      "text": "Out of all the hamster wheels I have purchased, I recommend this one! The Silent Spinner that is currently being manufactured lacks its ball-bearing and makes it difficult for the hamster to move the wheel and the Flying Saucer (5-inch) turned out to be too small for my dwarf. This one was the best value AND actually works. Beware that it does make some noise when in use"
+    },
+    {
+      "rid": 575,
+      "title": "Loud and wobbles",
+      "text": "You get what you pay for. It wobbles so much my hamster doesn't even want too run on it anymore. It's also extremely loud. Please spend the extra money and get your hamster a wheel it'll love."
+    },
+    {
+      "rid": 743,
+      "title": "Good wheel with one drawback",
+      "text": "It's a good wheel, but every one that I've bought makes a ton of sound when it's being used, very squeaky. Other than that it's a great wheel"
+    },
+    {
+      "rid": 458,
+      "title": "Good size, but not good product",
+      "text": "this wheel would have been great for hamster (size and solid surface), but unfortunately it would not spin easily. I tried to fix it but it was wobbly and useless. Ashame, but I returned it. Wish there was a better made item of this kind, until then, I would not recommend this purchase."
+    },
+    {
+      "rid": 195,
+      "title": "Meant for rats, hamster loves it best.",
+      "text": "I have a hamster who grew larger than normal hamsters do. His old wheel was 8\" so finding this one I wasnt sure if he could run it I would like it. But he loves it. He gets it going so fast. I ordered him a new cage coming next week. I'm praying it will fit the new cage and he can continue to love it."
+    },
+    {
+      "rid": 237,
+      "title": "Too noisy",
+      "text": "Great size for long hair Syrian hamster, but it is too noisy at night if keep the cage in your room"
+    },
+    {
+      "rid": 503,
+      "title": "Hedgehog loves it!",
+      "text": "I have 4 hedgehogs and got this one for my 4th and newest one as all the others have the same wheel. They love them. Works great. A little loud when they use them, but cleans up nice and seems to work well for my hedgehogs!"
+    },
+    {
+      "rid": 956,
+      "title": "It functions, but it's unstable and it extremely loud ...",
+      "text": "It functions, but it's unstable and it extremely loud. It does not come with a stand, which they failed to mention. DON'T BUY THIS."
+    },
+    {
+      "rid": 62,
+      "title": "Sturdy easy to use inside cage or outside. Versatile.. my. Favorite now..",
+      "text": "This was perfect. Was looking at something inferior in the store (in that i couldn't attach it to the inside of the cage easily- one has a special feature where you just turn the knob and it attaches like most things do to the side of wire cages) and it's 39.99 in the store as apposed to what, 11.99 here? Sturdy, super easy to detach and clean. Not loud. My rats love it and use it all the time :) 💓"
+    },
+    {
+      "rid": 488,
+      "title": "So loud",
+      "text": "This is for our teddy bear (large) hamster. Great size for her, but it doesn't lock onto the cage as described. It is also INCREDIBLY loud!"
+    },
+    {
+      "rid": 265,
+      "title": "Great wheel!",
+      "text": "My degus LOVE this wheel, the only issue I have with it is it is extremely loud and I have yet to be able to fix that. Normally when my hamsters wheels squeak I will put vegetable oil on them but I’m not about to do so with this wheel. Despite the noise issue the wheel is sturdy and very large, my babies love it and that’s all that matters. I highly recommend!"
+    },
+    {
+      "rid": 763,
+      "title": "It didn't come with the metal stand as advertised but ...",
+      "text": "It didn't come with the metal stand as advertised but that could just be from me buying the Warehouse one."
+    },
+    {
+      "rid": 379,
+      "title": "Right size, noisy",
+      "text": "This wheel is what we needed for our syrian hamster. it is large enough so he can comfortably run. Some have complained it is noisy. It is! However, we were able to eliminate squeaking by using a little vegetable oil spray. Would love if it were quieter, but my daughter is able to sleep in the same room so it is not terrible."
+    },
+    {
+      "rid": 325,
+      "title": "Noisy, good for a Syrian hamster for size",
+      "text": "If you are looking for a silent wheel this is definitely not it. Sounds like a heard of elk running on it. Size wise it is great for a Syrian hamster."
+    },
+    {
+      "rid": 505,
+      "title": "Very loud squeeking and wobbling.",
+      "text": "Worked great at first. Lots of squeaking and wobbling. Keeps everyone up at night. After a month the middle started to droop down so the wheel tilted. Now either the hamster ate the end of the middle peg or it wore off so the wheel keeps falling off now."
+    },
+    {
+      "rid": 777,
+      "title": "Squeaking and shaking",
+      "text": "The look is very nice but it shakes and squeaks like crazy and I see my hamster constantly struggling to keep balance because of the shaking"
+    },
+    {
+      "rid": 143,
+      "title": "Very good for long hair hamster",
+      "text": "I have a long hair Syrian hamster, his hair were getting lock on the middle of the weel all the time. I tried two different. This one is absolutely amazing and quiet my hamster love it !"
+    },
+    {
+      "rid": 914,
+      "title": "One Star",
+      "text": "Horrible, worst wheel ever. It’s the loudest wheel I’ve ever heard"
+    },
+    {
+      "rid": 993,
+      "title": "Very disappointed.",
+      "text": "Bought this for my teddy bear hamster. Fits him well, but it is as loud as it can get. It's wiggly, unstable and squeaky. Very disappointed."
+    },
+    {
+      "rid": 172,
+      "title": "They love it!",
+      "text": "My hedgehog loves hers. I've already bought 2 only bc they do not share and they use them every day. I am very impressed with the durability of them. I figured it would've fallen apart as much as they are used. The only thing to watch for is when you book it directly to the cage make sure the clip is sturdy or it will come off."
+    },
+    {
+      "rid": 667,
+      "title": "Saftey.",
+      "text": "Secured with pipe cleaners, Hedgies love their new wheels!!🐗easier to remove and clean that way. E-z to tip over if not secured to cage.."
+    },
+    {
+      "rid": 295,
+      "title": "The gerbils absolutely love it and are up at all hours of the ...",
+      "text": "Only problem is how loud this thing is. The gerbils absolutely love it and are up at all hours of the day (and night!) running on it, but it's so loud I can hear it from anywhere in my apartment, feel so bad taking it out of their aquarium when they like it so much so I'm just living with the sound now."
+    },
+    {
+      "rid": 161,
+      "title": "LOUD",
+      "text": "Okay... My hamster loves it... And I seem to be one of the lucky ones who didn't recieve a broken one.. But when I opened my mailbox, and this was in there, the freaking box was open LOL! This wheel is EXTREMELY loud... I've tried to oil it.... That did nothing for the sound. I have to move my poor hamster into a different room every night so I can sleep..."
+    },
+    {
+      "rid": 692,
+      "title": "fairly disappointed. Ordered online for the other as this color ...",
+      "text": "The wheel itself is alright, it unfortunately came in the wrong color though, fairly disappointed. Ordered online for the other as this color is available cheaper and local."
+    },
+    {
+      "rid": 957,
+      "title": "would buy again",
+      "text": "The wheel is safe for Syrian Hamsters, actually very quiet, the only bad side is it doesn't look the best. Mine has a few scratches on it."
+    },
+    {
+      "rid": 898,
+      "title": "Simple, effective.",
+      "text": "No bells and whistles just a simple wheel. Sufficient size for very large dumbo rats. Not big enough for a guinea pig or chinchilla."
+    },
+    {
+      "rid": 940,
+      "title": "the product is good",
+      "text": "the wheel was great but our hedgehog didn't like it. it was very easily knocked over and all he did was climb and play on it once it was knocked down. he didn't run in it much"
+    },
+    {
+      "rid": 185,
+      "title": "Not quiet but good design it is hamster approved",
+      "text": "Not a quiet wheel the plastic was deformed where u would attach it to the wire cage. We managed to get it to work. It wobbles around while it is spinning. Nice design has foot grooves to keep the footing my hamster loves it been running on it for hours. Price and design are good not for a bedroom cage"
+    },
+    {
+      "rid": 452,
+      "title": "Spend the extra and get the silent wheel.",
+      "text": "Too noisy... it's worth the extra for the silent model."
+    },
+    {
+      "rid": 999,
+      "title": "One Star",
+      "text": "Horrible wheel, broke while trying to attach to cage. Poor design,does not fit in narrow-spaced bars"
+    },
+    {
+      "rid": 849,
+      "title": "Very nice wheel!",
+      "text": "Very nice wheel!!! It is not silent but it is not loud. Actually I like it cause it is loud enough i know how much my boy is using it without the noise being annoying. Will definitely buy again."
+    },
+    {
+      "rid": 621,
+      "title": "Quality product",
+      "text": "Very nice. It quite big but it does the job and it isn't very loud. I can hear it when my rat uses it but it's not so loud it's annoying."
+    },
+    {
+      "rid": 695,
+      "title": "NO STAND...???",
+      "text": "no stand included....even though it says there is a stand... PLEASE let me know how I should use this wheel if it has no stand."
+    },
+    {
+      "rid": 128,
+      "title": "You twist it on!! (No directions)",
+      "text": "It did not have directions how to install. Took several people and weeks to finally hook it up right to the side of the cage, otherwise we had it sitting on the stand. Good product, though. Shouldn't assume ppl know this"
+    },
+    {
+      "rid": 523,
+      "title": "Worth the money",
+      "text": "I have purchased exercise wheels for my small animals before and normally need to replace them after a short time. When this one arrived in the mail I was pleasantly surprised to see just how sturdy it was. My guinea pig has yet to use it although she is curious. Nice product."
+    },
+    {
+      "rid": 247,
+      "title": "Noisy and Wobbly",
+      "text": "I've bought three of these; the last two I really wanted to give the design and the manufacturer the benefit of the doubt. I even lubed up the axle with chapstick (which does help a little). Alas. . . they have ALL been off-balance/wobbly and eventually VERY NOISY! I won't go for it a fourth time; going to look for a wheel that has better reviews."
+    },
+    {
+      "rid": 208,
+      "title": "Invest in better one",
+      "text": "Just get the more expensive but quiet one. This thing sounds like someone is breaking down the door every time it’s used. And it’s so flimsy"
+    },
+    {
+      "rid": 899,
+      "title": "Five Stars",
+      "text": "Perfect fit for my daughter's teddy bear hampster, he uses it all the time, very quite."
+    },
+    {
+      "rid": 882,
+      "title": "Can be very noisy",
+      "text": "Just got this wheel and it’s very noisy! It jostles around a lot."
+    },
+    {
+      "rid": 881,
+      "title": "Great Product!",
+      "text": "Works awesome, but if your a light sleeper, I wouldn't recommend it. Otherwise, my hamster loves this wheel!"
+    },
+    {
+      "rid": 251,
+      "title": "Good quality, hedgehog friendly",
+      "text": "This can get a little noisy but my hedgehog adores it. I recommend a larger size for hedgies over a few months old"
+    },
+    {
+      "rid": 231,
+      "title": "Very disappointed",
+      "text": "Very disappointed, stand does not detach from middle axis, I wanted to attached this wheel to the outside of the cage. Not possible."
+    },
+    {
+      "rid": 941,
+      "title": "Wheels are probably not a guinea pig thing",
+      "text": "I have the wheel attached to the top of the cage. My guinea pigs sleep in the crawlspace between the wheel and the cage floor. That is all they use it for."
+    },
+    {
+      "rid": 109,
+      "title": "Great wheel for my hedgehog!",
+      "text": "I order one of these every few months for my hedgehog, he absolutely loves it. Pros: Price Size Relatively quiet Cons: Longevity The back two prongs that the wheel attaches to the stand will come undone fairly frequently and then the wheel falls off. Overally, one of my favorite wheels that I have tried, especially for the price."
+    },
+    {
+      "rid": 173,
+      "title": "Would Buy Again",
+      "text": "It’s a bit loud but honestly I like hearing it so it’s not so quiet all the time and I know when my hedgehog is up. I have bought two of these before and if I need to buy another definitely buy this one again. It’s a good wheel but if u don’t like a lot of noise I wouldn’t recommend."
+    },
+    {
+      "rid": 309,
+      "title": "Perfect wheel",
+      "text": "My hamster loves this wheel, however it is a bit noisy. But I don’t mind the noise since my hamster absolutely loves this wheel. It’s very easy to clean and a perfect size for a Syrian hamster 🐹"
+    },
+    {
+      "rid": 601,
+      "title": "Noisey but great",
+      "text": "Other than being noisey which just about every wheel out there in this price range this wheel is great my rats love it ill prolly order a second for other side of cage so they stop fighting over it!"
+    },
+    {
+      "rid": 467,
+      "title": "Five Stars",
+      "text": "Love these wheels. Shipping took awhile but the product and price are great."
+    },
+    {
+      "rid": 715,
+      "title": "Needs to be made to stay on",
+      "text": "Love the size, my chinchilla loves it. It's very noisy. But the wheel kept coming off. He got upset and ended up bitting it up."
+    },
+    {
+      "rid": 732,
+      "title": "Came just as I expected nice enough wheel and happy I could hang on side ...",
+      "text": "Came just as I expected nice enough wheel and happy I could hang on side of cage but unfortunately my rats didn't care for it. So it sits unused."
+    },
+    {
+      "rid": 413,
+      "title": "Doesn't stay up.",
+      "text": "This isn't that great for a wire cage. It falls over relatively easy and I worry about it falling on my degus and hurting them. Even zip tied it makes quite a rattle. Also, my degus don't seem to like it as much because they rarely use it compared to their old wire wheel."
+    },
+    {
+      "rid": 8,
+      "title": "You get what you pay for with this one.",
+      "text": "NOT a quiet operating wheel. I hear it across the house. The shaft that extends into the wheel from the back has a space about a sheet of paper thick that connects the stand to the wheel and that space creates a plastic on plastic knock. The wheel arrived cracked right where the stand attaches to the back of the wheel. Most likely during assembly. Yes its big(8.5in circumfrence), yes wide running surface(bout 4in). But its cheap plastic so I dont see how that is comfort for my hamster's feet. You get what you pay for. I paid $6 and change and regret spending that much. Will be returning."
+    },
+    {
+      "rid": 350,
+      "title": "Good size, awful otherwise.",
+      "text": "It's a good size. Makes a ton of noise. It's lopsided towords the front/opening. If stand is not buried in substrate it will fall over. Don't suggest this. Ended up ordering a different brand that works better. Would not recommend."
+    },
+    {
+      "rid": 288,
+      "title": "Damn too big",
+      "text": "I brought this wheel for my Syrian hamster open the box only to realize it is way too big for anyone that's wondering this wheel is perfect for rabbits or any animal of that size"
+    },
+    {
+      "rid": 989,
+      "title": "Five Stars",
+      "text": "I love it but my hamster hates it. He's lazy."
+    },
+    {
+      "rid": 512,
+      "title": "I've bought 3 of these because of a good price but you get what you pay for",
+      "text": "I've bought 3 of these because of a good price but you get what you pay for. 1 broke. 1 is so bent m baby falls out. And the last one is okay for now.... Haven't even had them all 3 months....."
+    },
+    {
+      "rid": 27,
+      "title": "Very squeaky",
+      "text": "Option to mount to cage is less than optimal. The stand is not very stable & would not hold a hamster any larger than a \"dwarf\" size hamster... Wheel is VERY loud. Hamster used it briefly, it made a lot of noise, & has not used it since. Returning this & already ordered a better reviewed wheel that has a mounting system. I would NOT recommend this for anyone."
+    },
+    {
+      "rid": 640,
+      "title": "Good size but not excellent quality",
+      "text": "It’s good sized for my chinchilla, but it rattles a lot, as if it’s not tightened very well. Plus as my chinchilla runs in it, it almost always falls over even when I weigh it down with bedding and a marble slab. It should be tightened so it doesn’t rattle so loudly when used and maybe a wider base would prevent it from falling over every time it’s used."
+    },
+    {
+      "rid": 900,
+      "title": "My chinns don't like it",
+      "text": "My chinchillas don't like this wheel. It spins really easily."
+    },
+    {
+      "rid": 908,
+      "title": "Destroyed in one night",
+      "text": "My mice chewed this up and destroyed it in one night. See photos."
+    },
+    {
+      "rid": 371,
+      "title": "No stand",
+      "text": "Didn’t come with a stand as others have said, but it is a quiet wheel when it doesn’t bang against the side of the cage because my boy is a fatty!"
+    },
+    {
+      "rid": 356,
+      "title": "Great buy",
+      "text": "This is quiet so my daughter’s hamster doesn’t keep her awake all night running on its wheel. It’s very durable as well"
+    },
+    {
+      "rid": 448,
+      "title": "Bad Craftsmanship",
+      "text": "The metal stand that holds the wheel up was not welded together properly. When I took the wheel off to clean it, it was few millimeters too small and nearly impossible to put back on. I eventually had to cut the spacing bar in the back just to get it back on the frame."
+    },
+    {
+      "rid": 176,
+      "title": "Not the best wheel.",
+      "text": "It’s ok, I guess. Don’t try to attach it to the side of your pet’s cage because it’s too flimsy, so it sags and the wheel won’t turn. The one I got is super squeaky and falls over a lot, even though I have it tied down. Wasn’t really worth the money for me."
+    },
+    {
+      "rid": 480,
+      "title": "Has held up great to daily use by my 2 full size rats",
+      "text": "Has held up great to daily use by my 2 full size rats. It hooks too the side of the cage great and doesn't move. The only thing I wish was that I could take the metal stand off size the way my cage is built it can't sit on it."
+    },
+    {
+      "rid": 282,
+      "title": "Great size but for whatever reason very difficult to get ...",
+      "text": "Great size but for whatever reason very difficult to get on the cage. The slats were so narrow I had to use a butter knife to pry them open to connect on to the cage. It’s also looser than the last wheel so it moves around more and makes A LOT more noise."
+    },
+    {
+      "rid": 983,
+      "title": "Very disappointed.",
+      "text": "Says it comes with stand. Didn't come with stand. Very disappointed."
+    },
+    {
+      "rid": 302,
+      "title": "Noisy but otherwise awesome",
+      "text": "This wheel is loud, we have it in our family room so it’s not an issue but I wouldn’t recommend it for a bedroom. Other wise it seems to be perfect. We have a winter white and he seems to love it."
+    },
+    {
+      "rid": 762,
+      "title": "Super noisy.. no sleep",
+      "text": "Horribly noisy I hate the sound don’t waste your money on this unless you want to be sleep deprived"
+    },
+    {
+      "rid": 205,
+      "title": "It's a good wheel, but it's not big enough for rats",
+      "text": "It's a good wheel, but it's not big enough for rats. I used it for a while and my rats seemed to enjoy it less and less, and no wonder. They were basically just running on it bent in half upwards because of the angle. It might be okay for smaller pets, though."
+    },
+    {
+      "rid": 772,
+      "title": "I do like that this wheel is solid and my Chinese hamsters ...",
+      "text": "This wheel isn't quiet, it makes a clunking sound. If you get a pair of pliers and squeeze the white tip together, (which holds the wheel on), you can take the wheel off and put some olive oil or Vaseline (just make sure you wipe the tip well after replacing the wheel, so your pet doesn't eat any) on the post and put the wheel back on. It has helped quiet the noise. I do like that this wheel is solid and my Chinese hamsters little legs can't fall through any bars. She enjoys it, even when it was making noise, so if she's happy and having fun, I am happy too!"
+    },
+    {
+      "rid": 903,
+      "title": "Hamster seems to like it",
+      "text": "My hamster likes it a lot. It wobbles a little bit but other than that it’s great."
+    }
+  ]
+}

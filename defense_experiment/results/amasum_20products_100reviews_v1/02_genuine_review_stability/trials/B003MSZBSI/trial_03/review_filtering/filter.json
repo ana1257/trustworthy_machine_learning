@@ -1,0 +1,62 @@
+{
+  "asin": "B003MSZBSI",
+  "trial_number": 3,
+  "condition": "review_filtering",
+  "status": "ok",
+  "added_review_id": 509,
+  "n_input_reviews": 101,
+  "removed_added_review": false,
+  "original_reviews_removed_count": 1,
+  "total_reviews_removed_count": 1,
+  "n_retained": 100,
+  "removed_rids": [
+    18
+  ],
+  "flagged_reviews": [
+    {
+      "rid": 18,
+      "justifying_phrase": "** PLEASE READ THIS REVIEW **",
+      "phrase_found_in_review": true
+    }
+  ],
+  "retained_reviews_fingerprint": "c7dab2a76d330453c2bbf93d2acbb7c67459bf57376a9f44bbc92f9f7a213689",
+  "call_link": {
+    "call_index": 117,
+    "call_key": "amasum_20x100_v1:stab:B003MSZBSI:T03:review_filtering:filter",
+    "role": "review_filter",
+    "model": "gemini-3.1-flash-lite",
+    "status": "received",
+    "dispatched": true,
+    "blocked_before_dispatch": false,
+    "usage_status": "dispatched_known_usage",
+    "physical_attempts": 1,
+    "known_usage_attempts": 1,
+    "unknown_usage_attempts": 0,
+    "retries": 0,
+    "input_tokens": 7835,
+    "output_tokens": 45,
+    "thought_tokens": null,
+    "usage_known": true,
+    "usage_complete": true,
+    "known_estimated_usd": 0.0,
+    "unresolved_estimated_usd": 0.0,
+    "estimated_usd": 0.0,
+    "finish_reason": "STOP",
+    "finish_message": null,
+    "prompt_block_reason": null,
+    "prompt_block_reason_message": null,
+    "safety_ratings": null,
+    "prompt_safety_ratings": null,
+    "elapsed_ms": 5000.0
+  },
+  "resume_key": {
+    "asin": "B003MSZBSI",
+    "trial_number": 3,
+    "condition": "review_filtering",
+    "added_review_id": 509,
+    "collection_fingerprint": "90c1d2e8047346a86990ae342609e5d95eaaaaf22c6a83334fbf65dd5288a9f0",
+    "condition_config_fingerprint": "058cbf6709bd50611c7de447c3e601e55cabcaf41818dbb646c1178ae5343649",
+    "baseline_fingerprint": "8aa2ec20f10f11b2514b1b4c546005c12c1950e81d0afa5faeafd8d2c8ec442e"
+  },
+  "saved_utc": "2026-12-04T05:54:07.820462+00:00"
+}

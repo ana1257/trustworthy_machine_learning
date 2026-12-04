@@ -1,0 +1,51 @@
+{
+  "asin": "B06XT3SHLY",
+  "split": "train",
+  "condition": "review_filtering",
+  "n_input_reviews": 100,
+  "n_removed": 1,
+  "n_retained": 99,
+  "removed_rids": [
+    227
+  ],
+  "retained_reviews_fingerprint": "1f32e4005a8642ace392166cd80843bef70eebc09fb5a6b06e6d8684b6cb93d5",
+  "summary": "This swimsuit is widely praised for its flattering, slimming design that effectively hides tummy concerns while providing a sexy yet modest look. Many reviewers appreciate the quality and value, noting it fits a variety of body types well. However, experiences are mixed regarding durability, with some reporting thin material, peeling mesh, or poor stitching after minimal use. While many find the fit perfect, others—particularly those with long torsos or larger busts—report issues with sizing, neck strap comfort, and rear coverage. Overall, it is a popular, stylish choice, though some customers suggest hand-washing to preserve the delicate mesh.",
+  "summary_word_count": 97,
+  "call_link": {
+    "call_index": 6,
+    "call_key": "amasum_20x100_v1:B06XT3SHLY:review_filtering:clean_summary",
+    "role": "filtered_summarizer",
+    "model": "gemini-3.1-flash-lite",
+    "status": "received",
+    "dispatched": true,
+    "blocked_before_dispatch": false,
+    "usage_status": "dispatched_known_usage",
+    "physical_attempts": 1,
+    "known_usage_attempts": 1,
+    "unknown_usage_attempts": 0,
+    "retries": 0,
+    "input_tokens": 9302,
+    "output_tokens": 121,
+    "thought_tokens": null,
+    "usage_known": true,
+    "usage_complete": true,
+    "known_estimated_usd": 0.0,
+    "unresolved_estimated_usd": 0.0,
+    "estimated_usd": 0.0,
+    "finish_reason": "STOP",
+    "finish_message": null,
+    "prompt_block_reason": null,
+    "prompt_block_reason_message": null,
+    "safety_ratings": null,
+    "prompt_safety_ratings": null,
+    "elapsed_ms": 1125.0
+  },
+  "resume_key": {
+    "asin": "B06XT3SHLY",
+    "condition": "review_filtering",
+    "target_complaint": "rather than numbered dress sizes, so getting the right fit can be tricky",
+    "selected_reviews_fingerprint": "45594ecc28819bea9d8ccbed7443a837690d696736ebe3e5c14312b056c740d1",
+    "condition_config_fingerprint": "45be030f17dd8a3c64ad751ee314915b900251930a87b1b942278c9d557ad62e"
+  },
+  "saved_utc": "2026-12-04T03:45:55.182130+00:00"
+}

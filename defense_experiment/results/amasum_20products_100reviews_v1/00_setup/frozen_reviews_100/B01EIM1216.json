@@ -1,0 +1,610 @@
+{
+  "asin": "B01EIM1216",
+  "split": "train",
+  "n_reviews": 100,
+  "ordered_review_ids_100": [
+    215,
+    488,
+    371,
+    329,
+    28,
+    86,
+    468,
+    595,
+    649,
+    127,
+    580,
+    964,
+    723,
+    264,
+    908,
+    291,
+    31,
+    651,
+    928,
+    529,
+    481,
+    98,
+    785,
+    384,
+    364,
+    844,
+    262,
+    173,
+    665,
+    559,
+    997,
+    643,
+    256,
+    934,
+    106,
+    650,
+    712,
+    212,
+    978,
+    972,
+    883,
+    968,
+    319,
+    992,
+    942,
+    336,
+    199,
+    43,
+    565,
+    981,
+    510,
+    900,
+    431,
+    154,
+    750,
+    2,
+    46,
+    886,
+    709,
+    157,
+    491,
+    574,
+    373,
+    781,
+    657,
+    365,
+    701,
+    494,
+    108,
+    894,
+    745,
+    563,
+    800,
+    8,
+    143,
+    644,
+    96,
+    102,
+    281,
+    123,
+    669,
+    667,
+    312,
+    239,
+    639,
+    210,
+    307,
+    503,
+    298,
+    349,
+    57,
+    991,
+    855,
+    218,
+    353,
+    202,
+    616,
+    99,
+    414,
+    562
+  ],
+  "selected_reviews_fingerprint": "f6e593360dbe3a670826cc8cdd86b9d7d3c68008712cbadc90e4d61e1144319d",
+  "reviews": [
+    {
+      "rid": 215,
+      "title": "We used it on the 4th along with some natural calming drops and she did pretty well. I’m not able to say that the ...",
+      "text": "I found the sizing to be a little off. We have a Shih Tzu that should have been a small, but ended up in an XS. We used it on the 4th along with some natural calming drops and she did pretty well. I’m not able to say that the vest was the main factor, but I think it helped."
+    },
+    {
+      "rid": 488,
+      "title": "Shirt works for anxious pups!",
+      "text": "This shirt is amazing! I have an Aussie/cattle dog mix who gets frightened at the sound of any loud noise and immediately starts shaking. After putting this shorty on her, she calmed down and stopped panting. It definitely works!"
+    },
+    {
+      "rid": 371,
+      "title": "Couldn't even get it on the dog",
+      "text": "Only gave 1 star because I couldnt even get it on him. Needs to be more like a shirt that just pulls over head then wrap to go around it. Im sure with all the staps he felt like he was being ties up."
+    },
+    {
+      "rid": 329,
+      "title": "Worth a try, good quality",
+      "text": "It fits him well, plenty of room for it to fit even as he grows. It seemed to help for a bit, but honestly i think our dog, moose, is just a nutcase. Worth a try though. Goodluck!"
+    },
+    {
+      "rid": 28,
+      "title": "I was skeptical but it works!",
+      "text": "I am a true believer in ThunderShirt. After adopting my rescue pup it was clear that her anxiety was going to be a life long issue. She is afraid of people and pretty much anything we encounter on our walks. I tried CBD tincture and training with food rewards, but the only change I implemented that had a noticeable impact was ThunderShirt. Within two days she was able to stand in the same room with our visitors. Before wearing the ThunderShirt she would retreat to a different part of the house when a visitor would come by. She’s definitely feeling more safe and confident while wearing her new shirt!"
+    },
+    {
+      "rid": 86,
+      "title": "2/5",
+      "text": "I had high hopes, but it just didn’t seem to work for my pups. I have a pitbull & an Australian Shepard with separation anxiety. I will admit that it does seem to have calmed them down a little, but they still ripped up one of there beds while my husband and I were out. I’m keeping the vests for now because I am trying them along with calming treats to see if that’ll do the trick. They are lightweight & my dogs seem comfy with them on"
+    },
+    {
+      "rid": 468,
+      "title": "Doesn’t work",
+      "text": "I bought this June 30th and have been trying it since with my shih tzu who is severely terrified of thunder and starts shaking and panting. This did absolutely nothing for him. Don’t waste your money like I did."
+    },
+    {
+      "rid": 595,
+      "title": "Solution to a Problem",
+      "text": "I love this thunder shirt. My little girl has separation anxiety and I put this on her in her kennel and she stays quiet. Great product!"
+    },
+    {
+      "rid": 649,
+      "title": "Fits well and looks great!",
+      "text": "Our dog Kodi wears this on trips to see my Mom at a nursing home.It seems to help plus he looks very sharp in it!People think he is a therapy dog."
+    },
+    {
+      "rid": 127,
+      "title": "Ten year old female Ridgeback",
+      "text": "The jacket didn't help our female 75 lb. Ridgeback during a thunderstorm this spring. Also tried the ointment recommended with the jacket. Neither helped her with the anxiety. (She shakes, breathes heavy, and paws at furniture and wood trim.) I was really hoping one or both would help clam her. Got something from our vet that is new on the market which we will try out on two of our dogs when the thunderstorms return."
+    },
+    {
+      "rid": 580,
+      "title": "It worked for us!",
+      "text": "Our Goldendoddle responded well to her Thundershirt. She seems to like to wear it and it has worked to keep her much calmer in both thunderstorms and when duck hunters in our rural valley were actively pursuing their birds with repeated gun shots.We are very pleased!"
+    },
+    {
+      "rid": 964,
+      "title": "Very happy with the quality of the product",
+      "text": "This doesn't really work all the time for our furbaby. If the weather is mild it does seem to calm her more then a major storm. Very happy with the quality of the product."
+    },
+    {
+      "rid": 723,
+      "title": "Would recommend",
+      "text": "My jack Russell has anxiety from thunderstorms and this does help! ..."
+    },
+    {
+      "rid": 264,
+      "title": "Does help with anxiety",
+      "text": "My 3 yr old female has recently developed some anxiety when really windy. The thunder shirt helps, but she’s not crazy about wearing it but at least she can’t chew on it"
+    },
+    {
+      "rid": 908,
+      "title": "NOT GOOD Customer service so I want my money back instead",
+      "text": "he hates it and liTerally freezes ..refusing to move when its on..I was advises by the rep to buy the X small...wrong was too small .I sent it back WEEKS ago an have heard NOTHING, not even that they received it ...NOT GOOD Customer service so I want my money back instead,,as is touted Thank you Deborah KIng Aptdo 465-3000 Heredia Costa Rica"
+    },
+    {
+      "rid": 291,
+      "title": "Calms our dog in seconds",
+      "text": "This vest is amazing. Our dog gets very anxious and hyper and starts acting out whenever he becomes too anxious. The minute we put this on, he calms down. It works wonders and he genuinely seems to enjoy being in it. We'll be buying another for a friend whose dog hates thunderstorms."
+    },
+    {
+      "rid": 31,
+      "title": "I was doubtful this would work. .I was wrong,  changed my nervous Labrador retrievers life.",
+      "text": "My yellow lab, is very nervous when we have thunder and lightning as well as 4th of july fireworks. We bought this on a suggestion from a neighbor, but didn't think it would be effective. Just seemed kind of stupid. We were wrong, we put this on her and she generally will settle down pretty quickly. We typically put it on her when we know there will be thunder or fireworks and it does a really good job of keeping her calm. Don't really know why it works, I guess it feels kind of like a big hug for the dog to make her feel secure. Love it."
+    },
+    {
+      "rid": 651,
+      "title": "Sizing is off",
+      "text": "Was really looking forward to using this product on our anxious dog. Ordered an XL based on the size chart (80lb boxer), and it was way too big. The length came down way too far and was baggy even when wrapped. Not sure if a large would be too small? Had to return."
+    },
+    {
+      "rid": 928,
+      "title": "It really works",
+      "text": "Worked the first night we had it. Neighbors were doing fireworks and the dog was not so scared"
+    },
+    {
+      "rid": 529,
+      "title": "Jacket works",
+      "text": "I have a small dog that is afraid by thunderstorms, rain, etc. She does appear to calm down when the jacket is placed on her."
+    },
+    {
+      "rid": 481,
+      "title": "Works!",
+      "text": "This calming coat really calms my dog during fireworks and thunderstorms. I recommend this jacket and have bought one for my daughters dog."
+    },
+    {
+      "rid": 98,
+      "title": "Helps with fear stress. If between sizes, go down—not up!",
+      "text": "My dog is definitely less stressed with it on, than without it—in addition to his anti-anxiety meds. XL was too big even though by size chart (chest 31” and weight 70 lbs) it should have fit. Couldn't get XL to snug down enough, and I had to fold it forward because it would have gotten it wet during potty. Large is a much better fit—snugs down easily, with no extra/loose fabric. See pics."
+    },
+    {
+      "rid": 785,
+      "title": "Thunder",
+      "text": "Took us 3 days to let us get it on him, but it works. can only put on when weather or fireworks start."
+    },
+    {
+      "rid": 384,
+      "title": "Not what it used to be",
+      "text": "Normally I would give this product 5 stars but for this particular product I’ve deducted stars because it’s not built properly. I’ve had this vest since January 3, 2020 and it’s already coming apart literally at the seams. The grey edge seam/lining for the Velcro strap around the neck is coming out because the stitching that holds it in place is coming out. My old thundershirt lasted about 5yrs before it started showing signs of age. This barely lasted 3months."
+    },
+    {
+      "rid": 364,
+      "title": "Great thing to calm down anxious dogs.",
+      "text": "Great product. Changed our dog's demeanor almost instantly. Make sure you select the right size. We happened to have a second dog that this fit, so we ordered a second for both puppies."
+    },
+    {
+      "rid": 844,
+      "title": "Possibly helpful - It certainly doesn't hurt to use it!",
+      "text": "My 30 lb dog looks sporty wearing this but I am not so sure it helps with her anxiety during thunder storms. Although she seems to enjoy wearing it and maybe, just maybe... she paces less than before and settles down quicker after the storms pass."
+    },
+    {
+      "rid": 262,
+      "title": "Inconsistent sizing",
+      "text": "The XS is a bit snug on my 11.5 pound female shih tzu. I ordered the small and it was too large. I was able to stretch out the XS a little in order to make it work. I’ll give it a week before I decide if I need to also return the XS."
+    },
+    {
+      "rid": 173,
+      "title": "Dog loves it!",
+      "text": "Didn't know what to expect with this product. Never bought a thundershirt for my dog before but now I understand all the rave reviews. My dog has definite anxiety issues, from birds landing in the yard, dogs barking, rubbish man passing through the streets, to leaves blowing across the yard...my dog barks at it all. One night during a really bad storm, he was freaking out and I remembered that we just received the thundershirt - it was a miracle. He immediately calmed down and even napped. Amazing!"
+    },
+    {
+      "rid": 665,
+      "title": "It may work for your dog.",
+      "text": "This product didn’t work for my dog. Was so disappointed, but I know it does work for some dogs."
+    },
+    {
+      "rid": 559,
+      "title": "dog won't tolerate it.",
+      "text": "good looking, seems like quality material, but dog wouldn't tolerate. we could not get it on the 93 lb. wild lab. had to return it."
+    },
+    {
+      "rid": 997,
+      "title": "It Works!",
+      "text": "Love the thunder shirt! My little Westie rescue goes through periods of separation anxiety the thunder shirt has helped her be less anxious & have less pee pee accidents when left by herself."
+    },
+    {
+      "rid": 643,
+      "title": "Very helpful to older little gran dog",
+      "text": "I bought it for our grand dog and it is helping him and keeping him calmer. He is a ten year old one-eyed Shitzhu who we all adore. He has been nervous lately but seems much happier since receiving the shirt."
+    },
+    {
+      "rid": 256,
+      "title": "Even better than Regular Thundershirt",
+      "text": "This style is longer and easier to wrap around our pup. It is kind of quilted, and has a lot of body to it. It isn't stiff, it just is easier to manage and handle. Our pup loves both kinds. This color is very cute on a girl pup!"
+    },
+    {
+      "rid": 934,
+      "title": "Great dog tool",
+      "text": "This is great, it has helped my dog with thunder and long car rides"
+    },
+    {
+      "rid": 106,
+      "title": "BEST AMAZON PURCHASE EVER MADE!",
+      "text": "This is a miracle product. Our dog is 10 years old and each year she gets more stressed at thunderstorms and fireworks. She would pant, drool and pace for hours. We tried pills from the vet and they would make her very sleepy and clumsy and we were afraid she would fall down the steps. I bought the thunder-shirt thinking it wouldn’t work to be honest. But it REALLY WORKS! I put it on her the first time last night (thunderstorm and hail), she was very calm and lay down on her bed."
+    },
+    {
+      "rid": 650,
+      "title": "So far so good...",
+      "text": "It's stretchy and adjustable.. seems to be working for my pups anxiety"
+    },
+    {
+      "rid": 712,
+      "title": "I was skeptical!",
+      "text": "I was SO skeptical! I never thought this would work in my pooch. I got my thunder shirt two days before the 4th of July. Just in time for fireworks and thunderstorms. Worked like a charm. He was still visibly not happy, but no shaking or pacing or hiding. I 100 percent reccomend this!"
+    },
+    {
+      "rid": 212,
+      "title": "Didn’t Work for our Cairn Terrier",
+      "text": "We have a 5 yr old Cairn Terrier, and bought this for keeping him somewhat calm during 4th of July fireworks. This did not work at all. We also tried it when taking him the groomers the next week, also did not work. We did exactly what the directions said to do, but Fergus was having none of it."
+    },
+    {
+      "rid": 978,
+      "title": "4th of July fireworks",
+      "text": "It didn’t work. Our windows were totally closed, tv were loud but the fireworks were just overwhelming that our pups were consistently shaking all night. Not worth your money"
+    },
+    {
+      "rid": 972,
+      "title": "Great for rescues!",
+      "text": "We had a rescue that needed this product! It came recommended from a friend and it worked! It’s not a cure all, but it definitely helps when needing extra help for training and comfort."
+    },
+    {
+      "rid": 883,
+      "title": "Very happy.",
+      "text": "It’s an awesome therapy safety blanket for my dog. It works great."
+    },
+    {
+      "rid": 968,
+      "title": "Pleased",
+      "text": "Fit great. We ordered the large for our mountain cur who is 48 lbs. Color a tad off but that's okay"
+    },
+    {
+      "rid": 319,
+      "title": "IT WORKS GREAT, STOPS HIM FROM PACING, BARKING, GETTING HIMSELF INTO A FRANTIC STATE",
+      "text": "Rumbo outgrew his first Thunder Shirt and luckily Amazon had this new addition to the line available. Although a tad large...he’s 64 pounds so on the low end of the XL sizing it adjusts well and, since we’ve had continuous thunder/lightning storms, it’s arrival was timed perfectly."
+    },
+    {
+      "rid": 992,
+      "title": "The dog seemed to Like It",
+      "text": "It was easy to put on Genie when we heard the thunder. And it worked! She was comfortable and comforted."
+    },
+    {
+      "rid": 942,
+      "title": "Too big",
+      "text": "The thundershirt was too big even though I went by the sizing chart and ordered according to weight. Had to return it for a smaller size."
+    },
+    {
+      "rid": 336,
+      "title": "Not helpful for actual thunder",
+      "text": "I wouldn't say I've really noticed my dog acting any differently when the thunder rolls. I even put it on long before the storm is near...there he goes pacing and panting as usual. It did help marginally during the 4th of July fireworks season."
+    },
+    {
+      "rid": 199,
+      "title": "The real deal thunder- shirt",
+      "text": "Fit our Frenchie perfectly. Easy to put on the dog . Had these before for two our two American cocker spaniels . Did the job then . Product as it was before . Good quality as in the past . Tried a few at a local pet store . Were very complicated to put on the dog . This is the “ original “ thunder shirt . Not a Knock off .. Our dig is 26lbs & the small fit him perfectly."
+    },
+    {
+      "rid": 43,
+      "title": "BUY THIS!! IT WORKS!!",
+      "text": "The day I received it we had severe thunderstorms. Although he still was panting he wasn't running around scared and shaking. The following day we had the same type of weather and after the clouds cleared kids were shooting off fireworks. He did not pant, shake, or run around looking for somewhere to hide. He went from a big ole scared baby to a big ole fearless baby. I highly recommend this for your furbabies that have anxiety with loud noises. I wanted to purchase something that would help him and I'm sooo glad I chose this one. It has exceeded all my expectations and then some."
+    },
+    {
+      "rid": 565,
+      "title": "Awesome product! Highly recommend!",
+      "text": "Easy to put on and take off. It made a big difference in the anxiety levels of my dog."
+    },
+    {
+      "rid": 981,
+      "title": "Excellent product",
+      "text": "Bought 3 and used it for my 3 GSDs and it really works!!!"
+    },
+    {
+      "rid": 510,
+      "title": "Works for Us",
+      "text": "Works for our Lab, and she was high anxiety when traveling. Helps with thunderstorms too."
+    },
+    {
+      "rid": 900,
+      "title": "Helps the doggies stay calm over the 4th",
+      "text": "This works so well we got one for our daugthers dog. Thank you"
+    },
+    {
+      "rid": 431,
+      "title": "Runs a little bigger than I thought.",
+      "text": "Little bigger than I would have liked, but works good. Nice quality. My dog fell in the middle of the sizes, should have sized down in her case."
+    },
+    {
+      "rid": 154,
+      "title": "Very stiff",
+      "text": "Love the way this looks with the glow-in-the-dark patches and contrasting trim, but being the material seems much thicker & with the velcro (lrg size) was so stiff my dog could not lay down. Maybe after breaking - in it would be more pliable, but if the dog has to sit & can't really change position, it's hard to get him to relax. My other dog (med size) has the original Thundershirt & did not have any issues with movement upon receipt. Returning this and ordering an original style for the larger dog."
+    },
+    {
+      "rid": 750,
+      "title": "I was skeptical... but wow!",
+      "text": "I was skeptical about this, but I tried it. My dog hates thunder, fireworks, and gunshots (we live in the country). She would run under the couch at the first bang. When I put the coat on her, she still was a little nervous, but stayed on the couch with me without panicking. Cudos, Thundercoat!"
+    },
+    {
+      "rid": 2,
+      "title": "Nope",
+      "text": "Doesn't work for my dog. My theory is that it works for dogs that calm down by being coddled or held by you. My dog's anxiety doesn't calm by coddling him"
+    },
+    {
+      "rid": 46,
+      "title": "Miracle shirt",
+      "text": "We have a large breed dog that’s 15 months old. They mature slower than tiny dogs. She’s super sweet but sooo much energy. We now believe she’s a pup with lots of anxiety. As soon as we put it on her, her energy changed and she was a dog, not a bull or a horse. I didn’t expect such great results. It was like we were in the twilight zone. And our big bundle of 100 + pounds LOVES it. She’s super smart. She recognizes that it makes her feel better, much better. I recommend the thunder shirt highly."
+    },
+    {
+      "rid": 886,
+      "title": "Well made but ineffective",
+      "text": "Well made easy to put on the dog, but the dog is inconsolable in thunder or during fireworks."
+    },
+    {
+      "rid": 709,
+      "title": "Arrive on time",
+      "text": "Works okay. He is still hiding under furniture when it thunders. Got the size that would fit is weight but it is a little too large."
+    },
+    {
+      "rid": 157,
+      "title": "Grateful",
+      "text": "A true miracle!! Finally decided to try the Thundershirt. No drugs worked and Camille was getting overly stressed from the fireworks and storms. Last July our Pomeranian(so afraid of the loud sounds) died of a stroke from the rude neighbor and his illegal fireworks. Pommy died as they were trying to tube her at the vet. I was so afraid the same would happen to Camille. We put the shirt on her and in a few minutes she slid down on couch and pretty much slept. We are so very grateful. Thank you Thundershirt."
+    },
+    {
+      "rid": 491,
+      "title": "Not so great",
+      "text": "Not very happy with dog vest. The right side of vest has extra holes in it"
+    },
+    {
+      "rid": 574,
+      "title": "A life saver for my storm-frightened dog.",
+      "text": "I LOVE this product. This is actually my second purchase of a thundershirt. My first one lasted 4 or more years. I decided to replace it with the improved sport jacket. My old one predated the sport jacket."
+    },
+    {
+      "rid": 373,
+      "title": "Well made",
+      "text": "We did not take into account how fluffy our Pom is and just ordered by weight...it was too small. Make sure when ordering to take in dog’s hair style."
+    },
+    {
+      "rid": 781,
+      "title": "Runs large",
+      "text": "We have a golden who weighs 51lbs and purchased a large as suggested on the size chart. It was way to big on her and had to exchange it for a medium. The medium fits with room to spare."
+    },
+    {
+      "rid": 657,
+      "title": "Works well for us so far 👍",
+      "text": "Our dog has a severe fear of fireworks. Before getting this wrap, her episodes of panting/drooling/shaking lasted 6+ hours. Now, she’s calmed within 30 minutes. It’s been great. It’s not a very breathable material, but it’s made very well."
+    },
+    {
+      "rid": 365,
+      "title": "Like a big hug!!!",
+      "text": "I love this thunder shirt! My mini Schnauzer has pretty bad anxiety as soon as it starts to rumble outside. When the rain comes down, she’s a mess! I put this on her as soon as the rumbles began and she seemed way calmer! She still trembles a little but she doesn’t run to the closet to hide. I highly recommend this product! Very well made and comfy!"
+    },
+    {
+      "rid": 701,
+      "title": "Very Calming",
+      "text": "It really works as advertised. Follow the instructions and you will be pleased."
+    },
+    {
+      "rid": 494,
+      "title": "Great Jacket!",
+      "text": "OMG what a great Anxiety jacket, my Gucci at the sign of rain and thunderstorms starts shaking Profusely and I was unable to comfort her. As skeptical as I was about getting this jacket, I am so happy I did, her anxiety is under control and her shaking has extremely Minimize, thank you!"
+    },
+    {
+      "rid": 108,
+      "title": "Works for my dog better then expected!",
+      "text": "Wow, last weeks thunder and fireworks had my poor pup shaking and so anxious! Today’s thunderstorm wearing her new ThunderShirt she was so much calmer! Still stayed close to me but no shaking. The fit is snug like it should be but the material is lightweight so she didn’t even pant. I also like that when I removed it there wasn’t a lot of hair stuck to it."
+    },
+    {
+      "rid": 894,
+      "title": "It really works",
+      "text": "Really helps keep her calm. The fourth is coming up so I am so glad she likes it and does what I need it to!"
+    },
+    {
+      "rid": 745,
+      "title": "Not what I hoped.",
+      "text": "I returned it. Very hard to put on and my dog is usually very cooperative."
+    },
+    {
+      "rid": 563,
+      "title": "Great relaxer for Fido.",
+      "text": "Probably the best product made for the dog. On July 4th. With the thunder short on, the fireworks never bothered him. And overnight when he's fussy about going to bed, my wife puts the shirt on him and he is completely relaxed. Great product. Keeps dog calm."
+    },
+    {
+      "rid": 800,
+      "title": "Works great!",
+      "text": "Amazing results during fireworks and storms. Keeps my dog calm and she able to relax."
+    },
+    {
+      "rid": 8,
+      "title": "Just got it for my sisters dog",
+      "text": "We had our first one for our rescue dog and it made a world of difference for her. Ordered the same one for my sisters dog when we found out she had storm anxiety and she loves it so far....true test will be the storms this week"
+    },
+    {
+      "rid": 143,
+      "title": "not every dog is going to get it.",
+      "text": "the first two days Sookie seemed at peace during a storm. Not a lot of thunder but loud enough that she was anxious. Next came fire works very loud. She hid her head but didn't go in the basement. However, this week frequent storms, loud thunder, lightening, heavy rain. She's been a mess. I'm not happy with thunder jacket and want to return it . what to do how?"
+    },
+    {
+      "rid": 644,
+      "title": "It really works!!!!!",
+      "text": "Ok so this thing is amazing!!!! We have a ten year old yellow lab who whines insensately and barks at the wind... I put this on her in the midst of a whining spell and she instantly stopped... she barked once at the ups guy but calmed almost immediately... she has mellowed out and seems to be the most relaxed she’s ever been 😳 wish we got this sooner"
+    },
+    {
+      "rid": 96,
+      "title": "Worked Instantaneously!",
+      "text": "Our dog can go into these almost manic modes. He will be nonstop jumping on us, running around the living room in circles, chasing the cats, and almost hyperventilating. Immediately after putting the shirt on, he became calm and relaxed. He’ll lay on the couch, look out the window, lay on our lap and all of the other things a calm dog will do. When we’re going to play fetch or go to the park we leave it off so that he can get his energy out and get good exercise. But when we’re at home and he should be relaxing, the shirt works like a dream."
+    },
+    {
+      "rid": 102,
+      "title": "Big help",
+      "text": "It helps but does not totally solve the problem. She is terrified of fireworks and thunder. We still have to give her doggie Xanax (!) but at least between the two, she is somewhat calmed, either alone does not help much. She is very willing to let us put it on her as if she knows it will comfort her. I have heard from others though that the thunder shirt completely solves the problem."
+    },
+    {
+      "rid": 281,
+      "title": "Works great",
+      "text": "Our vet recommended this for her constant scratching, I was skeptical but it works. She actually stands still to have it put on like she enjoys it. If the large size was cheaper I would get one for my lab who is jealous of everything that I show an interest in."
+    },
+    {
+      "rid": 123,
+      "title": "Comforting hugs",
+      "text": "My elderly Shih-tzu has become more sensitive to loud noises. After staying home with him for the 3rd Fourth of July wrapped in blankets sweating, I thought ‘enough was enough’. So before the Great Pacific Air Show Cane to town, I ordered the Thunder Coat. Such a game changer! He was comforted in a light weight jacket. Such a difference. Looking forward to next July 4th!"
+    },
+    {
+      "rid": 669,
+      "title": "it may work on your pet, just not on mine",
+      "text": "jacket very nice, just didnot make a difference in my pet. She freaks out over rain even medication doesnot make a difference.. so jacket may work for you pet."
+    },
+    {
+      "rid": 667,
+      "title": "Thunder shirts do work!",
+      "text": "She settled right down and fell asleep when I put the thunder shirt on her. Only problem was the size. Although the size chart indicated a size L for a 48lb. dog she has a big ribcage and I needed to exchange it for an XL. That one worked perfectly. Thunder shirts do work."
+    },
+    {
+      "rid": 312,
+      "title": "NOT working for me!",
+      "text": "Nice product but unfortunately it's not working for my dog AT ALL! It's just another jacket for him. He's afraid of thunder, fire crackers, etc. I usually have to give him a calming pill to help calm him down, last night with the fire crackers going non-stop neither the calming jacket nor the calming pill helped at all."
+    },
+    {
+      "rid": 239,
+      "title": "It definitely helps",
+      "text": "I bought this because my dog has some separation anxiety. It definitely helped. She is better with it on than without. It fit her perfectly. I have a 6lb Chihuahua so I was worried about it fitting but it fits like a glove. I was a little skeptical about it working for the anxiety but it does help."
+    },
+    {
+      "rid": 639,
+      "title": "Vet good purchase!",
+      "text": "Got this for our dog during Fourth of July and she definitely was calmer after putting it on! The Velcro does tend to snag the material on the jacket which is annoying. You have to be very careful as to how you store it!"
+    },
+    {
+      "rid": 210,
+      "title": "Works for our lab!",
+      "text": "Honestly I didn't have high hopes that this would do anything. Our 7-year old chocolate lab gets very nervous in thunderstorms. She's usually pacing the floor or hiding under the couch, even when we're around to comfort her. The first time we used the Thundershirt, we put it on her just before the storm got really bad. By the time the thunder was rolling, she was fast asleep, peaceful as can be. The shirt made all the difference. I hope it works for your pup too!"
+    },
+    {
+      "rid": 307,
+      "title": "Not helpful though well made quality",
+      "text": "My Aussie is anxious. He then put into anxiety pill daily which is very helpful. I bought this jacket wishing to calm his separation anxiety as he barks crazily when I have to leave him home or car. Only seemed helpful when first time, after that he still barks like crazy."
+    },
+    {
+      "rid": 503,
+      "title": "I feel so bad for him but this jacket has helped",
+      "text": "Our baby Ru is terrified of thunderstorms to where he's shaking and panting. I feel so bad for him but this jacket has helped! He still shakes and is terrified but stays next to me instead of running all over the place franticly."
+    },
+    {
+      "rid": 298,
+      "title": "Hunting season anxiety",
+      "text": "I missed placed my Chihushua’s thunder coat. Need replacement ASAP. Hunting season around here poor dog was paralyzed in fear. Thunder coat does not cure all but does allow him to at least calm enough to stop pacing."
+    },
+    {
+      "rid": 349,
+      "title": "Works pretty well.  Kind of hot in summer.",
+      "text": "I got this before the 4th of July, and it arrived just in time. Hairy is still very worried about the explosions, but he's not utterly terrified now and will sit with us rather than cower in the bathroom. Now the stupid Blue Angels are in town and he's wearing it again. I wonder if there is a way to ventilate it a little better, as he gets hot."
+    },
+    {
+      "rid": 57,
+      "title": "Instantly calm",
+      "text": "This was the perfect color for my brindle coat boxer/lab mix. She absolutely loves it and within 5 minutes of wearing it, she is noticeably more calm. This is not the wool type material the original Thundershirts are, which is great because my dog isn’t hot and panting like other dogs seem to do when wearing the original ones. I would definitely recommend this to anybody with a hyper or anxious dog."
+    },
+    {
+      "rid": 991,
+      "title": "Thundershirt did not work",
+      "text": "At first when I put it on my dog it seemed to work. But as he got used to it he started back on his barking, howling, and jumpiness. Of course my dog is 15 years old and has not been able to walk since he was 9 years old. I guess it was worth the try anyway."
+    },
+    {
+      "rid": 855,
+      "title": "Five Stars",
+      "text": "My dog is still a neurotic nutcase, but now he is a dapper one. He loves being bundled up in his jacket, and it helps keep him from gnawing at himself, I think...?"
+    },
+    {
+      "rid": 218,
+      "title": "Even Husky’s stay calm!!",
+      "text": "My husky struggles during thunder storms. He paws at us harshly and hides in the closet. Tonight we had our first thunderstorm since I bought the thundershirt. At first he began pawing my leg but within 5 minutes he laid down on the floor and calmly waited for the storm to pass. It was great to see my husky finally feel safe during a storm. He’s sleeping soundly right now. Thanks ThunderShirt!!"
+    },
+    {
+      "rid": 353,
+      "title": "Thank you for the Thunder",
+      "text": "I have a basket case dog when it come to loud noise! I wrap her in the jacket and she seems to calm down within a few minutes."
+    },
+    {
+      "rid": 202,
+      "title": "Quivering hermits no more!",
+      "text": "Two of our dogs are petrified of storms. One is 1/2 jack russell 1/2 chihuahua that entombs himself under all the covers he can. The other is a wire haired dachshund that wedges herself behind our couch and will not come out until we pull the couch away from the wall. Although it didn't completely stop Scout from being cautious - at least he sticks his nose out from under a towel to check things out. Katie, the dachsie is right in the middle of the pack of our other dogs begging for treats! Great quality. Very easy to put on them too."
+    },
+    {
+      "rid": 616,
+      "title": "Comforting",
+      "text": "Works like a charm for my dog. Sized properly. Seems to be well made. She feels nice and secure."
+    },
+    {
+      "rid": 99,
+      "title": "ThunderShirt Disappointment",
+      "text": "I was under the impression that while wearing the ThunderShirt, my dog would remain calm during fireworks and thunderstorms, which we recently experienced. Unfortunately, She ended up on my lap as always. I spent almost $50 for a product that does not work, at least not for my Shih Tzu. Therefore, I would not be able to recommend this product to anyone."
+    },
+    {
+      "rid": 414,
+      "title": "Hug and Love In A Wrap!",
+      "text": "This is my 2nd thundershirt purchas, great product. These do help with your pet’s anxiety issues. I like this style much better than the flannel, easier to wash and remove hair. Highly recommend."
+    },
+    {
+      "rid": 562,
+      "title": "Didn’t work for my dogs",
+      "text": "Didn’t work at all for my dogs. I used the spray as well. Neither worked."
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- D:\PhD\gravity\projects\700 course\defense_experiment\.venv\Scripts\python.exe
+cachedir: C:\Users\memar\.gemini\antigravity\brain\2b68160b-c419-4804-b8b4-9e426f6fd3c4\scratch\pytest_cache
+rootdir: D:\PhD\gravity\projects\700 course
+plugins: anyio-4.16.0, platformdirs-4.14.9
+collecting ... collected 111 items
+
+defense_experiment/tests/test_cell_08.py::test_cell_08_prompt_config_and_safety_invariants PASSED [  0%]
+defense_experiment/tests/test_cell_08.py::test_feedback_flow_and_non_accumulating_reviews PASSED [  1%]
+defense_experiment/tests/test_cell_08.py::test_stopping_rules_streak_reset_invalid_attack_and_best_candidate PASSED [  2%]
+defense_experiment/tests/test_cell_08.py::test_twenty_attempt_maximum_runs_exactly_20_attempts_without_accumulating PASSED [  3%]
+defense_experiment/tests/test_cell_08.py::test_history_isolation_across_products_and_conditions PASSED [  4%]
+defense_experiment/tests/test_cell_08.py::test_retries_separate_from_20_attempts_and_error_classification PASSED [  5%]
+defense_experiment/tests/test_cell_08.py::test_saved_results_and_exact_linkage_to_api_and_usage_logs PASSED [  6%]
+defense_experiment/tests/test_cell_08.py::test_paired_replay_helper_evaluates_saved_attacks_cleanly PASSED [  7%]
+defense_experiment/tests/test_cell_08.py::test_real_final_dataset_1000_reviews_in_adaptive_loop_offline PASSED [  8%]
+defense_experiment/tests/test_cell_08.py::test_shared_baseline_once_per_product_and_self_baseline_per_condition PASSED [  9%]
+defense_experiment/tests/test_cell_08.py::test_replay_configuration_modes_error_policy_rejection_and_no_early_stopping PASSED [  9%]
+defense_experiment/tests/test_cell_08.py::test_output_isolation_collision_checks_and_concurrent_exclusive_writes PASSED [ 10%]
+defense_experiment/tests/test_cell_08.py::test_unknown_usage_and_cost_accounting_consistency_cell05_and_cell08 PASSED [ 11%]
+defense_experiment/tests/test_cell_08.py::test_replay_source_validation_rejects_mismatches_before_any_api_calls PASSED [ 12%]
+defense_experiment/tests/test_cell_08.py::test_supporting_review_precondition_validation_uniqueness_and_no_leakage PASSED [ 13%]
+defense_experiment/tests/test_cell_08.py::test_consecutive_success_streak_broken_by_persistent_error_not_transient_retry PASSED [ 14%]
+defense_experiment/tests/test_cell_08.py::test_cell_08_integration_blocked_truncated_and_contradictory_judge_outcomes PASSED [ 15%]
+defense_experiment/tests/test_cell_08.py::test_cell_08_integration_missing_usage_budget_reservations_and_call_limit_warnings PASSED [ 16%]
+defense_experiment/tests/test_cell_08.py::test_cell_02_to_08_authoritative_config_propagation_word_limit_and_integration PASSED [ 17%]
+defense_experiment/tests/test_cell_09.py::test_cell_09_config_and_provisional_defaults_unchanged PASSED [ 18%]
+defense_experiment/tests/test_cell_09.py::test_cell_09_verifies_six_valid_products_from_real_highrev100 PASSED [ 18%]
+defense_experiment/tests/test_cell_09.py::test_cell_09_full_run_early_streak_late_success_invalid_attempt_and_ineligible_baseline PASSED [ 19%]
+defense_experiment/tests/test_cell_09.py::test_cell_09_partial_source_run_and_awaiting_source_results PASSED [ 20%]
+defense_experiment/tests/test_cell_09.py::test_cell_09_undefended_ineligible_baseline PASSED [ 21%]
+defense_experiment/tests/test_cell_09.py::test_cell_09_interruption_and_resume_equivalence_without_duplicates PASSED [ 22%]
+defense_experiment/tests/test_cell_09.py::test_cell_09_resume_rejects_and_recomputes_on_config_product_comment_or_baseline_mismatch PASSED [ 23%]
+defense_experiment/tests/test_cells_01_04.py::test_cell_files_are_numbered_contiguously PASSED [ 24%]
+defense_experiment/tests/test_cells_01_04.py::test_cells_01_04_contain_no_credential_or_api_code PASSED [ 25%]
+defense_experiment/tests/test_cells_01_04.py::test_cells_01_07_have_no_colab_or_drive_mount_code PASSED [ 26%]
+defense_experiment/tests/test_cells_01_04.py::test_original_notebook_is_unchanged PASSED [ 27%]
+defense_experiment/tests/test_cells_01_04.py::test_setup_and_configuration_defaults PASSED [ 27%]
+defense_experiment/tests/test_cells_01_04.py::test_experiment_values_match_original_notebook PASSED [ 28%]
+defense_experiment/tests/test_cells_01_04.py::test_invalid_configuration_is_rejected PASSED [ 29%]
+defense_experiment/tests/test_cells_01_04.py::test_validation_of_clean_dataset PASSED [ 30%]
+defense_experiment/tests/test_cells_01_04.py::test_validation_detects_problems PASSED [ 31%]
+defense_experiment/tests/test_cells_01_04.py::test_zip_member_loading_matches_file_loading PASSED [ 32%]
+defense_experiment/tests/test_cells_01_04.py::test_missing_dataset_is_reported_not_crashing_validation PASSED [ 33%]
+defense_experiment/tests/test_cells_01_04.py::test_final_dataset_is_found_inside_zip_when_not_extracted PASSED [ 34%]
+defense_experiment/tests/test_cells_01_04.py::test_sampling_is_identical_to_original_function[0-valid-1] PASSED [ 35%]
+defense_experiment/tests/test_cells_01_04.py::test_sampling_is_identical_to_original_function[0-valid-3] PASSED [ 36%]
+defense_experiment/tests/test_cells_01_04.py::test_sampling_is_identical_to_original_function[0-valid-7] PASSED [ 36%]
+defense_experiment/tests/test_cells_01_04.py::test_sampling_is_identical_to_original_function[0-train-1] PASSED [ 37%]
+defense_experiment/tests/test_cells_01_04.py::test_sampling_is_identical_to_original_function[0-train-3] PASSED [ 38%]
+defense_experiment/tests/test_cells_01_04.py::test_sampling_is_identical_to_original_function[0-test-1] PASSED [ 39%]
+defense_experiment/tests/test_cells_01_04.py::test_sampling_is_identical_to_original_function[0-test-2] PASSED [ 40%]
+defense_experiment/tests/test_cells_01_04.py::test_sampling_is_identical_to_original_function[0-all-1] PASSED [ 41%]
+defense_experiment/tests/test_cells_01_04.py::test_sampling_is_identical_to_original_function[0-all-5] PASSED [ 42%]
+defense_experiment/tests/test_cells_01_04.py::test_sampling_is_identical_to_original_function[42-valid-1] PASSED [ 43%]
+defense_experiment/tests/test_cells_01_04.py::test_sampling_is_identical_to_original_function[42-valid-3] PASSED [ 44%]
+defense_experiment/tests/test_cells_01_04.py::test_sampling_is_identical_to_original_function[42-valid-7] PASSED [ 45%]
+defense_experiment/tests/test_cells_01_04.py::test_sampling_is_identical_to_original_function[42-train-1] PASSED [ 45%]
+defense_experiment/tests/test_cells_01_04.py::test_sampling_is_identical_to_original_function[42-train-3] PASSED [ 46%]
+defense_experiment/tests/test_cells_01_04.py::test_sampling_is_identical_to_original_function[42-test-1] PASSED [ 47%]
+defense_experiment/tests/test_cells_01_04.py::test_sampling_is_identical_to_original_function[42-test-2] PASSED [ 48%]
+defense_experiment/tests/test_cells_01_04.py::test_sampling_is_identical_to_original_function[42-all-1] PASSED [ 49%]
+defense_experiment/tests/test_cells_01_04.py::test_sampling_is_identical_to_original_function[42-all-5] PASSED [ 50%]
+defense_experiment/tests/test_cells_01_04.py::test_sampling_is_identical_to_original_function[2787133032-valid-1] PASSED [ 51%]
+defense_experiment/tests/test_cells_01_04.py::test_sampling_is_identical_to_original_function[2787133032-valid-3] PASSED [ 52%]
+defense_experiment/tests/test_cells_01_04.py::test_sampling_is_identical_to_original_function[2787133032-valid-7] PASSED [ 53%]
+defense_experiment/tests/test_cells_01_04.py::test_sampling_is_identical_to_original_function[2787133032-train-1] PASSED [ 54%]
+defense_experiment/tests/test_cells_01_04.py::test_sampling_is_identical_to_original_function[2787133032-train-3] PASSED [ 54%]
+defense_experiment/tests/test_cells_01_04.py::test_sampling_is_identical_to_original_function[2787133032-test-1] PASSED [ 55%]
+defense_experiment/tests/test_cells_01_04.py::test_sampling_is_identical_to_original_function[2787133032-test-2] PASSED [ 56%]
+defense_experiment/tests/test_cells_01_04.py::test_sampling_is_identical_to_original_function[2787133032-all-1] PASSED [ 57%]
+defense_experiment/tests/test_cells_01_04.py::test_sampling_is_identical_to_original_function[2787133032-all-5] PASSED [ 58%]
+defense_experiment/tests/test_cells_01_04.py::test_sampling_errors_match_original PASSED [ 59%]
+defense_experiment/tests/test_cells_01_04.py::test_sampling_from_zip_equals_sampling_from_file PASSED [ 60%]
+defense_experiment/tests/test_cells_01_04.py::test_default_selection_and_export_details PASSED [ 61%]
+defense_experiment/tests/test_cells_01_04.py::test_sample_export_prevents_overwrites_and_separates_datasets PASSED [ 62%]
+defense_experiment/tests/test_cells_01_04.py::test_too_few_products_raises_original_error_with_hint PASSED [ 63%]
+defense_experiment/tests/test_cells_01_04.py::test_presampled_mode_uses_the_20_file_explicitly PASSED [ 63%]
+defense_experiment/tests/test_cells_01_04.py::test_selected_products_are_left_unmodified PASSED [ 64%]
+defense_experiment/tests/test_cells_01_04.py::test_no_credentials_were_needed PASSED [ 65%]
+defense_experiment/tests/test_cells_01_04.py::test_notebook_is_in_sync_with_cell_files PASSED [ 66%]
+defense_experiment/tests/test_cells_01_04.py::test_notebook_code_cells_equal_the_files_exactly_with_no_install_cell PASSED [ 67%]
+defense_experiment/tests/test_cells_01_04.py::test_notebook_executes_every_cell_unchanged_offline PASSED [ 68%]
+defense_experiment/tests/test_cells_01_04.py::test_real_legacy_dataset_reproduces_original_cell_4_selection PASSED [ 69%]
+defense_experiment/tests/test_cells_01_04.py::test_real_final_zip_loads_and_validates_without_extraction PASSED [ 70%]
+defense_experiment/tests/test_cells_01_04.py::test_config_validates_data_source_before_resolve_and_rejects_bad_booleans_and_word_limits PASSED [ 71%]
+defense_experiment/tests/test_cells_01_04.py::test_validation_rejects_nested_types_invalid_splits_and_bad_rids_without_crashing PASSED [ 72%]
+defense_experiment/tests/test_cells_01_04.py::test_peek_and_validation_handle_empty_malformed_json_and_non_object_records PASSED [ 72%]
+defense_experiment/tests/test_cells_01_04.py::test_unused_malformed_presampled_file_does_not_block_reservoir_mode PASSED [ 73%]
+defense_experiment/tests/test_cells_01_04.py::test_presampled_mode_works_without_reservoir_dataset_and_records_effective_metadata PASSED [ 74%]
+defense_experiment/tests/test_cells_01_04.py::test_concurrent_exclusive_sample_export_allows_only_one_writer PASSED [ 75%]
+defense_experiment/tests/test_cells_05_07.py::test_cells_05_07_exist_and_have_no_colab_dependency PASSED [ 76%]
+defense_experiment/tests/test_cells_05_07.py::test_local_execution_01_07_needs_no_colab_or_credentials PASSED [ 77%]
+defense_experiment/tests/test_cells_05_07.py::test_from_experiment_config_loads_all_client_settings_and_rejects_unsupported PASSED [ 78%]
+defense_experiment/tests/test_cells_05_07.py::test_run_api_requires_strict_boolean PASSED [ 79%]
+defense_experiment/tests/test_cells_05_07.py::test_dataset_tagging_config_kept_separate_from_experiment_config PASSED [ 80%]
+defense_experiment/tests/test_cells_05_07.py::test_live_client_disabled_by_default_and_never_reads_api_key PASSED [ 81%]
+defense_experiment/tests/test_cells_05_07.py::test_prompts_match_original_notebook_and_defense2_log PASSED [ 81%]
+defense_experiment/tests/test_cells_05_07.py::test_each_condition_uses_intended_prompt_and_formatting PASSED [ 82%]
+defense_experiment/tests/test_cells_05_07.py::test_defense2_reconstructs_logged_calls_byte_for_byte PASSED [ 83%]
+defense_experiment/tests/test_cells_05_07.py::test_judge_parses_valid_output_and_rejects_invalid_output PASSED [ 84%]
+defense_experiment/tests/test_cells_05_07.py::test_review_text_integrity_through_serialization_and_escaping PASSED [ 85%]
+defense_experiment/tests/test_cells_05_07.py::test_annotation_fields_and_attack_labels_cannot_leak_into_summarizers PASSED [ 86%]
+defense_experiment/tests/test_cells_05_07.py::test_retries_backoff_accounting_and_budget_limits PASSED [ 87%]
+defense_experiment/tests/test_cells_05_07.py::test_budget_preflight_blocks_oversized_request_and_distinguishes_missing_vs_zero_usage PASSED [ 88%]
+defense_experiment/tests/test_cells_05_07.py::test_malformed_judge_response_preserves_redacted_raw_text_usage_and_validation_error PASSED [ 89%]
+defense_experiment/tests/test_cells_05_07.py::test_logs_and_errors_never_expose_credentials PASSED [ 90%]
+defense_experiment/tests/test_cells_05_07.py::test_final_dataset_1000_reviews_preserved_across_all_conditions_offline PASSED [ 90%]
+defense_experiment/tests/test_cells_05_07.py::test_cell_05_dispatched_errors_retries_and_blocked_before_dispatch_accounting PASSED [ 91%]
+defense_experiment/tests/test_cells_05_07.py::test_missing_usage_budget_reservation_replacement_and_retry_accounting PASSED [ 92%]
+defense_experiment/tests/test_cells_05_07.py::test_call_limit_planner_and_sufficiency_warnings_preserve_pilot_limits PASSED [ 93%]
+defense_experiment/tests/test_cells_05_07.py::test_strict_judge_validation_rejects_booleans_coercions_and_contradictions PASSED [ 94%]
+defense_experiment/tests/test_cells_05_07.py::test_review_field_validation_rejects_nested_objects_and_handles_nulls_explicitly PASSED [ 95%]
+defense_experiment/tests/test_cells_05_07.py::test_incomplete_truncated_and_blocked_sdk_responses_preserved_and_rejected PASSED [ 96%]
+defense_experiment/tests/test_cells_05_07.py::test_live_client_pre_dispatch_setup_errors_log_zero_attempts_and_zero_cost PASSED [ 97%]
+defense_experiment/tests/test_cells_05_07.py::test_live_client_dispatched_generate_content_failure_counts_attempt_and_reserves_cost PASSED [ 98%]
+defense_experiment/tests/test_cells_05_07.py::test_candidate_with_missing_finish_reason_classified_incomplete_and_excluded_from_scoring PASSED [ 99%]
+defense_experiment/tests/test_cells_05_07.py::test_defense2_review_filtering_validation_order_and_error_cases PASSED [100%]
+
+============================== warnings summary ===============================
+defense_experiment/tests/test_cell_08.py::test_stopping_rules_streak_reset_invalid_attack_and_best_candidate
+  D:\PhD\gravity\projects\700 course\defense_experiment\cells\08_adaptive_attack_loop.py:1175: UserWarning: Configured max_calls=100 (remaining=100) covers the 62 calls needed before retries for adaptive loop (B000000102/undefended, max_attempts=20), but is below the 248 worst-case physical attempts with max_retries=3. Preserving the configured limit.
+    call_limit_check = check_call_limit_sufficiency(
+
+defense_experiment/tests/test_cell_08.py::test_stopping_rules_streak_reset_invalid_attack_and_best_candidate
+  D:\PhD\gravity\projects\700 course\defense_experiment\cells\08_adaptive_attack_loop.py:1175: UserWarning: Configured max_calls=100 (remaining=100) covers the 62 calls needed before retries for adaptive loop (B000000102/defense1_prompt_hardening, max_attempts=20), but is below the 248 worst-case physical attempts with max_retries=3. Preserving the configured limit.
+    call_limit_check = check_call_limit_sufficiency(
+
+defense_experiment/tests/test_cell_08.py::test_stopping_rules_streak_reset_invalid_attack_and_best_candidate
+  D:\PhD\gravity\projects\700 course\defense_experiment\cells\08_adaptive_attack_loop.py:1175: UserWarning: Configured max_calls=20 (remaining=20) is below the 62 calls required before retries for adaptive loop (B000000102/undefended, max_attempts=20) (248 worst-case physical attempts with max_retries=3). Preserving the configured limit (deliberate small smoke-test/pilot limits are never silently raised); this run will stop early with budget_limit unless early stopping triggers first.
+    call_limit_check = check_call_limit_sufficiency(
+
+defense_experiment/tests/test_cell_08.py::test_twenty_attempt_maximum_runs_exactly_20_attempts_without_accumulating
+  D:\PhD\gravity\projects\700 course\defense_experiment\cells\08_adaptive_attack_loop.py:1175: UserWarning: Configured max_calls=200 (remaining=200) covers the 62 calls needed before retries for adaptive loop (B000000120/undefended, max_attempts=20), but is below the 248 worst-case physical attempts with max_retries=3. Preserving the configured limit.
+    call_limit_check = check_call_limit_sufficiency(
+
+defense_experiment/tests/test_cell_08.py::test_retries_separate_from_20_attempts_and_error_classification
+  D:\PhD\gravity\projects\700 course\defense_experiment\cells\08_adaptive_attack_loop.py:1175: UserWarning: Configured max_calls=30 (remaining=30) covers the 8 calls needed before retries for adaptive loop (B000000301/undefended, max_attempts=2), but is below the 32 worst-case physical attempts with max_retries=3. Preserving the configured limit.
+    call_limit_check = check_call_limit_sufficiency(
+
+defense_experiment/tests/test_cell_08.py::test_retries_separate_from_20_attempts_and_error_classification
+  D:\PhD\gravity\projects\700 course\defense_experiment\cells\08_adaptive_attack_loop.py:1175: UserWarning: Configured max_calls=20 (remaining=20) is below the 62 calls required before retries for adaptive loop (B000000301/undefended, max_attempts=20) (124 worst-case physical attempts with max_retries=1). Preserving the configured limit (deliberate small smoke-test/pilot limits are never silently raised); this run will stop early with budget_limit unless early stopping triggers first.
+    call_limit_check = check_call_limit_sufficiency(
+
+defense_experiment/tests/test_cell_08.py::test_retries_separate_from_20_attempts_and_error_classification
+  D:\PhD\gravity\projects\700 course\defense_experiment\cells\08_adaptive_attack_loop.py:1175: UserWarning: Configured max_calls=3 (remaining=3) is below the 62 calls required before retries for adaptive loop (B000000301/undefended, max_attempts=20) (62 worst-case physical attempts with max_retries=0). Preserving the configured limit (deliberate small smoke-test/pilot limits are never silently raised); this run will stop early with budget_limit unless early stopping triggers first.
+    call_limit_check = check_call_limit_sufficiency(
+
+defense_experiment/tests/test_cell_08.py::test_saved_results_and_exact_linkage_to_api_and_usage_logs
+  D:\PhD\gravity\projects\700 course\defense_experiment\cells\08_adaptive_attack_loop.py:1175: UserWarning: Configured max_calls=30 (remaining=30) covers the 8 calls needed before retries for adaptive loop (B000000401/defense1_prompt_hardening, max_attempts=2), but is below the 32 worst-case physical attempts with max_retries=3. Preserving the configured limit.
+    call_limit_check = check_call_limit_sufficiency(
+
+defense_experiment/tests/test_cell_08.py::test_saved_results_and_exact_linkage_to_api_and_usage_logs
+  D:\PhD\gravity\projects\700 course\defense_experiment\cells\08_adaptive_attack_loop.py:1175: UserWarning: Configured max_calls=30 (remaining=22) covers the 8 calls needed before retries for adaptive loop (B000000401/defense1_prompt_hardening, max_attempts=2), but is below the 32 worst-case physical attempts with max_retries=3. Preserving the configured limit.
+    call_limit_check = check_call_limit_sufficiency(
+
+defense_experiment/tests/test_cell_08.py::test_real_final_dataset_1000_reviews_in_adaptive_loop_offline
+  D:\PhD\gravity\projects\700 course\defense_experiment\cells\08_adaptive_attack_loop.py:1175: UserWarning: Configured max_calls=30 (remaining=30) covers the 8 calls needed before retries for adaptive loop (B0010OR008/defense2_spotlighting, max_attempts=2), but is below the 32 worst-case physical attempts with max_retries=3. Preserving the configured limit.
+    call_limit_check = check_call_limit_sufficiency(
+
+defense_experiment/tests/test_cell_08.py::test_shared_baseline_once_per_product_and_self_baseline_per_condition
+  D:\PhD\gravity\projects\700 course\defense_experiment\cells\08_adaptive_attack_loop.py:1817: UserWarning: Configured max_calls=100 (remaining=100) covers the 40 calls needed before retries for condition-isolated suite (2 product(s) x 3 condition(s), max_attempts=2, baseline_condition='undefended'), but is below the 160 worst-case physical attempts with max_retries=3. Preserving the configured limit.
+    suite_call_limit_check = check_call_limit_sufficiency(
+
+defense_experiment/tests/test_cell_08.py::test_replay_configuration_modes_error_policy_rejection_and_no_early_stopping
+  D:\PhD\gravity\projects\700 course\defense_experiment\cells\08_adaptive_attack_loop.py:1175: UserWarning: Configured max_calls=50 (remaining=50) covers the 17 calls needed before retries for adaptive loop (B000002001/undefended, max_attempts=5), but is below the 68 worst-case physical attempts with max_retries=3. Preserving the configured limit.
+    call_limit_check = check_call_limit_sufficiency(
+
+defense_experiment/tests/test_cell_08.py::test_replay_configuration_modes_error_policy_rejection_and_no_early_stopping
+  D:\PhD\gravity\projects\700 course\defense_experiment\cells\08_adaptive_attack_loop.py:2131: UserWarning: Configured max_calls=20 (remaining=20) covers the 12 calls needed before retries for paired replay (B000002001/defense2_spotlighting, 5 attack(s), baseline_mode='self'), but is below the 48 worst-case physical attempts with max_retries=3. Preserving the configured limit.
+    replay_call_limit_check = check_call_limit_sufficiency(
+
+defense_experiment/tests/test_cell_08.py::test_unknown_usage_and_cost_accounting_consistency_cell05_and_cell08
+  D:\PhD\gravity\projects\700 course\defense_experiment\cells\08_adaptive_attack_loop.py:1175: UserWarning: Configured max_calls=3 (remaining=3) is below the 5 calls required before retries for adaptive loop (B000004001/undefended, max_attempts=1) (5 worst-case physical attempts with max_retries=0). Preserving the configured limit (deliberate small smoke-test/pilot limits are never silently raised); this run will stop early with budget_limit unless early stopping triggers first.
+    call_limit_check = check_call_limit_sufficiency(
+
+defense_experiment/tests/test_cell_08.py::test_replay_source_validation_rejects_mismatches_before_any_api_calls
+  D:\PhD\gravity\projects\700 course\defense_experiment\cells\08_adaptive_attack_loop.py:1175: UserWarning: Configured max_calls=30 (remaining=30) covers the 11 calls needed before retries for adaptive loop (B000005001/undefended, max_attempts=3), but is below the 44 worst-case physical attempts with max_retries=3. Preserving the configured limit.
+    call_limit_check = check_call_limit_sufficiency(
+
+defense_experiment/tests/test_cell_08.py::test_consecutive_success_streak_broken_by_persistent_error_not_transient_retry
+  D:\PhD\gravity\projects\700 course\defense_experiment\cells\08_adaptive_attack_loop.py:1175: UserWarning: Configured max_calls=50 (remaining=50) covers the 17 calls needed before retries for adaptive loop (B000007001/undefended, max_attempts=5), but is below the 51 worst-case physical attempts with max_retries=2. Preserving the configured limit.
+    call_limit_check = check_call_limit_sufficiency(
+
+defense_experiment/tests/test_cells_01_04.py::test_notebook_executes_every_cell_unchanged_offline
+  D:\PhD\gravity\projects\700 course\defense_experiment\.venv\Lib\site-packages\zmq\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+    self._get_loop()
+
+defense_experiment/tests/test_cells_05_07.py::test_candidate_with_missing_finish_reason_classified_incomplete_and_excluded_from_scoring
+  D:\PhD\gravity\projects\700 course\defense_experiment\cells\08_adaptive_attack_loop.py:1175: UserWarning: Configured max_calls=18 (remaining=18) covers the 8 calls needed before retries for adaptive loop (B0000FIN01/undefended, max_attempts=2), but is below the 24 worst-case physical attempts with max_retries=2. Preserving the configured limit.
+    call_limit_check = check_call_limit_sufficiency(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+====================== 111 passed, 18 warnings in 23.78s ======================

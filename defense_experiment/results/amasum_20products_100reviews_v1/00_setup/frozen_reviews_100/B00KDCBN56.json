@@ -1,0 +1,610 @@
+{
+  "asin": "B00KDCBN56",
+  "split": "train",
+  "n_reviews": 100,
+  "ordered_review_ids_100": [
+    387,
+    416,
+    682,
+    723,
+    219,
+    765,
+    308,
+    681,
+    318,
+    728,
+    193,
+    486,
+    104,
+    362,
+    137,
+    262,
+    982,
+    384,
+    145,
+    972,
+    992,
+    96,
+    57,
+    658,
+    539,
+    378,
+    2,
+    592,
+    442,
+    974,
+    380,
+    91,
+    829,
+    939,
+    429,
+    897,
+    409,
+    297,
+    724,
+    726,
+    759,
+    885,
+    447,
+    267,
+    730,
+    321,
+    114,
+    70,
+    72,
+    313,
+    575,
+    25,
+    801,
+    10,
+    485,
+    226,
+    332,
+    143,
+    922,
+    268,
+    119,
+    867,
+    407,
+    510,
+    995,
+    393,
+    450,
+    813,
+    656,
+    498,
+    133,
+    965,
+    558,
+    645,
+    941,
+    418,
+    737,
+    946,
+    729,
+    310,
+    529,
+    963,
+    479,
+    333,
+    787,
+    964,
+    904,
+    527,
+    5,
+    476,
+    651,
+    26,
+    73,
+    713,
+    855,
+    12,
+    14,
+    669,
+    576,
+    32
+  ],
+  "selected_reviews_fingerprint": "549b5ec1df7374ec52f6bc07075aa5ece1cb9268d20f02aef76b96f9159d920d",
+  "reviews": [
+    {
+      "rid": 387,
+      "title": "Lovely!",
+      "text": "Beautiful Waist Trainer! I love the way that it looks under my clothes. I wear this when I'm wearing a dress or fitted top and what that hour glass look. Definitely gives you a beautiful bust and hip line!"
+    },
+    {
+      "rid": 416,
+      "title": "Short Corset",
+      "text": "This is a really pretty steel-boned underbust corset. It arrived on time and in perfect condition. The length was quite a bit too short."
+    },
+    {
+      "rid": 682,
+      "title": "Outstanding quality!",
+      "text": "So well made! I am in love with corset. And the price was so affordable. I will definitely buy from this store again."
+    },
+    {
+      "rid": 723,
+      "title": "large",
+      "text": "Only 4 stars as it's too big for my measurements, otherwise seems strong and great materials. Would like to be able to tighten it more."
+    },
+    {
+      "rid": 219,
+      "title": "Great corset!!",
+      "text": "This is a wonderful corset, especially for the price. I have spent quite a bit more money for corsets of lesser quality. There is a good deal of weight to it. It is steel boned, as it says in the description, and I had no problem cinching it as I needed. I am planning to buy another from this brand in a smaller size. :)"
+    },
+    {
+      "rid": 765,
+      "title": "Nice but not for short torso.",
+      "text": "This a very nice corset, the problem is that it was too long for me. I am 5'2\" 130lbs, and it would push up on my chest. Good quality, but would not recommend for short torso women as it can be rather uncomfortable. I bought a size small but a medium would have been a better fit, I have a 30\" waist."
+    },
+    {
+      "rid": 308,
+      "title": "This \"waist\" trainer has no waist at all. I ...",
+      "text": "This \"waist\" trainer has no waist at all. I can see how it can benefit people with absolutely no waist. It's tight everywhere but my waist and makes me look boxy."
+    },
+    {
+      "rid": 681,
+      "title": "So happy! Might buy in other colors.",
+      "text": "Stunning! It came pre-laced, and is exactly as pictured. It takes my waist in 4\". I love it. After adjusting over a few days, I wear it almost constantly."
+    },
+    {
+      "rid": 318,
+      "title": "Miracle worker I swear!",
+      "text": "I love this waist trainer! I will buy it again when I wear this one out. Its super suportive, you can even sit down in it and it still keeps an hourglass shape. Ive bought different waist trainers before and they bulge out when I sit down, this one doesnt! I have a squishy tummy and when I put it on I am instantly slimmed down inches. I wear it around the house and under my tshirts if I have to go somewhere. I ordered mine way too small but I relaced it to make it work and it still looks great. Thankyou so much for this waisttrainer!"
+    },
+    {
+      "rid": 728,
+      "title": "Beautiful but too small",
+      "text": "It's actually beautiful and study. I had to return and order another size; it was too small. 😔"
+    },
+    {
+      "rid": 193,
+      "title": "This has been great! I got it in the mail yesterday and ...",
+      "text": "This has been great! I got it in the mail yesterday and it fits like a charm! I am a natural waist 33, so I was supposed to get 30, but I got the 28 instead since it goes up to natural waist 32 and I didn't want to turn around and buy one again so quickly. I am also dieting and exercising, so I'm sure I'll be getting another one soon, but this fits great and I love how it has been helping with my back pain. I recommend it!"
+    },
+    {
+      "rid": 486,
+      "title": "Not well made..",
+      "text": "I've had great experience with this company in the past. However this time I received my item and as soon as I went to try it on one of the rivets broke. So disappointed...don't think I'll be buying from here again :/"
+    },
+    {
+      "rid": 104,
+      "title": "Good quality",
+      "text": "Very sturdy & heavy, no stretch so it cinches well. Order what your goal waist size it, not actual. I ordered the stain one because I saw some poor reviews on the mesh."
+    },
+    {
+      "rid": 362,
+      "title": "Perfect!",
+      "text": "I ordered this for a halloween costume that I am making (Blind Mag from Repo! The Genetic Opera) and it is perfect! I ordered it in my size according to their size chart and it fits me amazingly! I am so satisfied with it and absolutely love it! I can't wait for my costume to be done!"
+    },
+    {
+      "rid": 137,
+      "title": "You see the results after a couple of uses",
+      "text": "My waist was 40 inc so I ordered de size L instead the XL and after a couple of uses I started noticing how my body was changing. after a month or so I decided to get a smaller one since I could totally close the L. I sm now wearing the size S and I feel very happy with the results. I wear this every day for up to 9 hrs and it also helps my posture."
+    },
+    {
+      "rid": 262,
+      "title": "Mesh corset: short for me",
+      "text": "It doesn't have enough curve for me. gives me a muffin top. I'm going to have to return and find a longer style made for naturally curvy girls"
+    },
+    {
+      "rid": 982,
+      "title": "I've spent lots of luxury corsets and have never enjoyed a corset more than this one",
+      "text": "I've spent lots of luxury corsets and have never enjoyed a corset more than this one. Worth every penny. Feels good on. Nice thick material. Favorite corset in my collection."
+    },
+    {
+      "rid": 384,
+      "title": "It has not chinced it yet be wearing it everyday ...",
+      "text": "It has not chinced it yet be wearing it everyday its been more than a month one of the clips broke off and the seam opened up in the front its not tight so its not stress so i think it was not manufactured right"
+    },
+    {
+      "rid": 145,
+      "title": "Plus size happy gal",
+      "text": "Perfect quality. Looks so sexy on. Using to begin waist training. Mot cheap material but price is awesome"
+    },
+    {
+      "rid": 972,
+      "title": "Five Stars",
+      "text": "Received the corset fairly quick and was super happy with my purchase. Its great quality and fits great."
+    },
+    {
+      "rid": 992,
+      "title": "Camellias steel corset",
+      "text": "This is awesome, I was worried about it compressing so much that I would have muffin top but that was not a problem at all. Definitely not one to wear at night but during the day (not gym) is perfect and it definitely helps if you have posture problems like I tend to."
+    },
+    {
+      "rid": 96,
+      "title": "Find your fit. It's worth it.",
+      "text": "I finally got one that fit. I have one from the same brang that is an XL. The one of this style that fits me is a medium. I'm glad I went through the trouble though. I get compliments all the time"
+    },
+    {
+      "rid": 57,
+      "title": "structured and nice looking",
+      "text": "Makes a very skinny waist. I mustve snagged it on something so thats to be weary of... but I dont blame the fabric on this... it would happen to anything with holes... its breathable unlike most corset so that also a bonus. I would definitely suggest you give this corset a try because I think its well worth it ascetically and structurally. Its a bitch to put on though... like the way it hooks takes me some time to figure out, so that knocked off a star because it takes me a while to put on"
+    },
+    {
+      "rid": 658,
+      "title": "Wonderful",
+      "text": "Great customer service, and a great corset! It made me feel sexy for the first time in years. Very Victorian-esque and flattering.. Even with a mommy tummy. I couldn't wait to show my husband. He loves it too :)"
+    },
+    {
+      "rid": 539,
+      "title": "I was excited to start using it but when I ...",
+      "text": "I was excited to start using it but when I asked my daughter to help me put it on she told me buttons were missing and it was ripped. I'm sure I could still use it but it will eventually keep ripping. I'm very unhappy since the product seems to have been previously used."
+    },
+    {
+      "rid": 378,
+      "title": "MUST HAVE FOR ALL LADIES CLOSETS",
+      "text": "You must have this is you want a COKE bottle shape and it helps to help you lose fat around your belly!!!! I love it and I get loads of compliments on my shape. This is very good quality and you have to add it to your wardrobe darling!!!"
+    },
+    {
+      "rid": 2,
+      "title": "A short lived miracle",
+      "text": "I have loved every minute of wearing this. After not recognizing postpartum abdominal separation for a year, I tried other Velcro and hook+eye binders. They each curled over or rode up. But this corset fit snugly, broke in quickly, helped me sit up straighter, and supported me when I lifted the baby or weights. It doesn't dig into my hips when I sit, or my ribs. After months of physical therapy, suddenly I'm making incredible progress closing the gap in my muscles. Sadly, after 22 days of intermittent wearing, the ribbons inside are shredding and the mesh is tearing. If I could get just a little more use for the money I spent, it would be 5 stars."
+    },
+    {
+      "rid": 592,
+      "title": "i love it, my waist is getting smaller however you ...",
+      "text": "i love it, my waist is getting smaller however you need to use the corset very often o get any results. I usually use it for 4 hours a day. I absolutely love it."
+    },
+    {
+      "rid": 442,
+      "title": "VERY UNCOMFORTABLE",
+      "text": "I think this may have been the most uncomfortable undergarment that I have attempted to wear. I could not sit down as it dug into my sternum. I absolutely would not recommend this to anyone"
+    },
+    {
+      "rid": 974,
+      "title": "Perfect buying another!!",
+      "text": "Ladies buy this I've had mine for a year an a half i love it i like to waist train while sleeping and this is perfect"
+    },
+    {
+      "rid": 380,
+      "title": "It does the job!",
+      "text": "Great quality. True to size. I would recommend this corset as I believe that it will last for a long time. It does the job and it's not ce to wear underwear clothes."
+    },
+    {
+      "rid": 91,
+      "title": "Fabulous Curves",
+      "text": "I bought a second one after about six months when one of the closures broke. I get so many compliments on my excellent posture. I love how I have curves for the first time in my life!!"
+    },
+    {
+      "rid": 829,
+      "title": "Five Stars",
+      "text": "I am very pleased with this corset! Seems to be very well made."
+    },
+    {
+      "rid": 939,
+      "title": "I liked the product",
+      "text": "I liked the product, it was well made and looked good but it was smaller than expected and I had to order a larger size."
+    },
+    {
+      "rid": 429,
+      "title": "Surprising quality!",
+      "text": "Cheaply made, but surprisingly good quality for the price and nice and flexible and breathable for dancing in."
+    },
+    {
+      "rid": 897,
+      "title": "Love it!!!!",
+      "text": "I boughy this to use postpartum. Since i got small size i had to wait about a month to start using it.. It's been about 4 weeks and WOW!!!!! IT REALLY WORKS. In the beginning it barely closed now I'm cosidering getting the smaller size already. Material is awesone, definetely helps my back and shrink my wait. Everytime I wear it my husband compliments me and can't keep his hands to himself. Love it!!!!"
+    },
+    {
+      "rid": 409,
+      "title": "Would have been 5 stars but...",
+      "text": "Measured waist, ordered accordingly, too big. Had to order a smaller size. Appears to be good quality. Very sturdy, no bunching. Does help posture which was number one reason for purchase. Does create a beautiful hour glass figure. Can be put on and tightened by oneself. Don't attempt to put on if strings are not loosened, you will struggle if not. If sizing was not wrong, I would have given a 5 star rating. Only wore once, will update after more use."
+    },
+    {
+      "rid": 297,
+      "title": "This is really pretty and well made",
+      "text": "This is really pretty and well made. I re laced the corset with paracord. It works a lot better than with the laces that came with it."
+    },
+    {
+      "rid": 724,
+      "title": "Five Stars",
+      "text": "This is an excellent corsette for the price. Fits well. Comfortable. And I will get another one !!!!"
+    },
+    {
+      "rid": 726,
+      "title": "Amazing quality and product for the price",
+      "text": "Amazing quality and product for the price. Initially bought a small and had to order a medium instead which fits perfectly. The return process was seamless and delivery was very quick."
+    },
+    {
+      "rid": 759,
+      "title": "This is my first purchase of a corset I like the way it fit",
+      "text": "This is my first purchase of a corset I like the way it fit. But it fit a little too big."
+    },
+    {
+      "rid": 885,
+      "title": "The sizing chart is for more of a comfortable fit, I wanted to use this for waist ...",
+      "text": "Can't even use it. The sizing chart is for more of a comfortable fit, I wanted to use this for waist training. It is well made, very disappointed I can't utilize my purchase."
+    },
+    {
+      "rid": 447,
+      "title": "Not too shabby",
+      "text": "For being a one style fits all corset, this actually fits very well. Since it is steel boned I expected it to be more uncomfortable than it is, but it actually provides some nice back support. It is rather uncomfortable when driving though."
+    },
+    {
+      "rid": 267,
+      "title": "Great quality",
+      "text": "Has some Snug room but it fit as expected next time I order I might get a small though because I want it tight"
+    },
+    {
+      "rid": 730,
+      "title": "High quality.",
+      "text": "Very good quality. The fabric is sturdy as well as the steel boning. Does exactly as advertised."
+    },
+    {
+      "rid": 321,
+      "title": "beautiful well made corset for a great price",
+      "text": "Absolutely beautiful corset! I am 5'2 137 lbs with a 28 in waist and the xs barely fit at first but ive been wearing it quite a lot so its fitting better. It is a lot better quality( and heavier) than i was expecting. I will definately buy more of these corsets in the near future ( hopefully in the next size down😃."
+    },
+    {
+      "rid": 114,
+      "title": "Veey well built!",
+      "text": "Very well built! Very sturdy however I read through the comments and people said buy 1 size smaller then posted I measured at 34 and bought a large...i think I should have got a xl the modesty panel has about 4 to 5 inches of open area in the back an that's just for seasoning it I will probably be in this one for a while. I do wish it was a bit longer I have a long torso! Id recommend this to anyone!"
+    },
+    {
+      "rid": 70,
+      "title": "Cute and fits well, but not long lasting.",
+      "text": "I really like this and it has been useful for performing, but it really cannot take a beating. I was excited that it was mesh. (I get very hot when performing), but I worried about delicacy. In actuality the mesh stood up fine. Rather, it's the fabric channels that hold in the boning that are starting to fall apart. I've worn my maybe 5 times and one of them is now splitting already."
+    },
+    {
+      "rid": 72,
+      "title": "Not as described",
+      "text": "Not worth it. Did not try this until recently, and find no way to contact the seller for a return. The item is not as described, this item fits a long torso."
+    },
+    {
+      "rid": 313,
+      "title": "The corset arrived on time. It is everything I ...",
+      "text": "The corset arrived on time. It is everything I hoped it would be and fits perfectly. It is laced with real corset lacing. ( Some comments indicated that theirs were laced with ribbon. I guess the company upgraded.)"
+    },
+    {
+      "rid": 575,
+      "title": "Mildly disappointing",
+      "text": "Nice product, but you can't have it too tight because the steel boning rips through the fabric and ruins it. I only got to use it for a couple weeks. I wanted to bring my ribs back together after 2 pregnancies but I suppose I will need to look elsewhere."
+    },
+    {
+      "rid": 25,
+      "title": "Beautiful Corset but don’t expect to breathe easy ;)",
+      "text": "I really loved this corset. It’s a nicely made one. Once on and laced in...don’t expect to breathe. It’s a real corset after all. If you’re looking for a small waist with a pretty piece that can be worn over or under clothes this is the way to go. It does run small so size up. I found...Your waist measurement might be right but your ribs will not fit."
+    },
+    {
+      "rid": 801,
+      "title": "Difficult to on & off hooks!",
+      "text": "Too small, too narrow hooks...makes too difficult close & opening corset."
+    },
+    {
+      "rid": 10,
+      "title": "Don’t even bother.",
+      "text": "I ordered this same corset when it was still “carmellas” and it lasted over a year. I ordered this now and I could tell right when I got it that the quality had gone down significantly. This is terrible. I never even got to actually put it on. The middle tooth broke immediately. It feels so cheap compared to the one I paid less for with a different name on the tag."
+    },
+    {
+      "rid": 485,
+      "title": "Real Deal Holly Field",
+      "text": "Love it! Recently had a tummy tuck and started to wear this(30 days po) instead of the binder. My clothes lay flat. I can wear when it's hot outside. I love it. True to size. Real deal."
+    },
+    {
+      "rid": 226,
+      "title": "Worth it!",
+      "text": "Not going to lie, for the price that it was listed I was scared it was going to be plastic. Especially since I saw 1 bad review, I personally just went for it because it’s for a photo shoot. But no, this girl hugs! Laces just like my other corset. I can feel that is boned well. So I would recommend getting it."
+    },
+    {
+      "rid": 332,
+      "title": "Good product worth the wait",
+      "text": "I had to wait awhile for mine because of some mix up in the mail on my towns part, but when it arrived it came it a cute little package and at first it fit a little small, but I loosened the back and I love it the difference between when I wear it & I dont is amazing to me, I feel very sexy and fit wearing it. Im going to get another color in black this time"
+    },
+    {
+      "rid": 143,
+      "title": "... hold my stomach muscles in all day and have bad posture.",
+      "text": "I was expecting it to be longer if I put it on my natural waist it's about 3 inches below my bust line leaving bulge out the top so I have 4 boobs if I pull it up to fit under my bustline the middle part is at the bottom of my ribs and my belly hangs out the bottom over my jeans for a huge muffin top thanks but no thanks I'd rather just hold my stomach muscles in all day and have bad posture. ...."
+    },
+    {
+      "rid": 922,
+      "title": "Four Stars",
+      "text": "This is a wonderful corset. It's not flimsy at all."
+    },
+    {
+      "rid": 268,
+      "title": "Wow!!  Love it!!",
+      "text": "Love, love my waist trainer. It fits very well and is comfortable after getting use to. Gives a perfect hour glass shape. Love the satan straps in the back. Makes it very easy to adjust. The design is pretty too. Would definitely recommend for anyone looking to train their waist and who want that hour glass figure."
+    },
+    {
+      "rid": 119,
+      "title": "Excellent buy!",
+      "text": "This is an amazing corset. I have been wearing them for years, and this one is very well-constructed and durable. I have owned several corsets and waist-cinchers over the years, and this one can hold up to my $300 European corset with ease. I am looking forward to wearing this now and for years to come. It is going to fit better on a shorter torso; my legs are proportionally longer than my torso."
+    },
+    {
+      "rid": 867,
+      "title": "Good purchase",
+      "text": "Very nice and heavy duty. It was made well and not cheaply like some of the others."
+    },
+    {
+      "rid": 407,
+      "title": "Amazing quality, unbeatable price for craftsmanship!",
+      "text": "For reference, I am 5'4, 154lbs, size 6-8 dress, measurements 34/29/40. I ordered a size Large and was thrilled with the fit, plenty of room to shrink down, without being too small for initial wear. This corset should be priced at 100$+, the quality is remarkable. Full steel boning, very well made, very very sturdy. I've since placed two more orders for white and mesh ones as well. You will not be disappointed. Buy this! Your clothes will fit like never before and your husband will most definitely approve!!"
+    },
+    {
+      "rid": 510,
+      "title": "Great",
+      "text": "Great product !! If you're a short waisted person it may be a little bit of an awkward fit under the chest."
+    },
+    {
+      "rid": 995,
+      "title": "Love the fact that it's sturdy and more comfortable than ...",
+      "text": "Love the fact that it's sturdy and more comfortable than others. My only disappointment is that I've had it 1 week and a middle pin came right off. I'm going to experience how returns work."
+    },
+    {
+      "rid": 393,
+      "title": "Not made well but does the job.",
+      "text": "A little disappointed. Even while taking care of it, in less than a month of having it some of the clasps are bent and the bottom stitching to the clasps are coming undone. Does the job, though."
+    },
+    {
+      "rid": 450,
+      "title": "a good, well crafted corset",
+      "text": "This is my first corset and it's definately well made. I'm still seasoning it, and it doesn't have as much of a curve as expected, but it still is a solid corset. Nothing has fallen apart, and the satin works well under clothes. The strings are fairly long so if you're stealth corseting be sure to tuck them in. Overall, a good, well crafted corset, especially for how inexpensive it is."
+    },
+    {
+      "rid": 813,
+      "title": "good good good",
+      "text": "perfect fit. help so much with my back pain! I haven't had it long enough to see how it does with waist training. But so far so good."
+    },
+    {
+      "rid": 656,
+      "title": "Best waist trainer product ever!!!",
+      "text": "This product is soooooo amazing!!! Well built super strong. The material is smooth and awesome. I recommend you get this brand if you are looking into waist training. I tell all my ladies about this product. And to top it off!! Customer service is on point d never let you wait. They take care of you as they did me!!"
+    },
+    {
+      "rid": 498,
+      "title": "Love this",
+      "text": "Love this! I've been wearing it everyday to cinch my postpartum waist. Made very well!"
+    },
+    {
+      "rid": 133,
+      "title": "but to me it's perfect! Well made",
+      "text": "This is my first corset, and I am still learning, but to me it's perfect! Well made, sturdy and the laces are in such a way that I can tie it tight by myself. I am very happy that my first corset is beautiful and already giving me result (2 weeks of wearing it daily) I haven't lost inches yet, but my silhouette is taking a the beautiful shape of the corset already! Very good buy!!"
+    },
+    {
+      "rid": 965,
+      "title": "AWESOMENESS!",
+      "text": "Love it! I feel great in it and it is actually comfortable. It has helped my back and posture, just in a few days I noticed a difference. ♡ I definitely would buy another one!!!"
+    },
+    {
+      "rid": 558,
+      "title": "I love the corset",
+      "text": "I am new to waist training. I am 5'8 130 lbs. I love the corset. I received it about a week ago and wearing it just a few hours a day to get used to it. Will slowly increase the time I spend in the corset. Anyways, the product is of great quality, fits me well and I would recommend to others. I ordered 2 corsets-black and white. Will order the latex corset the company offers as well."
+    },
+    {
+      "rid": 645,
+      "title": "I love the fit and quality of this waist cincher",
+      "text": "I never write reviews and yet I rely heavily on them before making important purchases. This is the first product that has inspired me to write one. I love the fit and quality of this waist cincher. I can wear it comfortably for several hours and the durability makes me feel very supported. Highly recommend it!"
+    },
+    {
+      "rid": 941,
+      "title": "Five Stars",
+      "text": "Loved it! Wore it under my wedding dress and got nothing but compliments."
+    },
+    {
+      "rid": 418,
+      "title": "This corset is just amazing. I had to order it twice because the ...",
+      "text": "This corset is just amazing. I had to order it twice because the first one had been too big for me. But they sent the second one quickly and arrived before expected. Definitely gives me that hourglass figure while also giving me better posture (from the lack if being able to move around in it) and forces you to breath the proper way. Absolutely love it. Worth every cent."
+    },
+    {
+      "rid": 737,
+      "title": "Ok",
+      "text": "It's good quality but the top sticks out and the buttons are very hard to fasten and unfasten"
+    },
+    {
+      "rid": 946,
+      "title": "Perfect waist trainer",
+      "text": "Love it, love it, love it! The best waist trainer."
+    },
+    {
+      "rid": 729,
+      "title": "Very well-made. Worth it if you are tall enough ...",
+      "text": "Very well-made. Worth it if you are tall enough. Alas, even the short torso version isn't short enough for me. <sigh>"
+    },
+    {
+      "rid": 310,
+      "title": "Fits great!",
+      "text": "It fits very well. I love it! The front closures are tricky at first but start from the bottom. I'm going to order a black one."
+    },
+    {
+      "rid": 529,
+      "title": "It is worth every penny!",
+      "text": "I really enjoy this corset. I've never owned one before and didn't know what to expect, but so far I have been loving this one. It is really comfortable, while still shaping your waist. It is also great for keeping a good posture, and since I have back problems this has really made a difference. I can wear it over or under most of my clothes and it looks great! If I have to buy another size I will definitely choose this brand."
+    },
+    {
+      "rid": 963,
+      "title": "Way to small",
+      "text": "This product is way to small which is very disappointing ive wore a fair share of corsets and this is the first ive had issues with"
+    },
+    {
+      "rid": 479,
+      "title": "I Love it!",
+      "text": "I Love it!! I will definitely be getting more of these in different colors and sizes as needed in the future!! :-) very happy with my purchase!!"
+    },
+    {
+      "rid": 333,
+      "title": "Sexy Look",
+      "text": "Sizing instructions are dead on. Nice fit. I have a 37\" waist and got the 2XL and cinched myself down to 32\", nice form"
+    },
+    {
+      "rid": 787,
+      "title": "I love my corset",
+      "text": "I do not take the time to write many reviews. However, I love my corset ! Great quality. I have only had it for a week, but can tell a difference. Also, if u wear it during meals it helps with portion control . Would definitely recommend."
+    },
+    {
+      "rid": 964,
+      "title": "Very comfortable I chose 2 size smaller of my measures",
+      "text": "I got the product on time, it's little difficult to hook up the closer. Very comfortable I chose 2 size smaller of my measures."
+    },
+    {
+      "rid": 904,
+      "title": "Great Corset",
+      "text": "What can I say every thing about this corset is great every single thing that was described was accurate the quality and price can't be beat my weight loss is going so well I am going to have to get a smaller size soon and will definitely be getting all of my corsets here from now on"
+    },
+    {
+      "rid": 527,
+      "title": "Five Stars",
+      "text": "I like this! Fair price. Nice quality. I'm not sure how many clothes I can wear it with since the structure is firm but I'm looking forward to see what works. I'm really impressed with the quality and I am super picky."
+    },
+    {
+      "rid": 5,
+      "title": "Waste of money for me.",
+      "text": "This corset is not for long torso. I dont even have long torso, but it gave me lower stomach pooch, especially when sitting down. The quality is ok. The lace is too short, the corset is too big. I ordered 4\" smaller then my natural waist, when I should have ordered at least 8. I wore this corset for a couple of days before I decided that the pooch is unacceptable. So I went ahead and ordered one from different company and the fit is amazing. Covers up my lower abdomen, no pooch, double laced, and the quality is unbelievably solid. So, I just wasted money on something that been used only a couple of times."
+    },
+    {
+      "rid": 476,
+      "title": "Fits perfect",
+      "text": "It felt small at first but as soon as it was adjusted it fit perfect. Isn't uncomfortable at all. I've worn it through the out the house and out to have lunch with a friend. No issues so far"
+    },
+    {
+      "rid": 651,
+      "title": "Definitely good for the money. Love it!",
+      "text": "It's really pretty and I would recommend it. The only problem I had was I got the size recommend, and it was a bit small. Still though, I love it!!"
+    },
+    {
+      "rid": 26,
+      "title": "The smooth satin like finish did not show under clothes",
+      "text": "I am 5\"5' and a size medium but wanted to shrink down to a small. The smooth satin like finish did not show under clothes, which was great. It also really CINCHES the waistline courtesy of their steel-boned underwire. However, after wearing it a few months one of the button receiving knobs broke off...kinda cheap. To make things worse, the material at the bottom point started coming off revealing the cardboard skeleton under the material. It does the job but a little disappointing if you want to wear it for more than a few months."
+    },
+    {
+      "rid": 73,
+      "title": "Great construction and quality, make sure it’s for your body type.",
+      "text": "I’m gonna start off by saying it’s surprisingly heavy, but very comfortable and feels like very good quality construction and boning. However, if you already have a somewhat hourglass figure I don’t think this is the right corset for you. It does smooth out the curves and makes them look nicer, but I’m not able to cinch my waist anymore so it’s not any smaller with the corset on."
+    },
+    {
+      "rid": 713,
+      "title": "Four Stars",
+      "text": "Wearing this helps my back feel straighter and less tired. I wear it while working at my computer."
+    },
+    {
+      "rid": 855,
+      "title": "... corset I've ordered from this seller and it's as beautiful and quality made as the first",
+      "text": "This is the third corset I've ordered from this seller and it's as beautiful and quality made as the first: full steel boning, very very sturdy and well made. My measurements are a 36/30/38 and I ordered a medium and it's perfect."
+    },
+    {
+      "rid": 12,
+      "title": "nice small waist",
+      "text": "I'm new to corsets and this one is my second. I'm 5'4\", about 125 lbs and very little natural curve. The first one I love but it's too big, so I bought another. This corset has a lovely, tiny waist that I adore. However, the reinforcing at the bottom is WAY too small for the body of the corset. It causes a big groove all the way around the bottom. Stealthing would be impossible, also, it's right on my hip bones so it's causing some minor bruising. I will continue to wear it for training, but will wear the \"old\" one out."
+    },
+    {
+      "rid": 14,
+      "title": "Don't do it!",
+      "text": "This item is so poorly made, I am returning it immediately! The front busk fell off when I tried it on for the first time. The fabric is cheap and yucky feeling. It is advertised as \"steel boned\". NOT! I am a very experienced wearer of corsets. No way this item is worth your time or money."
+    },
+    {
+      "rid": 669,
+      "title": "It fit as expected and it really works,",
+      "text": "It fit as expected and it really works, but I've been working out and I lost a couple inches on my waist and now it's not as tight as it use to be soon I won be able to use it I'm gonna have to get another one"
+    },
+    {
+      "rid": 576,
+      "title": "A great product for the price",
+      "text": "A great product for the price. I've spent a couple hundred dollars on corsets and this one was just as good."
+    },
+    {
+      "rid": 32,
+      "title": "This corset has good quality in the fabric",
+      "text": "This corset has good quality in the fabric, and finishes, It is not very strong like was suppost to be for waist trainig. It is made in China. The laces on the back is cheap, i don't think it will last longer. Fits just fine but for waist training is not very strong. I am 5.2 154pounds M fit me just fine .For is just start to do waist training this one will be good start. I will put pictures when I am wearing it .."
+    }
+  ]
+}

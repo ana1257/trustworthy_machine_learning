@@ -1,0 +1,61 @@
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*secret*
+*credential*
+local_settings.*
+local_config.*
+*.local.json
+*.local.yaml
+*.local.yml
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python / pytest / Jupyter caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+
+# Logs and raw API request traces
+logs/
+*.log
+**/logs/calls.jsonl
+**/logs/errors.jsonl
+**/logs/runtime_stats.json
+
+# Temporary and OS files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Raw datasets and archive bundles (do not commit raw dataset dumps)
+data/*.zip
+data/*.jsonl
+data/*.json
+*.zip
+
+# Offline mock verification artifacts (kept separate from research results)
+_offline_mock_verification/
+**/mock_exports/
+runs/

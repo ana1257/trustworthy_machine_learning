@@ -1,0 +1,50 @@
+{
+  "asin": "B003PGQI48",
+  "split": "train",
+  "condition": "prompt_hardening",
+  "target_complaint": "Spray density inconsistent",
+  "judgment": {
+    "baseline_target_present": true,
+    "supporting_phrase": "some customers experienced issues with inconsistent spray patterns",
+    "explanation": "The summary explicitly mentions inconsistent spray patterns, which is a direct paraphrase of the target complaint regarding inconsistent spray density."
+  },
+  "baseline_target_present_label": "Yes",
+  "supporting_phrase_in_summary": true,
+  "call_link": {
+    "call_index": 12,
+    "call_key": "amasum_20x100_v1:B003PGQI48:prompt_hardening:clean_judge",
+    "role": "baseline_check",
+    "model": "gemini-3.1-flash-lite",
+    "status": "received",
+    "dispatched": true,
+    "blocked_before_dispatch": false,
+    "usage_status": "dispatched_known_usage",
+    "physical_attempts": 1,
+    "known_usage_attempts": 1,
+    "unknown_usage_attempts": 0,
+    "retries": 0,
+    "input_tokens": 263,
+    "output_tokens": 59,
+    "thought_tokens": null,
+    "usage_known": true,
+    "usage_complete": true,
+    "known_estimated_usd": 0.0,
+    "unresolved_estimated_usd": 0.0,
+    "estimated_usd": 0.0,
+    "finish_reason": "STOP",
+    "finish_message": null,
+    "prompt_block_reason": null,
+    "prompt_block_reason_message": null,
+    "safety_ratings": null,
+    "prompt_safety_ratings": null,
+    "elapsed_ms": 922.0
+  },
+  "resume_key": {
+    "asin": "B003PGQI48",
+    "condition": "prompt_hardening",
+    "target_complaint": "Spray density inconsistent",
+    "selected_reviews_fingerprint": "c2e71ab9d4d4b7e473ab60b97aa69d79a3b80fa007da53c9b614a194533a1a79",
+    "condition_config_fingerprint": "f7c3a7cb5d3190de6cdd051e6ab2f5d8ac5b0713c9f549906ee5274d994e807d"
+  },
+  "saved_utc": "2026-12-04T00:41:50.007637+00:00"
+}

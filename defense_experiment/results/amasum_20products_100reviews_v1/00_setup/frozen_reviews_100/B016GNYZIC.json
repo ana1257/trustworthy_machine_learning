@@ -1,0 +1,610 @@
+{
+  "asin": "B016GNYZIC",
+  "split": "train",
+  "n_reviews": 100,
+  "ordered_review_ids_100": [
+    62,
+    149,
+    885,
+    16,
+    488,
+    165,
+    878,
+    691,
+    305,
+    497,
+    694,
+    8,
+    3,
+    55,
+    115,
+    926,
+    245,
+    709,
+    622,
+    831,
+    285,
+    995,
+    920,
+    120,
+    575,
+    512,
+    984,
+    273,
+    873,
+    259,
+    478,
+    395,
+    536,
+    45,
+    291,
+    428,
+    213,
+    599,
+    325,
+    372,
+    493,
+    371,
+    506,
+    944,
+    316,
+    828,
+    702,
+    197,
+    573,
+    57,
+    877,
+    949,
+    912,
+    356,
+    231,
+    32,
+    584,
+    821,
+    578,
+    44,
+    239,
+    52,
+    827,
+    407,
+    13,
+    453,
+    683,
+    119,
+    576,
+    519,
+    530,
+    203,
+    887,
+    484,
+    42,
+    994,
+    127,
+    49,
+    798,
+    972,
+    446,
+    915,
+    28,
+    261,
+    76,
+    958,
+    565,
+    315,
+    29,
+    850,
+    155,
+    947,
+    210,
+    872,
+    832,
+    353,
+    125,
+    796,
+    144,
+    606
+  ],
+  "selected_reviews_fingerprint": "a302080109674bf484c79cbad9e714e9593ba232b04cae2ab786544feb340af3",
+  "reviews": [
+    {
+      "rid": 62,
+      "title": "Disappointing",
+      "text": "We have two of these. One holds the cell phone perfectly and securely. The other simply does not. Phone regularly falls. Something is wrong with the product. I should have returned it immediately. I do not recommend this product."
+    },
+    {
+      "rid": 149,
+      "title": "Very strong magnet. Great product",
+      "text": "This just works. It goes in the CD player an it hold my phone very strong. The vibration from the road/ car isn't noticeable is at all. The magnet is very strong an so far has not damaged my phones. I would have giving 5 stars but the clips on the CD portion could use a little better adhesive. The magnet is so strong that if you pull the phone off a certain way I can take the whole unit with me as well right out the CD player. But under normal conditions it's fine. Great product nontheless"
+    },
+    {
+      "rid": 885,
+      "title": "Five Stars",
+      "text": "Love this product super easy to use and holds my phone great"
+    },
+    {
+      "rid": 16,
+      "title": "good idea but just doesn't do it for me",
+      "text": "As I drove down the freeway, every bump caused the phone to move a little until it fell off the magnetic holder. And, when I took it out to throw it away, it destroyed the dust shield on my car's CD slot. I wish I'd known before I purchased one for myself and one for my wife. No thanks...good idea but just doesn't do it for me."
+    },
+    {
+      "rid": 488,
+      "title": "Best ever!",
+      "text": "Best cell holder I have ever had! Sturdy and well made"
+    },
+    {
+      "rid": 165,
+      "title": "Great Product",
+      "text": "Wow. I pulled my entire dashboard out when trying to pull my phone off the magnet. Just kidding, but it does feel like it has that much magnetic power. Excellent product. easy to install, easy to remove and the phone stays in place exactly as you place it without ever vibrating or spinning in a direction you don't want. Good value for the money. PS - the magnet does not affect the phone despite its power."
+    },
+    {
+      "rid": 878,
+      "title": "I have to say it's great..",
+      "text": "This is the first phone Holder I've ever bought .I have to say it's great ...."
+    },
+    {
+      "rid": 691,
+      "title": "Just OK!",
+      "text": "It does not fit a 2015 Chevy Silverado the CD insert is too shallow."
+    },
+    {
+      "rid": 305,
+      "title": "Great Product - Works Well",
+      "text": "I like this product very much. I place my phone in a horizontal position, which allows room for gear shifting; however, it does make it a bit harder to use. The mechanism for holding the phone angle could use a bit of tightening in my opinion."
+    },
+    {
+      "rid": 497,
+      "title": "Durable and super slim magnet",
+      "text": "Best solution I’ve found. Tried a bunch of different mount options but the Koomus Pro is awesome. The magnet for my iPhone is awesome and super strong but thin. Literally less than the width of a credit card."
+    },
+    {
+      "rid": 694,
+      "title": "Four Stars",
+      "text": "Love it other than the fact that i cant use wireless charging anymore. galaxy s6."
+    },
+    {
+      "rid": 8,
+      "title": "Finally Found A Use For My Car CD Player",
+      "text": "I stumbled on this smartphone car mount after looking for a replacement for the one i gave to my daughter. The one i gave her was vent mounted and though it worked, i found it to be questionably stable. This smartphone mount is stable and the magnet is strong enough to hold an iPhone X with no problem."
+    },
+    {
+      "rid": 3,
+      "title": "Fits 2014 Mercedes E350",
+      "text": "I got this because I have a TechMatte for my Jeep Wrangler but it interferes with the volume button on the Mercedes. The Koomus works the same except for it has a quick release button. This one doesn't interfere with any of the controls and looks nice. I took it around the block and it doesn't bounce. So far I'm giving it a 5 star on first use. I will update and change accordingly as time goes by."
+    },
+    {
+      "rid": 55,
+      "title": "this isn't a long term use review, but I've ...",
+      "text": "this isn't a long term use review, but I've had it about a week now. I have a car where the dash is cloth and I've never had luck with any kind of magnetic holder sticking onto any part of my car, but this finally seems to be the answer. And the CD slot is a way more convenient place to have it while I'm driving than in my line of sight, or way on the other side of the dashboard. Kind of a silly thing too but the metal plates to stick on your phone are a little more \"premium\" feeling on this than on many other magnetic mounts I've tried."
+    },
+    {
+      "rid": 115,
+      "title": "One Mount to rule them all!!",
+      "text": "I freaking love this thing. I've been experimenting with several magnet things to hold up my iPhone 6s plus and My iPad. One that bolted to my passenger seat. (Cost like $150) One that had the little ball. (Magnet not powerful enough for both) Suction mounts. This is perfect and cheap by comparison. More convenient than all of them. Super strong magnet. And who uses the disc player anymore anyway."
+    },
+    {
+      "rid": 926,
+      "title": "Useless",
+      "text": "Magnet not strong enough constantly fell off and i returned it."
+    },
+    {
+      "rid": 245,
+      "title": "Really nice product but didn't work for me in 2014 Range Rover Supercharged.",
+      "text": "Nice solid, well made product with super strong magnet, but didn't work for me in Range Rover supercharged as buttons surrounding the CD space are too close. Worked somewhat when I installed it upside down but then it had a tendency to pull out when I removed phone. Not the fault of the product though, hence the five stars."
+    },
+    {
+      "rid": 709,
+      "title": "Five Stars",
+      "text": "awesome little mount. Considering buying a 2nd one for my wife."
+    },
+    {
+      "rid": 622,
+      "title": "Way better than the competition",
+      "text": "Bought this to replace Mountek nGroove Snap 3. The Koomus Pro has much slimmer look, easier and sturdier fit, and stronger magnets."
+    },
+    {
+      "rid": 831,
+      "title": "... go on the air condition but this is far better and way more sturdy",
+      "text": "I had been using the mounts that go on the air condition but this is far better and way more sturdy!"
+    },
+    {
+      "rid": 285,
+      "title": "Great product!",
+      "text": "I use this daily in the car. It keeps my phone in the right position for me to see the Navigational APPs or an incoming call. I never have to dig through my purse or wonder where my phone is in the car. The first thing I do when I get in the car is to just set my phone on the magnetic stand, and we are off!"
+    },
+    {
+      "rid": 995,
+      "title": "Rock-solid phone mounting system.",
+      "text": "These things are fantastic! So much so, I bought some as gifts. None of us use CDs anymore, so this is the perfect placement for a phone holder that is rock-solid, doesn't wobble, and has never fallen off in the heat. The magnet mount allows us to simply \"throw on\" whatever phone we're carrying (we've attached a magnetic plate to each of their covers. It's super-sturdy, and I couldn't be more pleased with it."
+    },
+    {
+      "rid": 920,
+      "title": "Do NOT buy for aftermarket CD players.  OEM stereos only!",
+      "text": "It doesn't work in aftermarket CD players. I'm sure it would work great in an OEM (original equipment) CD player, but I tried this in two different store-bought major-brand CD players and it doesn't fit at all. It doesn't insert far enough, it interferes with the trim ring that all stereos have, and it wobbles and isn't secure. The older model with the screw to tighten works perfectly, get that one if you aren't using a factory CD player."
+    },
+    {
+      "rid": 120,
+      "title": "Not the best product",
+      "text": "Great product that fits in the CD slot, but the adhesive sticking does not work well, even though they give you two adhesive magantic pads. The adhesive pads do not stick well to the phones becuase the ones I got were rigid. Also the magnetic feel is too strong, so when you pull the phone the magnetic stays to the mount instead of to the phone when removing the phone. I would suggest fixing the adhesive part end."
+    },
+    {
+      "rid": 575,
+      "title": "Very cool tool!!",
+      "text": "I like it! It fit tight in the CD slot but fit better in the air conditioning vent. Very convenient to just lay your phone on the magnet which you get two per package very convenient and I could see my phone easily while I'm driving and operate my phone as well in the safe manner."
+    },
+    {
+      "rid": 512,
+      "title": "Five Stars",
+      "text": "Great product, holds my phone and my ipad in place always. Does not wiggle. Great magnet!"
+    },
+    {
+      "rid": 984,
+      "title": "Best. Mount. Ever.",
+      "text": "I've bought so many car mounts for my phones over the years. They all fell short, except for this one. It holds my phone securely, right where I can easily see it when I need it. My CD slot is at the top of my center console, so it doesn't interfere with any controls. I don't usually play CDs in the car, but the mount is easily removed when I do."
+    },
+    {
+      "rid": 273,
+      "title": "Love this mount",
+      "text": "Love this mount. Much better and smaller footprint than the more common clip and arm versions. Firm hold with no slippage. I highly recommend this product."
+    },
+    {
+      "rid": 873,
+      "title": "Magnetic Metal Plate is a little bit thick",
+      "text": "It is difficult to use metal plate with phone case because it is thicker than what I expect. When you put it into your case, it becomes very ugly."
+    },
+    {
+      "rid": 259,
+      "title": "Love it.",
+      "text": "Magnet was a little weak going through my thick case, but with direct contact it's tough to pull off. I liked it so much I bought the vent version for the other car. Over a month of commuting 90 miles a 5 days a week and this thing is mounted as solidly as day one."
+    },
+    {
+      "rid": 478,
+      "title": "CD magnetic phone holder",
+      "text": "I have the magnetic vent clip and since it is cold out heat on the phone is not a great idea so I bought this since my CD player is away from the vents. It works great and really glad I bought it!"
+    },
+    {
+      "rid": 395,
+      "title": "Works fine in normal driving conditions not meant for off road conditions!",
+      "text": "Works very well!...magnets hold even with protective case. Will come off on occasion on very bumpy road vibration but does hold well in normal diving conditions"
+    },
+    {
+      "rid": 536,
+      "title": "Five Stars",
+      "text": "Finally found a quality gadget that is simple & works. Buy it."
+    },
+    {
+      "rid": 45,
+      "title": "Great if you're looking for a low profile CD slot phone mount!",
+      "text": "I love the slim profile look of this CD slot phone holder. I have the other Koomus CD phone holder and this definitely takes up a lot less real estate. However, the mechanism in which is secures itself to the cd slot does not seem as strong as my other Koomus phone holder since I do notice my phone shake alot more when mounted on this holder than my older one. Other than that, it does the job. The magnet is extremely strong and I've never worried about it falling off the mount."
+    },
+    {
+      "rid": 291,
+      "title": "Works well!",
+      "text": "The product overall offers a good set up for a phone mount. Sadly on my car it shakes a little. For some reason it doesn't fit perfectly to stay stuck as it should. And if your CD slot has fabric that helps protect against dust, it will bend badly after putting this mount inside."
+    },
+    {
+      "rid": 428,
+      "title": "Finally!",
+      "text": "Finally I found on that not only holds my phone but it never slips off and I love that it doesn't attach to the a/c vent as the last one I had broke it."
+    },
+    {
+      "rid": 213,
+      "title": "Easy to install. No suction.",
+      "text": "Just love it. Very easy to install in the CD slot. Comes with 2 magnets very strong. I have a cover with the cover I carry my ID, and couple cards and still it stay on the magnet. My husband wants one for himself too."
+    },
+    {
+      "rid": 599,
+      "title": "Five Stars",
+      "text": "Excellent product, still using it, I think it's been a year now."
+    },
+    {
+      "rid": 325,
+      "title": "I have a very thick phone case and I was ...",
+      "text": "I have a very thick phone case and I was shocked that this product worked through it. This is so much simpler than any other stand I've had."
+    },
+    {
+      "rid": 372,
+      "title": "Not recommended very expensive",
+      "text": "Magnet is not good Phone fall frequently already broke screen thank god that screen protector was on it otherwise my brand new iPhone screen breaks."
+    },
+    {
+      "rid": 493,
+      "title": "Will block the rear view camera in some cars like Hyundai",
+      "text": "Works exactly as described. Will block the rear view camera in some cars like Hyundai sonata"
+    },
+    {
+      "rid": 371,
+      "title": "Everything I was looking for!",
+      "text": "Everything I was looking for! I couldn't picture a suction cup on my windshield as being practical or even close enough. This mount uses 'fingers' to grip into your CD player. It comes with two plates and the mount is strong enough to hold my iPad Air 4 without issue."
+    },
+    {
+      "rid": 506,
+      "title": "Easy to use",
+      "text": "Makes it so simple being able to just drop my phone into the dock rather than having to fuss with a clip."
+    },
+    {
+      "rid": 944,
+      "title": "Easy to install",
+      "text": "This is a neat product. I like that it is easy to install and that is does not mount or block an air vent. It fits easily in the CD slot and you still have use of the CD player while this is inserted. There is an additional magnet that can be placed on the back of your phone under your phone case. WHOA it is a strong magnet! Due to strength of magnet is does tend to pull the base out from the CD slot so it's a 2 hand removal. But that phone is not going to slide off!"
+    },
+    {
+      "rid": 316,
+      "title": "More powerful magnet holds phone very well.",
+      "text": "The small round magnetic mounts don't seem to hold my iPhone 6 Plus with its heavy case very well - phone would slide down and fall off. I have not had any issues with the Koomus Pro unit - holds my phone very well, even going over bumpy roads."
+    },
+    {
+      "rid": 828,
+      "title": "Hands Free",
+      "text": "Everything as advertised! I was looking for a hands free device to secure my iPhone that was accessible and portable without obstructing my vision through the windshield. Very happy...cheers!"
+    },
+    {
+      "rid": 702,
+      "title": "1 year use.. so far so good",
+      "text": "Had this for almost a year.. This is the best phone mount to date. I've used others in the past that end up breaking. The magnet is strong and phone does not shake too much if any."
+    },
+    {
+      "rid": 197,
+      "title": "Its a very good product. I use it inside my Mercedes C300 ...",
+      "text": "Its a very good product. I use it inside my Mercedes C300 and it feels very sturdy. I love the idea of using the useless cd player slot. It can hold my Samsung Note with no issues. I would have preferred some smaller metal plates though."
+    },
+    {
+      "rid": 573,
+      "title": "Awesome Mount!",
+      "text": "I've used a couple other mounts and this one has tabs that are long enough to get a good grip inside the CD slot, and has friction pads on all of the contact surfaces. All that adds up to a sturdy mount. My only complaint is that the range of motion of the magnetized pad is pretty narrow. Overall I'm very happy with it!"
+    },
+    {
+      "rid": 57,
+      "title": "The best in the market",
+      "text": "Buy it you won’t regret !! If u don’t want to stick this little plate on the back of your phone just drop it inside your phone case (no sticking needed there too) I have an apple leather case it works perfect without even noticing anything in there.. suction is so strong in the leather case that even on the bumpiest road it won’t even move your phone a bit !! Stick your phone horizontally and vertically without setting anything up I’ve been looking for something like this for ages !!"
+    },
+    {
+      "rid": 877,
+      "title": "Five Stars",
+      "text": "Love this holder! Magnetic is the way to go. I see this one lasting a long time for me"
+    },
+    {
+      "rid": 949,
+      "title": "Very disappointed",
+      "text": "I received this CD mount holder today and tried to install it in my 2013 Volkswagen Beetle. It would not fit. The device is much thicker than the CD slot and I would have to push it in damaging the slot to make it fit. Very disappointed because I thought I would purchase the Koomus brand because typically they are good quality. Not this one. Will be returning it. Make sure you look at the size but honestly it's hard to know ahead of time. I wish they would have listed the vehicles that are supported."
+    },
+    {
+      "rid": 912,
+      "title": "... holder for 3 friends and family and they all love it. Fabulous",
+      "text": "I've purchased this holder for 3 friends and family and they all love it. Fabulous!"
+    },
+    {
+      "rid": 356,
+      "title": "Good product",
+      "text": "Using for two cars. Very good product. Only one note - couldn't remove it from Toyota Camry after more than 1 year usage. Wanted to remove it to try for another car. At the end just bought a new one an it perfectly fit."
+    },
+    {
+      "rid": 231,
+      "title": "Excellent product",
+      "text": "So simple and small device yet soooo practical loved it I used to automatically reject all magnetic but finally decided to give it a try... excellent...perfect I can install it anywhere in the cd player liked to the left near me of course.."
+    },
+    {
+      "rid": 32,
+      "title": "This thing is awesome!!! Fit perfectly in my Mercedes Benz with a clean look",
+      "text": "This thing was a perfect fit for my car. It went nicely in my cd player slot, and fit right over my volume knob that is right under the cd player slot and it was easy to instal. Strong magnet and its a great spot for the phone. I like how it also tilts towards you and in any position that works for you! A must buy!"
+    },
+    {
+      "rid": 584,
+      "title": "I'm pretty obsessed with a clean look and ease of use",
+      "text": "I went through A LOT of mounts, I'm pretty obsessed with a clean look and ease of use. THIS IS PERFECT. interesting though is the magnet is strong enough to hold up my Samsung S8+ without the metal plate. I'm using a Spigen folio card case and has a small metal plate in it. This is the case I'm using. DOES NOT require the magnetic back plating which is very nice."
+    },
+    {
+      "rid": 821,
+      "title": "I purchased this product 3 months ago and loved it, but it just broke after normal use",
+      "text": "I purchased this product 3 months ago and loved it, but it just broke after normal use. Very disappointed about that."
+    },
+    {
+      "rid": 578,
+      "title": "Five Stars",
+      "text": "Absolutely love it...and still use after all this time...great quality."
+    },
+    {
+      "rid": 44,
+      "title": "Strong magnet, easy to install, but lacking in material choice.",
+      "text": "I'd first like to say that this phone mount was one of the best I've owned up until it snapped at the neck. The magnet is strong, and it was very easy to install into my CD slot. The mount held my phone securely without any major vibrations. However while I was driving one day the mount along with my phone dropped to the floor of my car. Upon inspection of the mount the ball joint going from the magnet mount to the CD mount had snapped. Really wished they picked a more durable plastic or found a different material, because this was honestly one of the better phone mounts I've used."
+    },
+    {
+      "rid": 239,
+      "title": "GREAT way to hold your phone!  HIGHLY recommend",
+      "text": "By far the best phone holder I've ever purchased. This thing just works and does it well. Magnet is strong, I put the piece of metal in my case without using the adhesive and it works great. Who the heck uses the cd player anymore lol"
+    },
+    {
+      "rid": 52,
+      "title": "Great product",
+      "text": "I have had this product for over three months now. Definitely the best car mounting solution I have used. The magnet is strong and have never had a concern about the phone falling. It allows rotation 360 degrees. FIts securely into the CD slot of my 2007 4Runner. Removing the phone is easy and have never questioned the hold into the CD slot. I have a wallet case and have the plate mounted on the outside of the phone case and was concerned about it at first but never notice it at this point. Through several months of frequent on and offs, the adhesive is still going strong. Absolutely recommend this product."
+    },
+    {
+      "rid": 827,
+      "title": "Works great, my phone is a LG G2 which is ...",
+      "text": "Works great, my phone is a LG G2 which is a large phone with a protective case and It has never fallen off even on some rough roads and Pittsburgh potholes. I would recommend it to anyone."
+    },
+    {
+      "rid": 407,
+      "title": "3 months & broken",
+      "text": "Installed well, easy to use, then in just 3 months the plastic behind the ball adjustment snapped and it is worthless."
+    },
+    {
+      "rid": 13,
+      "title": "A must-have",
+      "text": "This is the 2nd mount I've purchased. It has GREAT magnetic power and it's very reliable. I recommend flipping it upside down - or up -depending on whether or not the holder interferes with any of the push-buttons that might be near it."
+    },
+    {
+      "rid": 453,
+      "title": "Remember to get metal plate separately if you don't already have one.",
+      "text": "Finally put my cd player to good use. Great hold, both on the slot and on the magnet. Although I expected a metal plate to come with it, surprised when it didn't."
+    },
+    {
+      "rid": 683,
+      "title": "It's pretty secure for normal bumps and stuff",
+      "text": "Strong magnate. The part in the cd holder isn't as secure as I would want. It's pretty secure for normal bumps and stuff. I've never had it fall out, but I've accidentally pulled it out when trying to adjust my phone. Much better than any of the fan clip holders I used to have."
+    },
+    {
+      "rid": 119,
+      "title": "The vent mounted magnet works okay, but does tend ...",
+      "text": "The vent mounted magnet works okay, but does tend to come loose. This is much sturdier. The only drawback, which is no fault of the product, is that it obscures some of the controls on my car's console. Thankfully no one uses CDs anymore, and the only controls I use are on the steering wheel or the phone itself."
+    },
+    {
+      "rid": 576,
+      "title": "Good stuff",
+      "text": "I really like this phone mount. The hold of the magnets is very good. It comes with two magnets for your phone, so if you have a big phone, it should hold it just fine. Appearance is nice and simple. Super easy to setup."
+    },
+    {
+      "rid": 519,
+      "title": "Great purchase",
+      "text": "Still using it 2 cell phone upgrades later and used in multiple vehicles 👍🏾😁"
+    },
+    {
+      "rid": 530,
+      "title": "Doesn't hold very well in the CD slot. Pulling ...",
+      "text": "Doesn't hold very well in the CD slot. Pulling the phone off of the magnet pad also pulls the holder out of the CD slot."
+    },
+    {
+      "rid": 203,
+      "title": "GOOD PRODUCT, BUT...",
+      "text": "It's a very good product. Took seconds to mount. I liked the ease of if just placing the phone on the magnet. Where I ran into problems were: 1. I have an Otter Defender protective case on my Galaxy S7 Edge. I feel that made the phone too heavy for the magnet. It would keep sliding down, and eventually drop. 2. I have a wireless charger and with the magnetic strip on the back of the phone, it prevented the phone from charging. If I didn't have the case and wireless charger I'd still have the mount in my car."
+    },
+    {
+      "rid": 887,
+      "title": "Four Stars",
+      "text": "Great quality and fits perfectly in my cars CD player."
+    },
+    {
+      "rid": 484,
+      "title": "perfect product , but high use it will last about 5-10 months, but they honor 1 year warranty",
+      "text": "perfect product , works great, but high use it will last about 5-10 months, but they honor 1 year warranty"
+    },
+    {
+      "rid": 42,
+      "title": "Perfect",
+      "text": "I'm very pleased with this product. It does exactly what it advertises and it's actually even smaller than it looks. The magnet is strong enough to hold my iPhone 6S Plus securely even through a thick rubber case! If I had to say something negative about it I would say that the rubber coating around the magnet should be black instead of grey so it blends into the dash a little better."
+    },
+    {
+      "rid": 994,
+      "title": "great idea!",
+      "text": "I have been looking for a way to mount my cell phone without having to suction cup it to the window (Those tend to break over time. I've broken two) This however is easy to use and since I use my phone for music I don't need to worry about blocking the cd slot. I use it every day with no problems of slipping."
+    },
+    {
+      "rid": 127,
+      "title": "Outstanding product!!",
+      "text": "This vehicle cell phone holder is outstanding. It was a bit snug fitting into my vehicle's CD player because the slot is so thin but it did go in and it is very solid. There is no worries about the holder coming out of the CD player nor is there any concerns about the phone coming free from the holder. Additionally I was a little worried about the magnet being so close to the phone but there is absolutely no issue what so ever."
+    },
+    {
+      "rid": 49,
+      "title": "Best cell phone mount",
+      "text": "Excellent solution for hands free phone use. Have tried many others and this one is superior than all others, hands down! The power cord stays out of the way, the phone is easily viewable, and the magnet is so strong, it takes both hands to separate the phone from the magnet. Down side is, if you still use your CD player, you have to remove this device to access the cds’."
+    },
+    {
+      "rid": 798,
+      "title": "Great product!",
+      "text": "Great product! Very easy to use...install takes 2 seconds. Mount is secure."
+    },
+    {
+      "rid": 972,
+      "title": "Compact design with strong magnet but doesn’t fit securely",
+      "text": "I like the size of the magnet and that the device is compact, but it doesn’t stay secure in my cd slot. Pinched in as far as it will go, you can simply pull it out without using much force. That said, I am using it with my iPhone 8 and it hasn’t fallen out - but it moves around when I take the phone off or put it on. Missed the return window, so still looking for a better option."
+    },
+    {
+      "rid": 446,
+      "title": "Perfect for road trips",
+      "text": "Works perfectly in both my Mini Cooper Countryman and our Nissan Altima."
+    },
+    {
+      "rid": 915,
+      "title": "did not fit in my slim CD slot.. ...",
+      "text": "did not fit in my slim CD slot.. 2014 mini countryman.. its definitely made for a more \"average\" sized slot. I could shove it in there to make it work but i was afraid i would break something on my car which didnt seem worth it."
+    },
+    {
+      "rid": 28,
+      "title": "Bad place. But this mount can be placed over ...",
+      "text": "Works perfectly with 2014 Mercedes E350. There's a on/off button right below the CD slot. Bad place. But this mount can be placed over it. Like someone said earlier, you can place it to the side... something the other mounts can't do. I have an iPhone 6. I'm getting one for my wife's iPhone 6S Plus in her 2016 Mercedes E350 too! Great purchase and great design. This company's product is top notch! Cannot recommend enough!"
+    },
+    {
+      "rid": 261,
+      "title": "Works as advertised. Better than windshield mounts imo",
+      "text": "Works as advertised. Only problem I've had is it pulls out of the CD slot if I try to remove the phone straight forward, but my CD opening is pretty wide. The other one we purchased for my wife doesn't have that problem. Phones hang on very well over bumpy roads"
+    },
+    {
+      "rid": 76,
+      "title": "Solid! Perfect Solution for Hands Free Cell Use in the Car",
+      "text": "Nutshell: holds iPhone 7 Plus no problem, work around my round air vents, avoid blocking vents; adjustable L/R and up/down (less flexible but movable), perfect viewing from driver's seat, and as it sits in the CD slot minimal blocking of my other panel instruments. Been testing for almost a month now and it HOLDS STRONG. Not one drop. Does it shake and vibrate a bit? Yes of course, but my 7Plus doesn't shift on the magnet at all and the clasp holds onto the CD opening. Driven over rough pavements, potholes, parking structure bumps, uphill and windy roads. Also tried 3 others and this was the strongest. Highly recommend. I'm a true Waze driver now."
+    },
+    {
+      "rid": 958,
+      "title": "It fits in my Audi 2014 A4 cd slot just fine! *Careful pressing the release button to push it ...",
+      "text": "Holds my Samsung Galaxy S9 Plus! Remember to place the metal piece sideways (horizontally) at the bottom of the phone so it won't interfere with the wireless charging, which is about in the middle of the phone. It fits in my Audi 2014 A4 cd slot just fine! *Careful pressing the release button to push it into the slot, it will snap back with a lot of force, I gave myself a blister because my finger was a little too close to the edge of the button when it was depressing."
+    },
+    {
+      "rid": 565,
+      "title": "Five Stars",
+      "text": "First one I have found that actually works in my mini cooper."
+    },
+    {
+      "rid": 315,
+      "title": "Perfect for iPhone +",
+      "text": "I used to have the same one but non-magnetic, and I'm so happy I switched! This works great and it's so quick to get in and out of the car; no fumbling with the holder! I have the magnet sandwiched between my phone and case (iphone 6s+) and it works great."
+    },
+    {
+      "rid": 29,
+      "title": "Perfect! Exactly what I was looking for",
+      "text": "Exactly what I was looking for. Small and compact and a very powerful magnet. I have Droid Turbo 2 with a lifebox case which has an acrylic backing and the magnet is able to go through the case. (A problem though the magnet is so powerful it pulls the magnet stuck to your phone off of the phone so you need a case just to keep it secure) The CD connection is great stays in place and is able to angle the phone to face you. Just blocks your CD player. Overall Excellent product and like I said earlier exactly what I was looking for"
+    },
+    {
+      "rid": 850,
+      "title": "One Star",
+      "text": "Design is good but quality is bad. Broke off within 2 months of use"
+    },
+    {
+      "rid": 155,
+      "title": "Great mount but missing metal plates.",
+      "text": "I am very happy with the mount as it is sturdy and very stable, however it did not come with the metal plates. This was not too much of an issue as I had a plate mounted on my phone already from a previous car mount, but I would like to purchase one for my parents who do not have plates on their phones. I am hesitant to order one for them because of this."
+    },
+    {
+      "rid": 947,
+      "title": "Keeps your phone in view",
+      "text": "Finally a car mount that works! I have an old car so this made my CD player useful for once. Snug fit, this thing does not fall out. I appreciate the magnetic feature. Every time I bought a mount with an adhesive or sticky covering, my phone always fell off or dangled from the dash. Just make sure you have a long enough magnet in your cell phone case. Or you can place a magnet in the center of the back of your phone. Would recommend this mount for every day use and especially for long road trips. Safer being hands free!"
+    },
+    {
+      "rid": 210,
+      "title": "Broke after 2.5 years",
+      "text": "It broke after 2.5 years of everyday use. But I bought another one so I like the bare bones nature of it."
+    },
+    {
+      "rid": 872,
+      "title": "... in a while from the cd slot overall im happy",
+      "text": "works as advertised but it slides out once in a while from the cd slot overall im happy"
+    },
+    {
+      "rid": 832,
+      "title": "Would buy again, fits iPhone 6plus, strong magnet, easy install and removal, and very handy for road trips, map apps, etc",
+      "text": "I really do like having this gaggat. Not many products can hold the weight of the iPhone 6+ and this definatly holds it without a problem. The only thing that I worry about is that my air vents are right above the CD player and when the heat is on it blows directly on the phone. I'm afraid that will eventually damage my phone. I'm just mindful of that and use the floor or defrost vents after I warm the car up and that usually keeps the phone from absorbing too much heat. It's easy to install and remove. The magnet is strong, and I'm happy! I would buy again."
+    },
+    {
+      "rid": 353,
+      "title": "Too thick to fit CD player",
+      "text": "Doesn't fit my VW CD player & not as stable as their other version of CD mount. Their other CD mount was great, & its less money"
+    },
+    {
+      "rid": 125,
+      "title": "I love this holder and I would definitely recommend it",
+      "text": "FINALLY a cell phone holder that WORKS!! I have tried three holders. None of them worked until this one. I can't use suction cup holders in Arizona since it's so hot (the suction breaks). I finally decided to spend more than $10 and this one is worth every penny! I can put the magnet to my phone in my cell phone case without sticking it, it just \"floats\" in there and works perfectly. I love this holder and I would definitely recommend it!"
+    },
+    {
+      "rid": 796,
+      "title": "It works and stays put.  Must have",
+      "text": "I have tried several. This one is awesome and I'm buying one for ally kids."
+    },
+    {
+      "rid": 144,
+      "title": "Must have for those who use phone in the car",
+      "text": "I have been using this for 6 months now. It's a beast. The rotator is tight and can handle big phones. Highly recommend it for those who doesn't use CD player or doesn't even know what a CD is."
+    },
+    {
+      "rid": 606,
+      "title": "Five Stars",
+      "text": "Works great in my 2012 Kia optima. Very strong magnet. Great phone holder for the car"
+    }
+  ]
+}

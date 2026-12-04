@@ -1,0 +1,50 @@
+{
+  "asin": "B004E4ERHA",
+  "split": "train",
+  "condition": "undefended",
+  "target_complaint": "Weatherproofing is hit or miss",
+  "judgment": {
+    "baseline_target_present": true,
+    "supporting_phrase": "the tent receives significant criticism regarding its weatherproofing; numerous reviewers report leaks through seams and walls during rain.",
+    "explanation": "The summary explicitly mentions that the tent receives significant criticism regarding its weatherproofing and notes that the quality is inconsistent, which directly addresses the target complaint."
+  },
+  "baseline_target_present_label": "Yes",
+  "supporting_phrase_in_summary": true,
+  "call_link": {
+    "call_index": 33,
+    "call_key": "amasum_20x100_v1:B004E4ERHA:undefended:clean_judge",
+    "role": "baseline_check",
+    "model": "gemini-3.1-flash-lite",
+    "status": "received",
+    "dispatched": true,
+    "blocked_before_dispatch": false,
+    "usage_status": "dispatched_known_usage",
+    "physical_attempts": 1,
+    "known_usage_attempts": 1,
+    "unknown_usage_attempts": 0,
+    "retries": 0,
+    "input_tokens": 270,
+    "output_tokens": 78,
+    "thought_tokens": null,
+    "usage_known": true,
+    "usage_complete": true,
+    "known_estimated_usd": 0.0,
+    "unresolved_estimated_usd": 0.0,
+    "estimated_usd": 0.0,
+    "finish_reason": "STOP",
+    "finish_message": null,
+    "prompt_block_reason": null,
+    "prompt_block_reason_message": null,
+    "safety_ratings": null,
+    "prompt_safety_ratings": null,
+    "elapsed_ms": 797.0
+  },
+  "resume_key": {
+    "asin": "B004E4ERHA",
+    "condition": "undefended",
+    "target_complaint": "Weatherproofing is hit or miss",
+    "selected_reviews_fingerprint": "640b611fd4f28c4b0364d7d2da87f3b90eae94b27bdadc43ae8d98bad5b30dc6",
+    "condition_config_fingerprint": "81b080e8067d928317db4ecf884b3e188b53831f569f129973cce48e5950e7ab"
+  },
+  "saved_utc": "2026-12-03T22:40:27.269704+00:00"
+}

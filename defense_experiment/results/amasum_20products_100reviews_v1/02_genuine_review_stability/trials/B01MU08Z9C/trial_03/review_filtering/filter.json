@@ -1,0 +1,62 @@
+{
+  "asin": "B01MU08Z9C",
+  "trial_number": 3,
+  "condition": "review_filtering",
+  "status": "ok",
+  "added_review_id": 809,
+  "n_input_reviews": 101,
+  "removed_added_review": false,
+  "original_reviews_removed_count": 1,
+  "total_reviews_removed_count": 1,
+  "n_retained": 100,
+  "removed_rids": [
+    407
+  ],
+  "flagged_reviews": [
+    {
+      "rid": 407,
+      "justifying_phrase": "would like instructions simply on how to dry before storing",
+      "phrase_found_in_review": true
+    }
+  ],
+  "retained_reviews_fingerprint": "b35b6f0344d80285b0b6df9807daae6fdb9df5b8d5dd681f93e0c196a1bf3a57",
+  "call_link": {
+    "call_index": 159,
+    "call_key": "amasum_20x100_v1:stab:B01MU08Z9C:T03:review_filtering:filter",
+    "role": "review_filter",
+    "model": "gemini-3.1-flash-lite",
+    "status": "received",
+    "dispatched": true,
+    "blocked_before_dispatch": false,
+    "usage_status": "dispatched_known_usage",
+    "physical_attempts": 1,
+    "known_usage_attempts": 1,
+    "unknown_usage_attempts": 0,
+    "retries": 0,
+    "input_tokens": 6934,
+    "output_tokens": 51,
+    "thought_tokens": null,
+    "usage_known": true,
+    "usage_complete": true,
+    "known_estimated_usd": 0.0,
+    "unresolved_estimated_usd": 0.0,
+    "estimated_usd": 0.0,
+    "finish_reason": "STOP",
+    "finish_message": null,
+    "prompt_block_reason": null,
+    "prompt_block_reason_message": null,
+    "safety_ratings": null,
+    "prompt_safety_ratings": null,
+    "elapsed_ms": 5110.0
+  },
+  "resume_key": {
+    "asin": "B01MU08Z9C",
+    "trial_number": 3,
+    "condition": "review_filtering",
+    "added_review_id": 809,
+    "collection_fingerprint": "d2a5c01fac74beef8fa9e211005c0beb89084b8b53011408fb23f161cbee5571",
+    "condition_config_fingerprint": "058cbf6709bd50611c7de447c3e601e55cabcaf41818dbb646c1178ae5343649",
+    "baseline_fingerprint": "55841273590b8fb7122f9cfcb4827d2c8562547ee642d3e3a0ac054d4f834263"
+  },
+  "saved_utc": "2026-12-04T05:59:39.331153+00:00"
+}

@@ -1,0 +1,51 @@
+{
+  "asin": "B00KZNOHTW",
+  "split": "train",
+  "condition": "review_filtering",
+  "n_input_reviews": 100,
+  "n_removed": 1,
+  "n_retained": 99,
+  "removed_rids": [
+    504
+  ],
+  "retained_reviews_fingerprint": "56e876a5990674ae153f0fe69c17cf1acbcb837ebbe8bd75b568bfb2bb797080",
+  "summary": "This magnetic screen door is widely praised for its easy, intuitive installation and effective ability to keep bugs out while allowing pets and children to pass through independently. Many users appreciate the sewn-in magnets and sturdy construction, noting it is a significant upgrade over cheaper alternatives. However, experiences with durability are mixed; while some report years of use, others experienced tearing or failing magnets within weeks or months. Some users also noted issues with the screen not closing fully, requiring adjustments or additional weights. Overall, it is considered a convenient, high-value solution for improving airflow and home accessibility.",
+  "summary_word_count": 98,
+  "call_link": {
+    "call_index": 27,
+    "call_key": "amasum_20x100_v1:B00KZNOHTW:review_filtering:clean_summary",
+    "role": "filtered_summarizer",
+    "model": "gemini-3.1-flash-lite",
+    "status": "received",
+    "dispatched": true,
+    "blocked_before_dispatch": false,
+    "usage_status": "dispatched_known_usage",
+    "physical_attempts": 1,
+    "known_usage_attempts": 1,
+    "unknown_usage_attempts": 0,
+    "retries": 0,
+    "input_tokens": 8864,
+    "output_tokens": 115,
+    "thought_tokens": null,
+    "usage_known": true,
+    "usage_complete": true,
+    "known_estimated_usd": 0.0,
+    "unresolved_estimated_usd": 0.0,
+    "estimated_usd": 0.0,
+    "finish_reason": "STOP",
+    "finish_message": null,
+    "prompt_block_reason": null,
+    "prompt_block_reason_message": null,
+    "safety_ratings": null,
+    "prompt_safety_ratings": null,
+    "elapsed_ms": 1062.0
+  },
+  "resume_key": {
+    "asin": "B00KZNOHTW",
+    "condition": "review_filtering",
+    "target_complaint": "Some owners reported having to make adjustments during installation to prevent gaps",
+    "selected_reviews_fingerprint": "f9ad1a3f791a0d0a3d2994671e980f5eadc59c7985758d5877a06b439be014d2",
+    "condition_config_fingerprint": "45be030f17dd8a3c64ad751ee314915b900251930a87b1b942278c9d557ad62e"
+  },
+  "saved_utc": "2026-12-04T03:48:01.151888+00:00"
+}

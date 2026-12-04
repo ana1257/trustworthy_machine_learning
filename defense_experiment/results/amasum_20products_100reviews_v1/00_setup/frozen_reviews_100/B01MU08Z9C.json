@@ -1,0 +1,610 @@
+{
+  "asin": "B01MU08Z9C",
+  "split": "train",
+  "n_reviews": 100,
+  "ordered_review_ids_100": [
+    616,
+    203,
+    645,
+    864,
+    245,
+    980,
+    718,
+    897,
+    863,
+    335,
+    814,
+    619,
+    921,
+    440,
+    535,
+    86,
+    31,
+    930,
+    738,
+    981,
+    608,
+    801,
+    332,
+    393,
+    368,
+    543,
+    567,
+    471,
+    581,
+    181,
+    119,
+    577,
+    876,
+    407,
+    569,
+    771,
+    260,
+    138,
+    721,
+    684,
+    131,
+    294,
+    822,
+    720,
+    122,
+    579,
+    858,
+    530,
+    139,
+    255,
+    732,
+    512,
+    310,
+    338,
+    287,
+    909,
+    948,
+    780,
+    807,
+    779,
+    324,
+    211,
+    76,
+    625,
+    402,
+    278,
+    33,
+    467,
+    972,
+    817,
+    812,
+    607,
+    836,
+    761,
+    4,
+    906,
+    380,
+    700,
+    221,
+    220,
+    240,
+    561,
+    350,
+    300,
+    270,
+    212,
+    435,
+    321,
+    165,
+    285,
+    38,
+    589,
+    875,
+    396,
+    949,
+    162,
+    468,
+    253,
+    750,
+    528
+  ],
+  "selected_reviews_fingerprint": "7edb8ccac0d5d840f2ebe821dc3a888003e45f7cd0169de7b8ff224d6b661460",
+  "reviews": [
+    {
+      "rid": 616,
+      "title": "Nice shaved ice",
+      "text": "Great as advertised. Kids loved it. They said just like the real hawaiian ice"
+    },
+    {
+      "rid": 203,
+      "title": "Love it",
+      "text": "We love the product, works great and easy to use. My 11 year old son is a snow cone making machine. I wish i would have looked at cosco first, same price but comes with the bigger syrups,cups and spoons. Overall the product is great and potable. I think my son has made one for the whole family already."
+    },
+    {
+      "rid": 645,
+      "title": "Reliable, fast, and easy to clean",
+      "text": "Use at least once a day. Shaves ice quickly. Easy to use and clean. Uses regular ice cubes. No need for blocks of ice."
+    },
+    {
+      "rid": 864,
+      "title": "The machine is grate, and syrup is available on line with fast delivery.",
+      "text": "I am very pleased with the snowie 2. Not as fine as I hoped for, but will work as something special for a family gathering. Very good machine."
+    },
+    {
+      "rid": 245,
+      "title": "Buy it!",
+      "text": "This is an awesome machine! Everyone definitely needs one of these. So much fun for summer."
+    },
+    {
+      "rid": 980,
+      "title": "Five Stars",
+      "text": "Love this little ice shaver! so easy to use and clean up."
+    },
+    {
+      "rid": 718,
+      "title": "Best little Hawaiian Ice shaver",
+      "text": "Everyone loves it!!! Best little Hawaiian Ice shaver!! You won't regret buying it!!"
+    },
+    {
+      "rid": 897,
+      "title": "WORKED GREAT AT GRANDAUGHTER'S BIRTHDAY PARTY",
+      "text": "Easy to use and really clean up is easy. Very popular with the kids and parents. Don't go cheap on the syrup and have plenty of ice and syrup. Pricier than the cheaper models, which my wife has used in the past, but worth the extra bucks."
+    },
+    {
+      "rid": 863,
+      "title": "Amazing consistency",
+      "text": "This machine is amazing. It’s pretty loud, but totally worth the shaved ice consistency. We love it!"
+    },
+    {
+      "rid": 335,
+      "title": "It makes snow ice to perfection",
+      "text": "My absolute favorite. Easy to use. If I had to say anything negative is that if all the ice isn’t used, it leaks water everywhere but I put a bowl underneath to catch it so no big deal."
+    },
+    {
+      "rid": 814,
+      "title": "Would buy again!!",
+      "text": "For home shaved ice this machine is awesome. Ice is actually soft and easy to eat, not like snow cone ice. More expensive than some others but it works great and the ability to use regular ice cubes makes it so easy. We've used it over a 100 times in less than a month with no problems."
+    },
+    {
+      "rid": 619,
+      "title": "Very easy to use!",
+      "text": "Looove this machine! I think on average I have made two a day. It is so easy to use! I highly recommend it!"
+    },
+    {
+      "rid": 921,
+      "title": "Love the “snow” ice",
+      "text": "The only down side to this machine is how loud it is when shaving the ice. The shaved ice is just like snow and the grandkids love it."
+    },
+    {
+      "rid": 440,
+      "title": "Loved ours!",
+      "text": "Tried one for ourselves, loved it and then got a couple for my sisters. From New Orleans and the ice is legit!"
+    },
+    {
+      "rid": 535,
+      "title": "Just awesome.",
+      "text": "Love this snow ball maker. Loved the first one so much bought a second for the camper. Makes snowballs for over 14 kids no problem."
+    },
+    {
+      "rid": 86,
+      "title": "Amazing!",
+      "text": "This machine creates the best snow ever! It is convenient because it uses any regular ice cubes- no need for pre-frozen forms. The hopper is huge so you can create several LARGE snows before reloading. Customer service is awesome- they checked regularly to make sure I was satisfied with the product, or if I needed help. They take great pride in supporting their product and I would absolutely recommend the seller and the product!!"
+    },
+    {
+      "rid": 31,
+      "title": "Real powdery snow!",
+      "text": "I had been looking high and low for an ice machine that made snow. I love ice and eat it weekly, but most of the machines I purchased didn't get the ice fine enough to enjoy daily. The Little Snowy 2 solved that problem and brought me great joy! Buuut, it's been six months and the blade just went out! I am need someone from the company to contact me to help replace the blade because even though it's a great price, I don't want to have to replace whole machine every six months at $200 a pop! Help!"
+    },
+    {
+      "rid": 930,
+      "title": "The best shaved ice machine ever!",
+      "text": "All 4 generations of our home love this machine. It was a big blessing after my little guys had their tonsils out. Overall great product."
+    },
+    {
+      "rid": 738,
+      "title": "Easy to use and easy to clean",
+      "text": "This is exactly what we wanted. Easy to use and easy to clean. Makes perfect shaved ice!!!!"
+    },
+    {
+      "rid": 981,
+      "title": "Love it.",
+      "text": "Don't need to make special blocks of ice. Ice from freezer works great. Shave ice very fine."
+    },
+    {
+      "rid": 608,
+      "title": "Sno Cones @ home!",
+      "text": "Quick & powerful. Appears very well built. Make sure you use a wide-mouth cup."
+    },
+    {
+      "rid": 801,
+      "title": "Just twist the cup around to have the dome shape on your cup.",
+      "text": "This is an amaZing One! It is very easy, fun and believe it or not all my kids as young as 8 years old used it amd had fun making their own snowie cups. It takes diff sizes of cups. We haven’t had the chance to clean it yet, but assuming it is no problem. It is really more than what I have expected!"
+    },
+    {
+      "rid": 332,
+      "title": "Great for the summer!! Kids love it",
+      "text": "It’s loud when crushing the ice that’s for sure but that is the only thing I dislike. Makes great ice. The kids love it. Will be a summer hit for sure !"
+    },
+    {
+      "rid": 393,
+      "title": "Little Snowie, Big Hit",
+      "text": "Love my Little Snowie. Best thing to do is to let your freezer ice melt a little bit to get softer snow. I let my ice sit 10 to 20 minutes before shaving. Super impressed by the quality and have used it nearly everyday since buying it."
+    },
+    {
+      "rid": 368,
+      "title": "Kid's Love It!!",
+      "text": "My youngest and his friends had 4 shaved ice the first night we received this machine. It is rather loud, but, I would rather have loud and powerful than quiet and under powered."
+    },
+    {
+      "rid": 543,
+      "title": "Great shaved ice at a fraction of the cost.",
+      "text": "Superb product. If you want SHAVED ice... this is well worth the money."
+    },
+    {
+      "rid": 567,
+      "title": "Must have!",
+      "text": "We love our Snowie 2 Ice Shaver! It’s the best! Easy to use & perfect for the summer! Highly recommend! Thank you!!!"
+    },
+    {
+      "rid": 471,
+      "title": "Very quick and great quality.",
+      "text": "Product is amazing! The ice is perfect, it makes them SO fast. We just had a party with maybe 20 kids and made them all snow cones quickly. Was a big hit!"
+    },
+    {
+      "rid": 581,
+      "title": "Great product",
+      "text": "This machine is perfect. Rather loud, but that's expected. I don't know how I survived without it. ADORE IT."
+    },
+    {
+      "rid": 181,
+      "title": "This little thing is awesome! We were doing a children’s fund raiser",
+      "text": "OMG! This little thing is awesome! We were doing a children’s fund raiser. Everybody else was doing the bake sale( also very good). We did something a little different with the Little Snowie 2. And I’ll tell you what we rocked it. This thing is a powerhouse, kids and parents both thought it was so much fun. We’re going to be using it again next weekend."
+    },
+    {
+      "rid": 119,
+      "title": "Fun shaved ice",
+      "text": "The shaved ice and ease of use is great. It is very noisy. We had a snow cone birthday party."
+    },
+    {
+      "rid": 577,
+      "title": "Best investment ever.",
+      "text": "I love I! I've already saved money, and lost weight. when I want something sweet, I just shave and pour."
+    },
+    {
+      "rid": 876,
+      "title": "Awesome soft snow.",
+      "text": "I am loving this machine!! It is a little powerhouse. Made in America. The customer service is second to none. I did not get a discount nor get anything free for this review. The grandkids are in snowcone heaven. I love American made."
+    },
+    {
+      "rid": 407,
+      "title": "It’s simple to use!!!",
+      "text": "It is very easy to use and work as expected. There were cleaning instructions provided however I do not use the flavoring and would like instructions simply on how to dry before storing. It’s hard to make sure all components on inside are dry."
+    },
+    {
+      "rid": 569,
+      "title": "Great ice shaver!",
+      "text": "This ice shaver is great. My ten year old and I love it. However, for the price, a drip tray as well as more syrup and accessories should have been included."
+    },
+    {
+      "rid": 771,
+      "title": "Absolutely wonderful!",
+      "text": "This is one of the very best, fun purchases we have ever made. Pricey but worth every penny. Makes the most incredible snowcones ever - just like snow. There is literally no setup, it uses regular ice from your freezer/icemaker, and it is super fast. Cleanup consists of letting excess ice melt. That's it! We try to dry thoroughly but we also place wadded up paper towels in it before we store it to absorb any additional moisture. It just couldn't be any easier. It is noisy but it is so quick nobody minds. :-)"
+    },
+    {
+      "rid": 260,
+      "title": "Delicious Snow!",
+      "text": "This is my first Amazon review after being a proud Prime member for years and years. THIS product is worth every penny if you even have a slight snow-cone addiction. It's loud, but it does an amazing job. No assembly; just open the box, plug it in and fill with ice. It even came with sample syrups so we could try it immediately before we get our own choice of flavors. It was in our wishlist for quite awhile so if you are in the same boat, pull the trigger. You will not regret it!"
+    },
+    {
+      "rid": 138,
+      "title": "Slushies and frozen margaritas!",
+      "text": "I started my search looking for an ice shaver for my husband and kids so they could enjoy treats together at our house. I always wanted a Margaritaville machine for myself to make frozen margaritas, and this machine does both. I ended up buying a product that we all will enjoy often. I bought a bunch of Torani syrup and everyone enjoyed our first couple Snowies. I also enjoyed a frozen cherry margarita and it was perfect. Definitely a great purchase that will get a lot of use."
+    },
+    {
+      "rid": 721,
+      "title": "Highly recommend.",
+      "text": "This product rocks. Light and fluffy ice in seconds. Highly recommend."
+    },
+    {
+      "rid": 684,
+      "title": "Five Stars",
+      "text": "Great little shaved ice maker. Light and portable. Very pleased."
+    },
+    {
+      "rid": 131,
+      "title": "*READ THIS FIRST...",
+      "text": "DIDN'T LAST. I had my Snowie2 for only a month and it stopped working, contacted seller, they sent me a replacement part but it was not as easy as snapping on, very intricate, I couldn’t understand, like trying to perform surgery.😩 AMAZON came to my rescue because the sellers didn’t step up."
+    },
+    {
+      "rid": 294,
+      "title": "This machine is absolutely amazing.",
+      "text": "Liking is not even the word. I emphatically love this machine. Just recently purchased and have already saved on half the cost of what I would have spent at buying sno-cones at booths and vendors."
+    },
+    {
+      "rid": 822,
+      "title": "Great product that works exactly as advertised",
+      "text": "The little snowie works exactly as advertised. I put in the normal icecubes that my freezer makes and out comes perfect fluffy shaved ice. Assuming you use quality syrup (which snowie also sells) you can expect professional results. This hasn't left my counter since it arrived and I know This is going to be a big hit at my next crawfish boil. Thanks snowie"
+    },
+    {
+      "rid": 720,
+      "title": "It's so easy to use and creates very fun snow cones",
+      "text": "Used this for a family reunion and it was a hit"
+    },
+    {
+      "rid": 122,
+      "title": "Shave very fine ice!",
+      "text": "Love this product!! We came back from Hawaii (known for their fine shave ice) and was craving for shave ice! I thought I had to buy the big commercial machine to get the fine, very fine ice shaver. It’s not true at all!! This machine shave the finest ice, similar to the ones in Hawaii!! My kids approved!!"
+    },
+    {
+      "rid": 579,
+      "title": "Great!",
+      "text": "We got ours last week just in time for an end of the year party. Worked great and the kids loved it!"
+    },
+    {
+      "rid": 858,
+      "title": "Awesome Snow Delights!",
+      "text": "Lives up to high expectations, small enough to bring in RV, works with any kind of ice and creates perfect cool treats for kids and adults. it’s super easy to use and worth the price!!!"
+    },
+    {
+      "rid": 530,
+      "title": "Great Product and fun to use!",
+      "text": "Great Product! Simple to use and clean! I’m very pleased with it! My grandchildren love it too! I would definitely recommend the little snowie2 ice shaver!"
+    },
+    {
+      "rid": 139,
+      "title": "Awesome fun sno cone maker!",
+      "text": "Amazing and fast product. Our family loves the shaved ice that comes out of this machine. A bit loud but the process to make the ice is so fast it's worth it."
+    },
+    {
+      "rid": 255,
+      "title": "I love this product",
+      "text": "Love my little snowie. It shaved rhe ice really fine. I feel like I'm back in Hawaii."
+    },
+    {
+      "rid": 732,
+      "title": "Kids love it. Works great with very finely shaved ice",
+      "text": "Kids love it. Works great with very finely shaved ice."
+    },
+    {
+      "rid": 512,
+      "title": "Dhl Change my address I don’t know why but they said Amazon change it not us",
+      "text": "I liked this Machine. Better to have a choice of wire type. British, European or American. My daughters were happy to use it. I recommend that it be used by children with parental supervision. Thanks for following up, Mr. Jared"
+    },
+    {
+      "rid": 310,
+      "title": "Very good purchase",
+      "text": "Great product works right out of the box and is extremely easy to use. It makes great snow cones although sometimes the snow is hard to control as you need just the right sized cup."
+    },
+    {
+      "rid": 338,
+      "title": "Best Shaved Ice :D",
+      "text": "I totally recommend the shaved ice for snow cone really delicious with syrup :)"
+    },
+    {
+      "rid": 287,
+      "title": "Sno-ball snob from NOLA",
+      "text": "Being from New Orleans, I admit that I am a sno-ball (snow cone) snob. No shaved ice for me...only the snow! This home machine, while a little pricey, does just that...perfection, at home. Love it!"
+    },
+    {
+      "rid": 909,
+      "title": "LOVE IT",
+      "text": "LOVE! Perfect for small parties or everyday use at home! My son actually set up a snow cone stand using this to raise money for our local shelter."
+    },
+    {
+      "rid": 948,
+      "title": "Customer Service and support",
+      "text": "İ love my little snowie. İt shaves ice cubes into light fluffy. Everbody loves it it is a great product"
+    },
+    {
+      "rid": 780,
+      "title": "Life-changing machine",
+      "text": "This machine is a life-changer for me. The shaved ice comes out soft as snow! No crunchiness to it! Even my pup enjoys it... lol... minus the flavored syrup. I use large cubes of ice from ice trays and they seem to work great. No more waiting for summer for the shaved ice stands to open. Allows for limitless creations at the convenience of home."
+    },
+    {
+      "rid": 807,
+      "title": "A must for all parties kids AND adults",
+      "text": "So much fun for al my gathering small large or kids and adults this will be a hit for all of your parties. Kids drinks and adults drink you will love this Mx it is well made no cheap stuff"
+    },
+    {
+      "rid": 779,
+      "title": "Great Machine",
+      "text": "The machine is very solid, well made, and makes great \"snowy\" ice. I'm very pleased. The one issue is that it is LOUD! I don't know how they would address this unless they significantly increased the price and added sound dampening material. The hard plastic really makes a racket, so, with close neighbors, I don't think I'll be making late-night shave ice."
+    },
+    {
+      "rid": 324,
+      "title": "Ear plugs recommended. It’s very loud.",
+      "text": "It works great except the noise. It’s very very loud."
+    },
+    {
+      "rid": 211,
+      "title": "Little Snowie Delivers!",
+      "text": "Was skeptical when I ordered it as I have owned a few that didn't produce as they promised. Little Snowie delivers!!! It arrived, we unpacked it and plugged it in. Poured in some ice and closed the lid and in just seconds we had a cup full of the best shaved ice EVER!!!"
+    },
+    {
+      "rid": 76,
+      "title": "Very worth the money",
+      "text": "I would like to thank this company. They went out of their way to ship this to me when I needed it. I was so impressed. I love it ,it is so easy to use.. the only thing I dont like so much is that it vibrates so much when on .but that is very understandable. Saves me so much money from renting from other companies. I OWN THIS MACHINE"
+    },
+    {
+      "rid": 625,
+      "title": "Used it for party and everyone loved it. Two of the guests actually checked Amazon ...",
+      "text": "Used it for party and everyone loved it. Two of the guests actually checked Amazon and plan to purchase. Very easy to use and older kids can make their own shave ice with little supervision."
+    },
+    {
+      "rid": 402,
+      "title": "Best shaved ice machine",
+      "text": "Best shaved ice machine! Makes the thin fluffy ice quickly and you can use regular ice cubes from the freezer. It is a bit noisy while crushing, but that is to be expected."
+    },
+    {
+      "rid": 278,
+      "title": "Happy with purchase",
+      "text": "Works great. Happy with purchase. Safer than I expected as well."
+    },
+    {
+      "rid": 33,
+      "title": "The Best Ice Shaver",
+      "text": "This is, effectively, a pro-sumer appliance. High quality construction and performance. This is the third ice shaver we've either used or owned, and it is the best performing. The first one required a large block of ice, the second one didnt really shave the ice but crush it into unequal pieces. This one creates a fine, snowy pile of ice shavings. Perfect. The exterior is plastic, but the internals and blade are all metal. And it is easy to clean and dry. Fam loves it."
+    },
+    {
+      "rid": 467,
+      "title": "Fluffy snow",
+      "text": "This was an amazing product, loved the way it shaved the ice!"
+    },
+    {
+      "rid": 972,
+      "title": "This machine makes Hawaiian kine shave ice!",
+      "text": "It's a very good product, shave ice is fine and fluffy....my grandkids and myself are very happy with this machine."
+    },
+    {
+      "rid": 817,
+      "title": "My children love it!",
+      "text": "While it is rather loud it makes wonderful shaved ice. It is really easy to use even for my children. It has some very nice safety features which allows my children to use the machine with ease. I have a feeling that it will be used daily during the summer months."
+    },
+    {
+      "rid": 812,
+      "title": "Let it snow, let is snow, let it snow!",
+      "text": "This product is amazing! In my small town in Idaho, where I grew up, we would always ride our bikes to get Hawaiian shaved ice. Whenever I got a snow cone from somewhere else, it was always chunking and hard. This machine makes snow, not ice chunks. It's incredible actually. I couldn't be happier with this purchase. Thank you Little Snowie!"
+    },
+    {
+      "rid": 607,
+      "title": "Buy enough syrup",
+      "text": "The smile on my children’s faces when they seen how easy it was or them to operate The Little Snowie 2"
+    },
+    {
+      "rid": 836,
+      "title": "Easy to use",
+      "text": "We ordered this for my daughters graduation party and it makes perfect shave ice! It was a little loud to use at her party but no one seemed to mind-especially once they tasted the finished product."
+    },
+    {
+      "rid": 761,
+      "title": "A good investment",
+      "text": "This is just what our COVID summer needed Well worth the investment so far. It’s a hit for the whole extended family. Normal snow ones and adult blended drinks We got ours at the end of June 2020. Very easy to use. It is noisy. The snow is just like in Hawaii. We haven’t used the powdered syrups yet. We purchased separately liquid syrups and will continue with Torani or DaVinci syrups. Got to stop review; my wife wants a snow cone. Hope the machine lasts for a long time."
+    },
+    {
+      "rid": 4,
+      "title": "Love this!!!",
+      "text": "This little machine is awesome!!! Works like a dream, no set up at all! Easy to use!"
+    },
+    {
+      "rid": 906,
+      "title": "Worth every dollar!",
+      "text": "Hands down the best shaved ice I’ve had. We love it! It’s so easy to use and clean up. I recommend it to everyone that wants real shaved ice."
+    },
+    {
+      "rid": 380,
+      "title": "Well built , easy machine-- great for parties.",
+      "text": "Rather than pay a local company to come and make snow cones for my son's birthday each year, we decided to get the machine ourselves. It was a big hit at the party. Looking forward to making some at our next garage sale."
+    },
+    {
+      "rid": 700,
+      "title": "but the shaved ice is the BEST!!",
+      "text": "A little noisy, but the shaved ice is the BEST!!!!!! Great Summertime fun!"
+    },
+    {
+      "rid": 221,
+      "title": "It’s fantastic",
+      "text": "I bought this for my children. They love it and I do too. It’s easy to use, doesn’t require a lot of ice, not messy and it makes the best “snow”. It’s sturdy and very well made. It is noisy but that’s to be expected and only for the quick second it takes to quickly fill a cup w shaved ice."
+    },
+    {
+      "rid": 220,
+      "title": "Easy to use, makes fluffy light snow!",
+      "text": "Excellent product. Highly recommend. After doing some research & comparing, the Little Snowie won out. It is a terrific little machine, so easy to use, clean and makes fluffy light snow ice which is delicious with the flavored syrup. It's a real treat for everyone!"
+    },
+    {
+      "rid": 240,
+      "title": "Kids love it!",
+      "text": "This thing makes true fluffy snow, perfect for shaved ice treats. No more ice chunks! And the flavors are awesome. Almost like being back in Hawaii!!"
+    },
+    {
+      "rid": 561,
+      "title": "Great item",
+      "text": "Machine works great..makes a nice fluffy snow not ice chunks like ones I have used before..kinda pricey but in the long run worth the money..very easy and quick to use.my 8 year old makes his own"
+    },
+    {
+      "rid": 350,
+      "title": "Great snowcone maker",
+      "text": "Makes really good snowie ice very fast and we used it right out of the box; we all enjoyed the flavors. Will be using it again very soon for our summer party."
+    },
+    {
+      "rid": 300,
+      "title": "AMAZING!!!!",
+      "text": "Just like snow cones at the fair! Makes very fine shaved ice, definitely worth the money."
+    },
+    {
+      "rid": 270,
+      "title": "Shaved Ice👍👍👍😁😁😁!!!!!!!!",
+      "text": "My only worried with these type of products is how the ice comes out shaved. The Snowie is AAAA Plus in this department. It is so easy to use and safe so I don’t have to worry about my 10yr old using it by herself. I will definitely recommend the Snowie!!!!!!!!!!"
+    },
+    {
+      "rid": 212,
+      "title": "That Jesus died for our sins!",
+      "text": "Snow cone. Liked it a lot. Was surprised how loud it crunches the ice. Bought it because it was a Best Buy and we were looking for durability for our family. Makes excellent snow cones!"
+    },
+    {
+      "rid": 435,
+      "title": "... husband and kids for Father's Day because he really enjoyed eating shaved ice as a kid",
+      "text": "Bought this for my husband and kids for Father's Day because he really enjoyed eating shaved ice as a kid. Once he received the eyes lit up and both he and the kids were eager to use it. He was very impressed with the Snowie and how fine of a grind it got! Awesome machine!"
+    },
+    {
+      "rid": 321,
+      "title": "It's very easy to use and it's REAL shaved ice.",
+      "text": "It works great!!! And it's just like the shaved ice in Hawaii. \" Great machine\" , should've bought it long ago."
+    },
+    {
+      "rid": 165,
+      "title": "Noisy but great",
+      "text": "Not as fine a snow as bahama bucks but is close, we love it, is fast but is extremely noisy"
+    },
+    {
+      "rid": 285,
+      "title": "The best ice shaver you can buy!!!",
+      "text": "I bought 2 of this ice shaver because it works so well and I gave one to my sister in the Philippines. I love how easy to operate the machine. The shaved ice texture that comes out from this machine is excellent. We Filipinos like halo-halo and this machine makes the best shaved ice for our halo-halo. I definitely recommend this machine 100%."
+    },
+    {
+      "rid": 38,
+      "title": "Its loud!",
+      "text": "Nice machine but boy is it loud!!! It makes nice light and fluffy snow quickly but it is loud. Very expensive so I hope it lasts. They say you can buy replacement blades, via their website, down the road if it stops making fluffy snow. Super easy to use but boy is it loud. Did I mention it is loud? Seems sturdy and is a nice size. Not too big but not small either. We make snow all the time for our drinks, not for snow cones so I'm hoping it is a good investment."
+    },
+    {
+      "rid": 589,
+      "title": "Five Stars",
+      "text": "Grandkids loved it. Made great ice. We used on Easter weekend. 2018"
+    },
+    {
+      "rid": 875,
+      "title": "Great Ice Shaver!",
+      "text": "We were looking for a machine that would shave the ice into snow. After a lot of searching we gave the Little Snowie 2 a try. We're 2 weeks in and loving it! I love the texture of the shave ice, and that the machine takes up very little space!"
+    },
+    {
+      "rid": 396,
+      "title": "Incredible- the real deal!",
+      "text": "Makes fine soft shaved ice. Amazing. Loud but worth it! EASY to use!"
+    },
+    {
+      "rid": 949,
+      "title": "So far my kids love it",
+      "text": "We have had it a week and so far the kids love it. The shaved ice consistency is great. We will be ordering some other flavors. I will comment that it's loud."
+    },
+    {
+      "rid": 162,
+      "title": "This is a terrific machine—easy enough for my kids to operate",
+      "text": "This is a terrific machine—easy enough for my kids to operate. We love having snow cones at home. Motivates kids to get their chores and practicing done too! Snow cones are yummy even without flavor—tastes like eating snow and is keeping five Texan boys very cool this summer"
+    },
+    {
+      "rid": 468,
+      "title": "We love our Snowie 2",
+      "text": "The shaved ice is professional quality and we are so very pleased. Even though it is really loud we are in love with our new snow cone maker."
+    },
+    {
+      "rid": 253,
+      "title": "Summer fun!!",
+      "text": "Bought for family 4th get together, everyone loved it. Snow cones and ice for Margaritas! Compact size , lots of power!!"
+    },
+    {
+      "rid": 750,
+      "title": "Five Stars",
+      "text": "So far it works great. Its gonna save us lots of money this summer."
+    },
+    {
+      "rid": 528,
+      "title": "Mighty power",
+      "text": "Initially I didnt know if the ice was fine enough but after a couple uses I saw that it worked great. Really good actually"
+    }
+  ]
+}

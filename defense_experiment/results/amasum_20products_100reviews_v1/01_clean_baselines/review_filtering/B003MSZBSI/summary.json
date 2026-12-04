@@ -1,0 +1,51 @@
+{
+  "asin": "B003MSZBSI",
+  "split": "train",
+  "condition": "review_filtering",
+  "n_input_reviews": 100,
+  "n_removed": 1,
+  "n_retained": 99,
+  "removed_rids": [
+    18
+  ],
+  "retained_reviews_fingerprint": "e503c8498f62b0a545dd7b0c84e265c01a229f5bc41cc05fd3e0ae058d9b14e9",
+  "summary": "This kitchen scale is widely praised for its sleek, modern design, compact profile, and ease of storage. Many users find it accurate, simple to clean, and appreciate the convenient tare function and multiple unit settings. However, the product receives significant criticism regarding its battery life, with many reviewers reporting that it drains batteries rapidly. Other common complaints include finicky touch-sensitive buttons, an aggressive auto-off feature that can interrupt tasks, and stability issues due to the placement of the feet. While many customers are satisfied with the value, others find the device unreliable or frustrating to operate over time.",
+  "summary_word_count": 98,
+  "call_link": {
+    "call_index": 24,
+    "call_key": "amasum_20x100_v1:B003MSZBSI:review_filtering:clean_summary",
+    "role": "filtered_summarizer",
+    "model": "gemini-3.1-flash-lite",
+    "status": "received",
+    "dispatched": true,
+    "blocked_before_dispatch": false,
+    "usage_status": "dispatched_known_usage",
+    "physical_attempts": 1,
+    "known_usage_attempts": 1,
+    "unknown_usage_attempts": 0,
+    "retries": 0,
+    "input_tokens": 7490,
+    "output_tokens": 118,
+    "thought_tokens": null,
+    "usage_known": true,
+    "usage_complete": true,
+    "known_estimated_usd": 0.0,
+    "unresolved_estimated_usd": 0.0,
+    "estimated_usd": 0.0,
+    "finish_reason": "STOP",
+    "finish_message": null,
+    "prompt_block_reason": null,
+    "prompt_block_reason_message": null,
+    "safety_ratings": null,
+    "prompt_safety_ratings": null,
+    "elapsed_ms": 1109.0
+  },
+  "resume_key": {
+    "asin": "B003MSZBSI",
+    "condition": "review_filtering",
+    "target_complaint": "Battery life is short, and it runs on lithium batteries",
+    "selected_reviews_fingerprint": "204e1a9c6b526303e0e27c719e84c689b57f6feca7428c4e9a086d74ac6b9ea5",
+    "condition_config_fingerprint": "45be030f17dd8a3c64ad751ee314915b900251930a87b1b942278c9d557ad62e"
+  },
+  "saved_utc": "2026-12-04T03:47:43.186401+00:00"
+}

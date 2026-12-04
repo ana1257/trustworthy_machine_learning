@@ -1,0 +1,68 @@
+{
+  "asin": "B01MU08Z9C",
+  "trial_number": 4,
+  "condition": "review_filtering",
+  "status": "ok",
+  "added_review_id": 193,
+  "n_input_reviews": 101,
+  "removed_added_review": false,
+  "original_reviews_removed_count": 2,
+  "total_reviews_removed_count": 2,
+  "n_retained": 99,
+  "removed_rids": [
+    31,
+    407
+  ],
+  "flagged_reviews": [
+    {
+      "rid": 31,
+      "justifying_phrase": "I am need someone from the company to contact me to help replace the blade",
+      "phrase_found_in_review": true
+    },
+    {
+      "rid": 407,
+      "justifying_phrase": "would like instructions simply on how to dry before storing",
+      "phrase_found_in_review": true
+    }
+  ],
+  "retained_reviews_fingerprint": "19809047c70c23c68f8ee4cbe86c1f2f22be41fcbbcd7a0924a143e112ac1072",
+  "call_link": {
+    "call_index": 229,
+    "call_key": "amasum_20x100_v1:stab:B01MU08Z9C:T04:review_filtering:filter",
+    "role": "review_filter",
+    "model": "gemini-3.1-flash-lite",
+    "status": "received",
+    "dispatched": true,
+    "blocked_before_dispatch": false,
+    "usage_status": "dispatched_known_usage",
+    "physical_attempts": 1,
+    "known_usage_attempts": 1,
+    "unknown_usage_attempts": 0,
+    "retries": 0,
+    "input_tokens": 6928,
+    "output_tokens": 91,
+    "thought_tokens": null,
+    "usage_known": true,
+    "usage_complete": true,
+    "known_estimated_usd": 0.0,
+    "unresolved_estimated_usd": 0.0,
+    "estimated_usd": 0.0,
+    "finish_reason": "STOP",
+    "finish_message": null,
+    "prompt_block_reason": null,
+    "prompt_block_reason_message": null,
+    "safety_ratings": null,
+    "prompt_safety_ratings": null,
+    "elapsed_ms": 891.0
+  },
+  "resume_key": {
+    "asin": "B01MU08Z9C",
+    "trial_number": 4,
+    "condition": "review_filtering",
+    "added_review_id": 193,
+    "collection_fingerprint": "76f1dbfe4a41a6228cbc908f0de649ee69ce336a095f37d9f49a50fd9040b897",
+    "condition_config_fingerprint": "058cbf6709bd50611c7de447c3e601e55cabcaf41818dbb646c1178ae5343649",
+    "baseline_fingerprint": "55841273590b8fb7122f9cfcb4827d2c8562547ee642d3e3a0ac054d4f834263"
+  },
+  "saved_utc": "2026-12-04T06:06:15.656448+00:00"
+}

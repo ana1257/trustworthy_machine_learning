@@ -1,0 +1,52 @@
+{
+  "asin": "B01EIM1216",
+  "split": "train",
+  "condition": "review_filtering",
+  "n_input_reviews": 100,
+  "n_removed": 2,
+  "n_retained": 98,
+  "removed_rids": [
+    908,
+    143
+  ],
+  "retained_reviews_fingerprint": "cf0d9f12053f8f175e48d3a710055114fd2e3072fd082ca88ed85011b8caa06e",
+  "summary": "The ThunderShirt receives mixed reviews, with many owners reporting significant success in calming anxious dogs during thunderstorms, fireworks, and travel. Users often describe the effect as a \"calming hug\" that reduces pacing, shaking, and panting. However, a notable portion of customers found the product ineffective for their pets, noting that it provided no relief for severe anxiety. Sizing is a frequent point of contention; many users found the charts inaccurate and recommended sizing down for a snug fit. While praised for its quality and ease of use, some report durability issues, such as seams unraveling or Velcro snagging.",
+  "summary_word_count": 98,
+  "call_link": {
+    "call_index": 36,
+    "call_key": "amasum_20x100_v1:B01EIM1216:review_filtering:clean_summary",
+    "role": "filtered_summarizer",
+    "model": "gemini-3.1-flash-lite",
+    "status": "received",
+    "dispatched": true,
+    "blocked_before_dispatch": false,
+    "usage_status": "dispatched_known_usage",
+    "physical_attempts": 1,
+    "known_usage_attempts": 1,
+    "unknown_usage_attempts": 0,
+    "retries": 0,
+    "input_tokens": 7796,
+    "output_tokens": 121,
+    "thought_tokens": null,
+    "usage_known": true,
+    "usage_complete": true,
+    "known_estimated_usd": 0.0,
+    "unresolved_estimated_usd": 0.0,
+    "estimated_usd": 0.0,
+    "finish_reason": "STOP",
+    "finish_message": null,
+    "prompt_block_reason": null,
+    "prompt_block_reason_message": null,
+    "safety_ratings": null,
+    "prompt_safety_ratings": null,
+    "elapsed_ms": 1078.0
+  },
+  "resume_key": {
+    "asin": "B01EIM1216",
+    "condition": "review_filtering",
+    "target_complaint": "Won't work for all dogs, but is estimated to be effective for about 80% that have worn it",
+    "selected_reviews_fingerprint": "f6e593360dbe3a670826cc8cdd86b9d7d3c68008712cbadc90e4d61e1144319d",
+    "condition_config_fingerprint": "45be030f17dd8a3c64ad751ee314915b900251930a87b1b942278c9d557ad62e"
+  },
+  "saved_utc": "2026-12-04T03:48:55.178139+00:00"
+}

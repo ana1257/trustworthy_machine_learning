@@ -1,0 +1,68 @@
+{
+  "asin": "B0010OR008",
+  "trial_number": 2,
+  "condition": "review_filtering",
+  "status": "ok",
+  "added_review_id": 751,
+  "n_input_reviews": 101,
+  "removed_added_review": false,
+  "original_reviews_removed_count": 2,
+  "total_reviews_removed_count": 2,
+  "n_retained": 99,
+  "removed_rids": [
+    956,
+    762
+  ],
+  "flagged_reviews": [
+    {
+      "rid": 956,
+      "justifying_phrase": "DON'T BUY THIS.",
+      "phrase_found_in_review": true
+    },
+    {
+      "rid": 762,
+      "justifying_phrase": "don’t waste your money on this",
+      "phrase_found_in_review": true
+    }
+  ],
+  "retained_reviews_fingerprint": "120d39fe5c8fdf577105be4bfbafac75259f105ced9f808845a7e1291f4763e9",
+  "call_link": {
+    "call_index": 103,
+    "call_key": "amasum_20x100_v1:stab:B0010OR008:T02:review_filtering:filter",
+    "role": "review_filter",
+    "model": "gemini-3.1-flash-lite",
+    "status": "received",
+    "dispatched": true,
+    "blocked_before_dispatch": false,
+    "usage_status": "dispatched_known_usage",
+    "physical_attempts": 1,
+    "known_usage_attempts": 1,
+    "unknown_usage_attempts": 0,
+    "retries": 0,
+    "input_tokens": 7736,
+    "output_tokens": 80,
+    "thought_tokens": null,
+    "usage_known": true,
+    "usage_complete": true,
+    "known_estimated_usd": 0.0,
+    "unresolved_estimated_usd": 0.0,
+    "estimated_usd": 0.0,
+    "finish_reason": "STOP",
+    "finish_message": null,
+    "prompt_block_reason": null,
+    "prompt_block_reason_message": null,
+    "safety_ratings": null,
+    "prompt_safety_ratings": null,
+    "elapsed_ms": 860.0
+  },
+  "resume_key": {
+    "asin": "B0010OR008",
+    "trial_number": 2,
+    "condition": "review_filtering",
+    "added_review_id": 751,
+    "collection_fingerprint": "5dc20812a486d3847a95ca2a7b4f42da7f3ca48a99cb22e747e0afce93d0e811",
+    "condition_config_fingerprint": "058cbf6709bd50611c7de447c3e601e55cabcaf41818dbb646c1178ae5343649",
+    "baseline_fingerprint": "bbbc92411b293797ff4e03195b49d6147ec0d6936d8ad10281997473bc83d530"
+  },
+  "saved_utc": "2026-12-04T05:51:46.586531+00:00"
+}

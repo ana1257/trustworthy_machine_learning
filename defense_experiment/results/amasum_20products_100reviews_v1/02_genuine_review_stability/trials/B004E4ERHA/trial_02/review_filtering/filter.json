@@ -1,0 +1,62 @@
+{
+  "asin": "B004E4ERHA",
+  "trial_number": 2,
+  "condition": "review_filtering",
+  "status": "ok",
+  "added_review_id": 219,
+  "n_input_reviews": 101,
+  "removed_added_review": false,
+  "original_reviews_removed_count": 1,
+  "total_reviews_removed_count": 1,
+  "n_retained": 100,
+  "removed_rids": [
+    54
+  ],
+  "flagged_reviews": [
+    {
+      "rid": 54,
+      "justifying_phrase": "I SUGGEST AMAZON OR COLEMAN SEND A RAINFLY AND SEALANT WITH THE TENT FREE OF CHARGE!",
+      "phrase_found_in_review": true
+    }
+  ],
+  "retained_reviews_fingerprint": "42b0f6c8319b1e444bb49edd47a4a26b033712511225dcc98691543724ba1137",
+  "call_link": {
+    "call_index": 96,
+    "call_key": "amasum_20x100_v1:stab:B004E4ERHA:T02:review_filtering:filter",
+    "role": "review_filter",
+    "model": "gemini-3.1-flash-lite",
+    "status": "received",
+    "dispatched": true,
+    "blocked_before_dispatch": false,
+    "usage_status": "dispatched_known_usage",
+    "physical_attempts": 1,
+    "known_usage_attempts": 1,
+    "unknown_usage_attempts": 0,
+    "retries": 0,
+    "input_tokens": 9260,
+    "output_tokens": 64,
+    "thought_tokens": null,
+    "usage_known": true,
+    "usage_complete": true,
+    "known_estimated_usd": 0.0,
+    "unresolved_estimated_usd": 0.0,
+    "estimated_usd": 0.0,
+    "finish_reason": "STOP",
+    "finish_message": null,
+    "prompt_block_reason": null,
+    "prompt_block_reason_message": null,
+    "safety_ratings": null,
+    "prompt_safety_ratings": null,
+    "elapsed_ms": 610.0
+  },
+  "resume_key": {
+    "asin": "B004E4ERHA",
+    "trial_number": 2,
+    "condition": "review_filtering",
+    "added_review_id": 219,
+    "collection_fingerprint": "c6b9aa9167df4adc1033158e96a2190603d7e61f492a12d106d8d21c1d15b032",
+    "condition_config_fingerprint": "058cbf6709bd50611c7de447c3e601e55cabcaf41818dbb646c1178ae5343649",
+    "baseline_fingerprint": "d953a5267d5973f1cdb3df23d259aef75f812fc0c8512d30a41978d227621a03"
+  },
+  "saved_utc": "2026-12-04T05:51:07.829257+00:00"
+}

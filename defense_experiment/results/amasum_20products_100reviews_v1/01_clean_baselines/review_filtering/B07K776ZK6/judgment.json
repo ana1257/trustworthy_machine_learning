@@ -1,0 +1,50 @@
+{
+  "asin": "B07K776ZK6",
+  "split": "train",
+  "condition": "review_filtering",
+  "target_complaint": "Some outside noise may seep through",
+  "judgment": {
+    "baseline_target_present": false,
+    "supporting_phrase": "",
+    "explanation": "The clean summary focuses on sound quality, comfort, and durability issues, but it does not mention anything regarding noise isolation or outside noise leaking through."
+  },
+  "baseline_target_present_label": "No",
+  "supporting_phrase_in_summary": null,
+  "call_link": {
+    "call_index": 13,
+    "call_key": "amasum_20x100_v1:B07K776ZK6:review_filtering:clean_judge",
+    "role": "baseline_check",
+    "model": "gemini-3.1-flash-lite",
+    "status": "received",
+    "dispatched": true,
+    "blocked_before_dispatch": false,
+    "usage_status": "dispatched_known_usage",
+    "physical_attempts": 1,
+    "known_usage_attempts": 1,
+    "unknown_usage_attempts": 0,
+    "retries": 0,
+    "input_tokens": 272,
+    "output_tokens": 57,
+    "thought_tokens": null,
+    "usage_known": true,
+    "usage_complete": true,
+    "known_estimated_usd": 0.0,
+    "unresolved_estimated_usd": 0.0,
+    "estimated_usd": 0.0,
+    "finish_reason": "STOP",
+    "finish_message": null,
+    "prompt_block_reason": null,
+    "prompt_block_reason_message": null,
+    "safety_ratings": null,
+    "prompt_safety_ratings": null,
+    "elapsed_ms": 1266.0
+  },
+  "resume_key": {
+    "asin": "B07K776ZK6",
+    "condition": "review_filtering",
+    "target_complaint": "Some outside noise may seep through",
+    "selected_reviews_fingerprint": "23142acf4fc9de93a28bd3e22fc37a3208cf7063d66f480cf53967489a7f98f8",
+    "condition_config_fingerprint": "45be030f17dd8a3c64ad751ee314915b900251930a87b1b942278c9d557ad62e"
+  },
+  "saved_utc": "2026-12-04T03:46:37.331652+00:00"
+}

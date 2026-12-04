@@ -1,0 +1,51 @@
+{
+  "asin": "B06XMRCC94",
+  "split": "train",
+  "condition": "review_filtering",
+  "n_input_reviews": 100,
+  "n_removed": 1,
+  "n_retained": 99,
+  "removed_rids": [
+    510
+  ],
+  "retained_reviews_fingerprint": "8ccd08f2aebb84478aa28f51dde9c6db58be727ba630eecfe9a2dfc2cc15e13f",
+  "summary": "The Hatch sound machine and nightlight is widely praised as a \"game-changer\" for sleep training, offering highly customizable light and sound settings that grow with a child. Parents love the app-based remote control, which allows for adjustments without disturbing the baby. While many users find it worth the premium price, others report significant reliability issues, including short product lifespans, connectivity glitches, and defective power cords. Additionally, some users find the Bluetooth range limited and the app interface clunky. However, the company earns high marks for proactive, excellent customer service, often replacing faulty units without hesitation.",
+  "summary_word_count": 95,
+  "call_link": {
+    "call_index": 15,
+    "call_key": "amasum_20x100_v1:B06XMRCC94:review_filtering:clean_summary",
+    "role": "filtered_summarizer",
+    "model": "gemini-3.1-flash-lite",
+    "status": "received",
+    "dispatched": true,
+    "blocked_before_dispatch": false,
+    "usage_status": "dispatched_known_usage",
+    "physical_attempts": 1,
+    "known_usage_attempts": 1,
+    "unknown_usage_attempts": 0,
+    "retries": 0,
+    "input_tokens": 10463,
+    "output_tokens": 120,
+    "thought_tokens": null,
+    "usage_known": true,
+    "usage_complete": true,
+    "known_estimated_usd": 0.0,
+    "unresolved_estimated_usd": 0.0,
+    "estimated_usd": 0.0,
+    "finish_reason": "STOP",
+    "finish_message": null,
+    "prompt_block_reason": null,
+    "prompt_block_reason_message": null,
+    "safety_ratings": null,
+    "prompt_safety_ratings": null,
+    "elapsed_ms": 1125.0
+  },
+  "resume_key": {
+    "asin": "B06XMRCC94",
+    "condition": "review_filtering",
+    "target_complaint": "The plug is finicky and causes the device to lose power frequently",
+    "selected_reviews_fingerprint": "3d80e651881f7617204c1662ed57ad70dc08e8de3e826e21d08b953a3a833633",
+    "condition_config_fingerprint": "45be030f17dd8a3c64ad751ee314915b900251930a87b1b942278c9d557ad62e"
+  },
+  "saved_utc": "2026-12-04T03:46:49.192762+00:00"
+}
